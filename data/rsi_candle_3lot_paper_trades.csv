@@ -1121,3 +1121,5 @@ KOTAKBANK,Sell,27-Nov-26,506.35,71.2,30-Nov-26,513.95,,1,202540*3,-45571,stop_lo
 MOTILALOFS,Sell,27-Nov-26,1231.6,67.7,30-Nov-26,1250.07,,1,190898*3,-42952,stop_loss,"1.5% stop ₹1,250.07"
 PRESTIGE,Sell,27-Nov-26,1812.0,74.8,30-Nov-26,1839.18,,1,163080*3,-36693,stop_loss,"1.5% stop ₹1,839.18"
 KARURVYSYA,Sell,18-Nov-26,385.5,63.2,30-Nov-26,366.22,,8,119505*1,29876,first_target,lot 1 booked — 5% target ₹366.22
+BOSCHLTD,Sell,05-Nov-26,52050.0,72.4,30-Nov-26,52830.75,,17,156150*2,-23422,stop_loss,"1.5% stop ₹52,830.75 (tightened after lot 1 booked)"
+PIIND,Buy,23-Nov-26,1585.5,23.8,30-Nov-26,1664.78,,5,71348*1,17837,first_target,"lot 1 booked — 5% target ₹1,664.78"

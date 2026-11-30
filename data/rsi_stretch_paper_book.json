@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4927142.24,
-  "closed_count": 453,
+  "realised_pnl": 4921556.62,
+  "closed_count": 454,
   "day_date": "2026-11-30",
-  "day_realised_pnl": -76824.1,
-  "updated_at": "2026-11-30 11:00:25",
+  "day_realised_pnl": -82409.72,
+  "updated_at": "2026-11-30 11:30:21",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -997,6 +997,11 @@
       "symbol": "BOSCHLTD",
       "exit_date": "2026-08-18",
       "pnl": -52593.75
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "exit_date": "2026-11-30",
+      "pnl": 15615.0
     },
     {
       "symbol": "ASHOKLEY",
@@ -2390,36 +2395,35 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1238.4,
-    "ABCAPITAL": 417.05,
+    "360ONE": 1237.8,
+    "ABCAPITAL": 415.75,
     "APLAPOLLO": 1566.0,
-    "APOLLOHOSP": 9202.5,
+    "APOLLOHOSP": 9197.5,
     "ASIANPAINT": 2635.0,
     "BLUESTARCO": 1742.1,
-    "BOSCHLTD": 52330.0,
-    "BRITANNIA": 5130.4,
-    "CONCOR": 424.15,
-    "CUB": 235.4,
-    "DABUR": 413.95,
-    "DELHIVERY": 466.0,
-    "DLF": 816.4,
-    "DMART": 3605.3,
-    "FEDERALBNK": 364.2,
-    "IDFCFIRSTB": 88.5,
-    "LODHA": 1289.0,
-    "LTF": 277.41,
-    "M&M": 3489.1,
+    "BRITANNIA": 5141.1,
+    "CONCOR": 423.2,
+    "CUB": 233.26,
+    "DABUR": 414.35,
+    "DELHIVERY": 466.75,
+    "DLF": 815.4,
+    "DMART": 3599.9,
+    "FEDERALBNK": 364.0,
+    "IDFCFIRSTB": 88.31,
+    "LODHA": 1293.2,
+    "LTF": 276.4,
+    "M&M": 3494.0,
     "MANAPPURAM": 283.0,
-    "MARUTI": 13908.0,
-    "MAZDOCK": 1940.0,
-    "MFSL": 1455.0,
-    "NESTLEIND": 1330.2,
-    "PIIND": 1650.9,
-    "PNB": 150.9,
-    "SRF": 2598.6,
-    "TATAPOWER": 324.95,
-    "TCS": 2589.0,
-    "VOLTAS": 1197.0
+    "MARUTI": 13957.0,
+    "MAZDOCK": 1943.9,
+    "MFSL": 1449.4,
+    "NESTLEIND": 1330.0,
+    "PIIND": 1668.0,
+    "PNB": 150.51,
+    "SRF": 2591.1,
+    "TATAPOWER": 324.6,
+    "TCS": 2616.0,
+    "VOLTAS": 1195.4
   },
   "positions": [
     {
@@ -2921,31 +2925,6 @@
       "stop_price": null
     },
     {
-      "symbol": "BOSCHLTD",
-      "direction": "SHORT",
-      "entry_price": 52050.0,
-      "entry_time": "2026-11-05 16:58:33",
-      "lot_size": 15,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 72.38446386418553,
-      "strike": 0.0,
-      "margin_blocked": 312300.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 49447.5,
-          "exit_time": "2026-11-16 12:30:35",
-          "reason": "first_target",
-          "pnl": 39037.5
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "ASIANPAINT",
       "direction": "SHORT",
       "entry_price": 2644.4,
@@ -3027,13 +3006,21 @@
       "entry_price": 1585.5,
       "entry_time": "2026-11-23 16:03:49",
       "lot_size": 225,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-01-25",
       "rsi_at_entry": 23.76656503833169,
       "strike": 0.0,
-      "margin_blocked": 214042.5,
-      "closed_legs": [],
+      "margin_blocked": 142695.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 1664.78,
+          "exit_time": "2026-11-30 11:30:21",
+          "reason": "first_target",
+          "pnl": 17836.88
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
