@@ -851,3 +851,5 @@ DMART,Buy,29-Oct-26,3219.0,13.9,30-Nov-26,3605.28,,22,96570*1,57942,second_targe
 SONACOMS,Sell,16-Nov-26,903.55,76.6,30-Nov-26,917.1,,10,221370*3,-49808,stop_loss,1.5% stop ₹917.10
 AXISBANK,Sell,27-Nov-26,1403.0,83.0,30-Nov-26,1424.04,,1,175375*3,-39459,stop_loss,"1.5% stop ₹1,424.04"
 PETRONET,Sell,16-Nov-26,328.7,78.4,30-Nov-26,333.63,,10,124906*3,-28104,stop_loss,1.5% stop ₹333.63
+NAM-INDIA,Buy,02-Nov-26,930.0,17.8,30-Nov-26,1001.5,30.6,20,116250*1,44688,smma_cross,"final lot booked — strong candle closed 990.15 below SMMA 21 ₹1,052.48"
+MANAPPURAM,Buy,27-Nov-26,282.25,27.2,30-Nov-26,278.02,25.7,1,169350*3,-38104,stop_loss,1.5% stop ₹278.02

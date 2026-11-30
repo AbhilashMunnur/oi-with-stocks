@@ -821,3 +821,25 @@ TECHM,Sell,22-Oct-26,1798.9,76.8,30-Nov-26,1583.03,,27,215868*1,129521,second_ta
 APLAPOLLO,Buy,25-Nov-26,1478.0,18.8,30-Nov-26,1551.9,,3,103460*1,25865,first_target,"lot 1 booked — 5% target ₹1,551.90"
 KARURVYSYA,Sell,18-Nov-26,385.5,63.2,30-Nov-26,366.22,,8,119505*1,29876,first_target,lot 1 booked — 5% target ₹366.22
 MAZDOCK,Buy,02-Nov-26,1742.0,22.2,30-Nov-26,1951.04,,20,78390*1,47034,second_target,"lot 2 booked — 12% target ₹1,951.04"
+NTPC,Buy,22-Oct-26,303.1,29.7,30-Nov-26,329.58,36.1,27,90930*1,39722,second_target,lot 2 booked — SMMA 50 ₹329.58
+TECHM,Sell,22-Oct-26,1798.9,76.8,30-Nov-26,937.6,9.4,27,215868*1,516780,rsi_target,final lot booked — RSI 9.4 reached 30
+IDFCFIRSTB,Buy,26-Oct-26,72.5,24.3,30-Nov-26,89.2,70.3,25,134488*1,154893,rsi_target,final lot booked — RSI 70.3 reached 70
+BOSCHLTD,Sell,05-Nov-26,52050.0,72.4,30-Nov-26,53200.0,84.3,17,156150*2,-34500,stop_loss,"candle stop — cash closed 53,100.00 above the entry-candle stop ₹53,091.00"
+PERSISTENT,Sell,06-Nov-26,6064.0,63.3,30-Nov-26,6338.0,80.2,16,151600*3,-102750,stop_loss,"candle stop — cash closed 6,441.50 above the entry-candle stop ₹6,240.00"
+HINDUNILVR,Sell,11-Nov-26,2021.0,69.9,30-Nov-26,2179.0,61.7,13,121260*3,-142200,stop_loss,"candle stop — cash closed 2,146.70 above the entry-candle stop ₹2,061.42"
+FORCEMOT,Sell,12-Nov-26,19993.0,74.2,30-Nov-26,21452.0,71.9,12,119958*3,-131310,stop_loss,"candle stop — cash closed 21,137.00 above the entry-candle stop ₹20,392.86"
+TRENT,Sell,12-Nov-26,3214.0,71.4,30-Nov-26,3375.0,73.7,12,144630*3,-108675,stop_loss,"candle stop — cash closed 3,309.00 above the entry-candle stop ₹3,278.28"
+NAVINFLUOR,Sell,13-Nov-26,9950.0,75.2,30-Nov-26,10375.0,68.7,11,149250*3,-95625,stop_loss,"candle stop — cash closed 10,390.50 above the entry-candle stop ₹10,149.00"
+PHOENIXLTD,Sell,13-Nov-26,2211.7,79.5,30-Nov-26,2314.7,79.1,11,154819*3,-108150,stop_loss,"candle stop — cash closed 2,331.60 above the entry-candle stop ₹2,292.00"
+PRESTIGE,Sell,13-Nov-26,1635.4,70.8,30-Nov-26,1845.1,74.4,11,147186*3,-283095,stop_loss,"candle stop — cash closed 1,891.90 above the entry-candle stop ₹1,695.20"
+ANGELONE,Sell,16-Nov-26,352.5,73.1,30-Nov-26,390.0,79.8,10,176250*3,-281250,stop_loss,candle stop — cash closed 385.50 above the entry-candle stop ₹359.55
+BANKBARODA,Sell,16-Nov-26,273.8,75.6,30-Nov-26,283.04,72.8,10,160173*3,-81081,stop_loss,candle stop — cash closed 283.00 above the entry-candle stop ₹279.28
+BSE,Sell,16-Nov-26,3940.0,74.8,30-Nov-26,4063.5,68.7,10,157600*3,-74100,stop_loss,"candle stop — cash closed 4,052.60 above the entry-candle stop ₹4,018.80"
+EICHERMOT,Sell,16-Nov-26,7700.0,63.4,30-Nov-26,8189.0,66.9,10,154000*3,-146700,stop_loss,"candle stop — cash closed 8,070.00 above the entry-candle stop ₹7,947.00"
+GLENMARK,Sell,16-Nov-26,2655.9,70.8,30-Nov-26,2835.4,82.9,10,199192*3,-201938,stop_loss,"candle stop — cash closed 2,779.00 above the entry-candle stop ₹2,709.02"
+ETERNAL,Sell,18-Nov-26,372.0,72.5,30-Nov-26,379.5,84.7,8,180420*3,-54562,stop_loss,candle stop — cash closed 381.80 above the entry-candle stop ₹379.44
+MANAPPURAM,Buy,20-Nov-26,283.3,34.9,30-Nov-26,273.1,25.7,6,169980*3,-91800,stop_loss,candle stop — cash closed 265.00 below the entry-candle stop ₹270.50
+FEDERALBNK,Sell,23-Nov-26,364.15,60.0,30-Nov-26,372.0,66.2,5,182075*3,-58875,stop_loss,candle stop — cash closed 377.60 above the entry-candle stop ₹376.20
+HDFCBANK,Sell,23-Nov-26,829.95,77.4,30-Nov-26,879.9,81.8,5,124492*3,-112387,stop_loss,candle stop — cash closed 874.30 above the entry-candle stop ₹850.35
+SHREECEM,Sell,23-Nov-26,25365.0,64.8,30-Nov-26,26255.0,56.9,5,126825*3,-66750,stop_loss,"candle stop — cash closed 26,185.00 above the entry-candle stop ₹25,872.30"
+OBEROIRLTY,Sell,27-Nov-26,1910.8,71.4,30-Nov-26,1980.0,65.1,1,133756*3,-72660,stop_loss,"candle stop — cash closed 1,985.90 above the entry-candle stop ₹1,949.02"
