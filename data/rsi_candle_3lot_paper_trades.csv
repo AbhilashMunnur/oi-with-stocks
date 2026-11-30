@@ -1124,3 +1124,4 @@ KARURVYSYA,Sell,18-Nov-26,385.5,63.2,30-Nov-26,366.22,,8,119505*1,29876,first_ta
 BOSCHLTD,Sell,05-Nov-26,52050.0,72.4,30-Nov-26,52830.75,,17,156150*2,-23422,stop_loss,"1.5% stop ₹52,830.75 (tightened after lot 1 booked)"
 PIIND,Buy,23-Nov-26,1585.5,23.8,30-Nov-26,1664.78,,5,71348*1,17837,first_target,"lot 1 booked — 5% target ₹1,664.78"
 MAZDOCK,Buy,02-Nov-26,1742.0,22.2,30-Nov-26,1951.04,,20,78390*1,47034,second_target,"lot 2 booked — 12% target ₹1,951.04"
+SBIN,Sell,27-Nov-26,1139.6,70.5,30-Nov-26,1156.69,,1,170940*3,-38461,stop_loss,"1.5% stop ₹1,156.69"
