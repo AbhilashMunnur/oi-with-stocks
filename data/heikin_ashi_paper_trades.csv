@@ -839,3 +839,7 @@ ADANIGREEN,Sell,12-Nov-26,1437.0,72.6,27-Nov-26,1329.72,,11,172440*1,64369,secon
 BANDHANBNK,Buy,28-Oct-26,157.08,28.6,27-Nov-26,166.52,36.9,22,113098*1,33984,smma_cross,final lot booked — strong candle closed 166.25 below SMMA 21 ₹168.38
 SHRIRAMFIN,Buy,30-Oct-26,834.5,17.2,27-Nov-26,922.0,28.4,20,137692*1,72188,smma_cross,final lot booked — strong candle closed 923.50 below SMMA 21 ₹956.30
 SWIGGY,Buy,26-Nov-26,185.17,26.5,27-Nov-26,182.39,20.3,1,71290*3,-16040,stop_loss,1.5% stop ₹182.39
+FORCEMOT,Sell,27-Nov-26,20147.0,79.1,30-Nov-26,20449.2,,1,120882*3,-27198,stop_loss,"1.5% stop ₹20,449.20"
+ICICIBANK,Sell,27-Nov-26,1613.0,86.1,30-Nov-26,1637.19,,1,225820*3,-50809,stop_loss,"1.5% stop ₹1,637.19"
+KOTAKBANK,Sell,27-Nov-26,506.35,89.5,30-Nov-26,513.95,,1,202540*3,-45571,stop_loss,1.5% stop ₹513.95
+ULTRACEMCO,Sell,27-Nov-26,12699.0,82.1,30-Nov-26,12889.48,,1,126990*3,-28573,stop_loss,"1.5% stop ₹12,889.48"

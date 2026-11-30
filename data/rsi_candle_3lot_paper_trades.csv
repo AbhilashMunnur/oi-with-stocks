@@ -1115,3 +1115,8 @@ MOTILALOFS,Sell,26-Nov-26,1233.0,69.8,27-Nov-26,1251.49,,1,191115*3,-43001,stop_
 NAVINFLUOR,Sell,19-Nov-26,10273.0,75.1,27-Nov-26,10427.09,,6,154095*3,-34671,stop_loss,"1.5% stop ₹10,427.09"
 CUB,Sell,23-Nov-26,245.8,65.7,27-Nov-26,233.51,,4,114297*1,28574,first_target,lot 1 booked — 5% target ₹233.51
 SHRIRAMFIN,Buy,26-Oct-26,831.15,26.4,27-Nov-26,922.0,28.4,24,137140*1,74951,smma_cross,final lot booked — strong candle closed 923.50 below SMMA 21 ₹956.30
+FORCEMOT,Sell,27-Nov-26,20147.0,65.3,30-Nov-26,20449.2,,1,120882*3,-27198,stop_loss,"1.5% stop ₹20,449.20"
+GODREJPROP,Sell,27-Nov-26,1967.6,74.4,30-Nov-26,1997.11,,1,127894*3,-28776,stop_loss,"1.5% stop ₹1,997.11"
+KOTAKBANK,Sell,27-Nov-26,506.35,71.2,30-Nov-26,513.95,,1,202540*3,-45571,stop_loss,1.5% stop ₹513.95
+MOTILALOFS,Sell,27-Nov-26,1231.6,67.7,30-Nov-26,1250.07,,1,190898*3,-42952,stop_loss,"1.5% stop ₹1,250.07"
+PRESTIGE,Sell,27-Nov-26,1812.0,74.8,30-Nov-26,1839.18,,1,163080*3,-36693,stop_loss,"1.5% stop ₹1,839.18"

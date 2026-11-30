@@ -816,3 +816,6 @@ CUB,Sell,23-Nov-26,245.8,65.7,27-Nov-26,233.51,,4,114297*1,28574,first_target,lo
 ADANIGREEN,Sell,11-Nov-26,1429.2,64.0,27-Nov-26,1329.72,,12,171504*1,59689,second_target,"lot 2 booked — SMMA 50 ₹1,329.72"
 HYUNDAI,Buy,26-Oct-26,1844.7,27.8,27-Nov-26,1986.3,33.0,24,101458*1,38940,smma_cross,"final lot booked — strong candle closed 2,006.00 below SMMA 21 ₹2,067.29"
 SHRIRAMFIN,Buy,26-Oct-26,831.15,26.4,27-Nov-26,922.0,28.4,24,137140*1,74951,smma_cross,final lot booked — strong candle closed 923.50 below SMMA 21 ₹956.30
+TECHM,Sell,22-Oct-26,1798.9,76.8,30-Nov-26,1708.95,,27,215868*1,53967,first_target,"lot 1 booked — 5% target ₹1,708.95"
+TECHM,Sell,22-Oct-26,1798.9,76.8,30-Nov-26,1583.03,,27,215868*1,129521,second_target,"lot 2 booked — 12% target ₹1,583.03"
+APLAPOLLO,Buy,25-Nov-26,1478.0,18.8,30-Nov-26,1551.9,,3,103460*1,25865,first_target,"lot 1 booked — 5% target ₹1,551.90"
