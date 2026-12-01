@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5059301.88,
-  "closed_count": 457,
+  "realised_pnl": 5048355.41,
+  "closed_count": 458,
   "day_date": "2026-12-01",
-  "day_realised_pnl": -35015.62,
-  "updated_at": "2026-12-01 11:31:22",
+  "day_realised_pnl": -45962.09,
+  "updated_at": "2026-12-01 12:01:05",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -2393,6 +2393,11 @@
       "symbol": "BSE",
       "exit_date": "2026-11-30",
       "pnl": -35901.0
+    },
+    {
+      "symbol": "PNB",
+      "exit_date": "2026-12-01",
+      "pnl": -54540.0
     }
   ],
   "qualify_skips": {
@@ -2412,34 +2417,33 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1236.7,
-    "ABCAPITAL": 421.6,
-    "APLAPOLLO": 1549.1,
-    "APOLLOHOSP": 9165.5,
+    "360ONE": 1236.2,
+    "ABCAPITAL": 421.25,
+    "APLAPOLLO": 1548.4,
+    "APOLLOHOSP": 9193.0,
     "ASIANPAINT": 2595.0,
     "BLUESTARCO": 1731.0,
-    "BRITANNIA": 5048.0,
-    "CONCOR": 426.7,
+    "BRITANNIA": 5031.0,
+    "CONCOR": 426.5,
     "CUB": 233.5,
     "DABUR": 414.1,
-    "DELHIVERY": 466.0,
-    "DLF": 812.0,
-    "DMART": 3569.7,
-    "FEDERALBNK": 365.0,
-    "LODHA": 1297.6,
-    "LTF": 273.1,
-    "M&M": 3401.8,
+    "DELHIVERY": 464.55,
+    "DLF": 810.3,
+    "DMART": 3564.5,
+    "FEDERALBNK": 365.35,
+    "LODHA": 1297.5,
+    "LTF": 273.7,
+    "M&M": 3388.0,
     "MANAPPURAM": 273.1,
-    "MARUTI": 13901.0,
-    "MAZDOCK": 1930.6,
-    "MCX": 4032.8,
-    "MFSL": 1437.0,
-    "NESTLEIND": 1323.9,
-    "PIIND": 1681.8,
-    "PNB": 152.65,
-    "SRF": 2576.7,
-    "TATAPOWER": 331.25,
-    "VOLTAS": 1204.5
+    "MARUTI": 13767.0,
+    "MAZDOCK": 1925.0,
+    "MCX": 4052.7,
+    "MFSL": 1428.1,
+    "NESTLEIND": 1320.3,
+    "PIIND": 1675.0,
+    "SRF": 2567.6,
+    "TATAPOWER": 330.25,
+    "VOLTAS": 1197.2
   },
   "positions": [
     {
@@ -2980,13 +2984,28 @@
       "entry_price": 14231.0,
       "entry_time": "2026-11-23 16:03:49",
       "lot_size": 50,
-      "lots_open": 3,
+      "lots_open": 1,
       "lots_total": 3,
       "expiry": "2027-01-25",
       "rsi_at_entry": 76.12925954445679,
       "strike": 0.0,
-      "margin_blocked": 426930.0,
-      "closed_legs": [],
+      "margin_blocked": 142310.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 13784.77,
+          "exit_time": "2026-12-01 12:01:05",
+          "reason": "first_target",
+          "pnl": 22311.72
+        },
+        {
+          "lots": 1,
+          "exit_price": 13805.36,
+          "exit_time": "2026-12-01 12:01:05",
+          "reason": "second_target",
+          "pnl": 21281.81
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
@@ -3012,23 +3031,6 @@
           "pnl": 17836.88
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "PNB",
-      "direction": "SHORT",
-      "entry_price": 151.5,
-      "entry_time": "2026-11-23 16:03:49",
-      "lot_size": 8000,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 86.27177341436101,
-      "strike": 0.0,
-      "margin_blocked": 727200.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
