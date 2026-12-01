@@ -867,3 +867,6 @@ MAXHEALTH,Sell,30-Nov-26,1077.5,83.7,01-Dec-26,1052.7,,1,113138*1,13017,second_t
 HAVELLS,Sell,25-Nov-26,1188.6,71.3,01-Dec-26,1129.17,,4,118860*1,29715,first_target,"lot 1 booked — 5% target ₹1,129.17"
 CANBK,Sell,25-Nov-26,134.58,78.6,01-Dec-26,136.6,,4,181683*3,-40879,stop_loss,1.5% stop ₹136.60
 CUB,Sell,26-Nov-26,238.82,71.4,01-Dec-26,228.56,,3,111051*1,23864,first_target,lot 1 booked — SMMA 21 ₹228.56
+HAVELLS,Sell,25-Nov-26,1188.6,71.3,01-Dec-26,1150.02,25.4,4,118860*1,19289,second_target,"lot 2 booked — SMMA 50 ₹1,150.02"
+HAVELLS,Sell,25-Nov-26,1188.6,71.3,01-Dec-26,1131.5,25.4,4,118860*1,28550,rsi_target,final lot booked — RSI 25.4 reached 30
+OIL,Buy,26-Nov-26,427.9,27.3,01-Dec-26,445.93,42.7,3,119812*1,25247,first_target,lot 1 booked — SMMA 21 ₹445.93
