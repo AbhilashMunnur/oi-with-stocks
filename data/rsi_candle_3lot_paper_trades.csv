@@ -1129,3 +1129,4 @@ TCS,Sell,27-Nov-26,2592.5,70.9,30-Nov-26,2631.39,,1,129625*3,-29166,stop_loss,"1
 FEDERALBNK,Sell,23-Nov-26,364.15,60.0,30-Nov-26,369.61,,5,182075*3,-40967,stop_loss,1.5% stop ₹369.61
 HINDZINC,Buy,23-Oct-26,501.0,29.1,30-Nov-26,546.0,44.9,26,122745*1,55125,smma_cross,final lot booked — strong candle closed 542.00 below SMMA 21 ₹544.58
 IDFCFIRSTB,Buy,26-Oct-26,72.5,24.3,30-Nov-26,89.2,70.3,25,134488*1,154893,rsi_target,final lot booked — RSI 70.3 reached 70
+NAVINFLUOR,Sell,30-Nov-26,10375.0,71.1,01-Dec-26,10530.62,,1,155625*3,-35016,stop_loss,"1.5% stop ₹10,530.62"

@@ -853,3 +853,7 @@ AXISBANK,Sell,27-Nov-26,1403.0,83.0,30-Nov-26,1424.04,,1,175375*3,-39459,stop_lo
 PETRONET,Sell,16-Nov-26,328.7,78.4,30-Nov-26,333.63,,10,124906*3,-28104,stop_loss,1.5% stop ₹333.63
 NAM-INDIA,Buy,02-Nov-26,930.0,17.8,30-Nov-26,1001.5,30.6,20,116250*1,44688,smma_cross,"final lot booked — strong candle closed 990.15 below SMMA 21 ₹1,052.48"
 MANAPPURAM,Buy,27-Nov-26,282.25,27.2,30-Nov-26,278.02,25.7,1,169350*3,-38104,stop_loss,1.5% stop ₹278.02
+PNB,Sell,25-Nov-26,149.22,90.7,01-Dec-26,151.46,,4,238752*3,-53719,stop_loss,1.5% stop ₹151.46
+ABCAPITAL,Sell,26-Nov-26,419.65,73.7,01-Dec-26,425.94,,3,130092*3,-29271,stop_loss,1.5% stop ₹425.94
+INDHOTEL,Sell,26-Nov-26,898.05,84.2,01-Dec-26,911.52,,3,179610*3,-40412,stop_loss,1.5% stop ₹911.52
+MARICO,Sell,30-Nov-26,925.15,78.9,01-Dec-26,939.03,,1,222036*3,-49958,stop_loss,1.5% stop ₹939.03
