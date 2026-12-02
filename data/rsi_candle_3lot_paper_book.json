@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5587023.23,
-  "closed_count": 750,
+  "realised_pnl": 5788834.48,
+  "closed_count": 752,
   "day_date": "2026-12-02",
-  "day_realised_pnl": -44071.05,
-  "updated_at": "2026-12-02 15:01:01",
+  "day_realised_pnl": 157740.2,
+  "updated_at": "2026-12-02 15:15:21",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -3322,6 +3322,11 @@
       "pnl": -25664.63
     },
     {
+      "symbol": "OBEROIRLTY",
+      "exit_date": "2026-12-02",
+      "pnl": 204079.31
+    },
+    {
       "symbol": "BEL",
       "exit_date": "2026-09-29",
       "pnl": 16055.6
@@ -3330,6 +3335,11 @@
       "symbol": "BEL",
       "exit_date": "2026-10-22",
       "pnl": -24008.4
+    },
+    {
+      "symbol": "BEL",
+      "exit_date": "2026-12-02",
+      "pnl": 148528.03
     },
     {
       "symbol": "MANAPPURAM",
@@ -3913,55 +3923,53 @@
     "VBL": 2
   },
   "last_marks": {
-    "360ONE": 1217.6,
-    "ABCAPITAL": 415.3,
-    "ADANIENT": 2622.2,
-    "APOLLOHOSP": 9101.0,
-    "AUBANK": 971.2,
-    "BAJAJFINSV": 1817.0,
-    "BEL": 418.6,
-    "BLUESTARCO": 1738.0,
-    "BRITANNIA": 4889.8,
-    "CANBK": 132.0,
-    "CHOLAFIN": 1778.6,
-    "CIPLA": 1441.6,
-    "CONCOR": 415.0,
-    "CUB": 234.86,
-    "DABUR": 414.6,
-    "DELHIVERY": 455.45,
-    "DLF": 800.15,
-    "DMART": 3547.5,
-    "GODREJCP": 925.55,
-    "HEROMOTOCO": 5419.5,
+    "360ONE": 1217.3,
+    "ABCAPITAL": 415.5,
+    "ADANIENT": 2624.7,
+    "APOLLOHOSP": 9115.0,
+    "AUBANK": 969.6,
+    "BAJAJFINSV": 1815.0,
+    "BLUESTARCO": 1740.3,
+    "BRITANNIA": 4892.3,
+    "CANBK": 131.87,
+    "CHOLAFIN": 1777.9,
+    "CIPLA": 1447.0,
+    "CONCOR": 416.0,
+    "CUB": 234.78,
+    "DABUR": 413.5,
+    "DELHIVERY": 456.85,
+    "DLF": 799.0,
+    "DMART": 3547.2,
+    "GODREJCP": 924.55,
+    "HEROMOTOCO": 5426.0,
     "ICICILIFE": 485.1,
-    "INDHOTEL": 921.6,
-    "IOC": 142.71,
-    "KARURVYSYA": 357.15,
-    "KPITTECH": 516.8,
-    "LICHSGFIN": 615.0,
-    "LODHA": 1251.0,
-    "LTF": 269.9,
-    "MARUTI": 13646.0,
-    "MAXHEALTH": 1044.1,
-    "MAZDOCK": 1913.0,
-    "MCX": 3958.0,
-    "MFSL": 1409.6,
-    "NATIONALUM": 307.55,
-    "NESTLEIND": 1287.4,
-    "OBEROIRLTY": 1958.0,
-    "OFSS": 9772.5,
-    "ONGC": 222.15,
-    "PAGEIND": 31705.0,
-    "PHOENIXLTD": 2265.0,
-    "PIIND": 1639.5,
-    "POWERGRID": 269.05,
+    "INDHOTEL": 923.9,
+    "IOC": 143.06,
+    "KARURVYSYA": 356.0,
+    "KPITTECH": 516.85,
+    "LICHSGFIN": 610.5,
+    "LODHA": 1250.1,
+    "LTF": 269.55,
+    "MARUTI": 13654.0,
+    "MAXHEALTH": 1044.5,
+    "MAZDOCK": 1914.9,
+    "MCX": 3964.6,
+    "MFSL": 1404.5,
+    "NATIONALUM": 307.15,
+    "NESTLEIND": 1286.5,
+    "OFSS": 9777.5,
+    "ONGC": 222.24,
+    "PAGEIND": 31965.0,
+    "PHOENIXLTD": 2266.1,
+    "PIIND": 1638.6,
+    "POWERGRID": 268.35,
     "PRESTIGE": 1797.9,
-    "SRF": 2609.3,
-    "TATAELXSI": 3865.5,
-    "TATAPOWER": 329.0,
-    "TATASTEEL": 163.36,
-    "VMM": 92.7,
-    "VOLTAS": 1193.0
+    "SRF": 2611.5,
+    "TATAELXSI": 3862.8,
+    "TATAPOWER": 329.25,
+    "TATASTEEL": 163.44,
+    "VMM": 93.28,
+    "VOLTAS": 1196.0
   },
   "positions": [
     {
@@ -4207,38 +4215,6 @@
       "stop_price": null
     },
     {
-      "symbol": "BEL",
-      "direction": "LONG",
-      "entry_price": 364.3,
-      "entry_time": "2026-10-23 19:32:46",
-      "lot_size": 1425,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 32.454549915517845,
-      "strike": 0.0,
-      "margin_blocked": 103825.5,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 382.52,
-          "exit_time": "2026-11-02 12:30:15",
-          "reason": "first_target",
-          "pnl": 25956.38
-        },
-        {
-          "lots": 1,
-          "exit_price": 395.67,
-          "exit_time": "2026-11-04 17:39:19",
-          "reason": "second_target",
-          "pnl": 44695.4
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "DMART",
       "direction": "LONG",
       "entry_price": 3180.0,
@@ -4296,38 +4272,6 @@
           "exit_time": "2026-11-25 10:00:10",
           "reason": "second_target",
           "pnl": 71124.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "direction": "LONG",
-      "entry_price": 1606.4,
-      "entry_time": "2026-10-23 19:32:46",
-      "lot_size": 350,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 28.519545370707704,
-      "strike": 0.0,
-      "margin_blocked": 112448.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1686.72,
-          "exit_time": "2026-11-03 10:30:19",
-          "reason": "first_target",
-          "pnl": 28112.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 1755.06,
-          "exit_time": "2026-11-05 09:32:27",
-          "reason": "second_target",
-          "pnl": 52032.31
         }
       ],
       "priced_on": "futures",
