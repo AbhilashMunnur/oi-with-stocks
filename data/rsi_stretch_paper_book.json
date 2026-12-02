@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4997814.11,
-  "closed_count": 459,
+  "realised_pnl": 4961046.86,
+  "closed_count": 460,
   "day_date": "2026-12-02",
-  "day_realised_pnl": -50541.3,
-  "updated_at": "2026-12-02 12:31:17",
+  "day_realised_pnl": -87308.55,
+  "updated_at": "2026-12-02 13:01:09",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1851,6 +1851,11 @@
       "pnl": 337368.97
     },
     {
+      "symbol": "MANAPPURAM",
+      "exit_date": "2026-12-02",
+      "pnl": -36767.25
+    },
+    {
       "symbol": "BEL",
       "exit_date": "2026-09-29",
       "pnl": 15711.53
@@ -2423,36 +2428,35 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1217.5,
-    "ABCAPITAL": 417.5,
-    "APLAPOLLO": 1623.2,
-    "APOLLOHOSP": 9099.0,
-    "ASIANPAINT": 2581.0,
-    "BLUESTARCO": 1730.0,
-    "BRITANNIA": 4897.0,
-    "CONCOR": 417.15,
-    "CUB": 233.2,
-    "DABUR": 411.0,
-    "DELHIVERY": 455.75,
-    "DLF": 801.6,
-    "DMART": 3521.7,
-    "FEDERALBNK": 358.85,
+    "360ONE": 1217.6,
+    "ABCAPITAL": 416.7,
+    "APLAPOLLO": 1626.8,
+    "APOLLOHOSP": 9099.5,
+    "ASIANPAINT": 2598.8,
+    "BLUESTARCO": 1734.0,
+    "BRITANNIA": 4895.0,
+    "CONCOR": 418.7,
+    "CUB": 233.56,
+    "DABUR": 413.0,
+    "DELHIVERY": 456.05,
+    "DLF": 804.35,
+    "DMART": 3532.5,
+    "FEDERALBNK": 360.15,
     "ICICILIFE": 488.0,
-    "LODHA": 1246.8,
-    "LTF": 269.8,
-    "M&M": 3417.0,
-    "MANAPPURAM": 273.1,
-    "MARUTI": 13709.0,
-    "MAZDOCK": 1927.4,
+    "LODHA": 1256.2,
+    "LTF": 271.65,
+    "M&M": 3425.2,
+    "MARUTI": 13729.0,
+    "MAZDOCK": 1923.5,
     "MCX": 3970.0,
     "MFSL": 1404.8,
-    "NESTLEIND": 1287.3,
+    "NESTLEIND": 1293.0,
     "OBEROIRLTY": 1980.6,
-    "PIIND": 1645.9,
+    "PIIND": 1654.0,
     "PRESTIGE": 1794.0,
-    "SRF": 2578.5,
-    "TATAPOWER": 329.9,
-    "VOLTAS": 1186.4
+    "SRF": 2587.3,
+    "TATAPOWER": 330.0,
+    "VOLTAS": 1189.1
   },
   "positions": [
     {
@@ -3065,23 +3069,6 @@
           "pnl": 25865.0
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "MANAPPURAM",
-      "direction": "LONG",
-      "entry_price": 272.35,
-      "entry_time": "2026-11-25 15:58:20",
-      "lot_size": 3000,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 29.076521428245982,
-      "strike": 0.0,
-      "margin_blocked": 490230.00000000006,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
