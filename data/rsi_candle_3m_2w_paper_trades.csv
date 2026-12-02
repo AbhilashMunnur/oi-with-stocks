@@ -848,3 +848,4 @@ MARICO,Sell,11-Nov-26,916.65,76.2,01-Dec-26,949.9,73.2,14,219996*3,-119700,stop_
 KOTAKBANK,Sell,18-Nov-26,502.85,76.9,01-Dec-26,524.6,89.8,9,201140*3,-130500,stop_loss,candle stop — cash closed 519.70 above the entry-candle stop ₹512.91
 MAHABANK,Sell,18-Nov-26,97.24,74.9,01-Dec-26,100.25,83.7,9,126412*3,-58695,stop_loss,candle stop — cash closed 99.72 above the entry-candle stop ₹99.18
 NAVINFLUOR,Sell,30-Nov-26,10375.0,71.1,01-Dec-26,10700.0,72.9,1,155625*3,-73125,stop_loss,"candle stop — cash closed 10,609.00 above the entry-candle stop ₹10,582.50"
+HEROMOTOCO,Sell,27-Nov-26,5765.0,66.9,02-Dec-26,5476.75,,3,172950*1,43238,first_target,"lot 1 booked — 5% target ₹5,476.75"
