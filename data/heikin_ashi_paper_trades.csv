@@ -870,3 +870,5 @@ CUB,Sell,26-Nov-26,238.82,71.4,01-Dec-26,228.56,,3,111051*1,23864,first_target,l
 HAVELLS,Sell,25-Nov-26,1188.6,71.3,01-Dec-26,1150.02,25.4,4,118860*1,19289,second_target,"lot 2 booked — SMMA 50 ₹1,150.02"
 HAVELLS,Sell,25-Nov-26,1188.6,71.3,01-Dec-26,1131.5,25.4,4,118860*1,28550,rsi_target,final lot booked — RSI 25.4 reached 30
 OIL,Buy,26-Nov-26,427.9,27.3,01-Dec-26,445.93,42.7,3,119812*1,25247,first_target,lot 1 booked — SMMA 21 ₹445.93
+CUMMINSIND,Buy,20-Nov-26,4149.4,28.3,02-Dec-26,4356.87,,8,82988*1,20747,first_target,"lot 1 booked — 5% target ₹4,356.87"
+TATASTEEL,Buy,27-Nov-26,165.31,26.6,02-Dec-26,162.83,,3,90920*3,-20457,stop_loss,1.5% stop ₹162.83
