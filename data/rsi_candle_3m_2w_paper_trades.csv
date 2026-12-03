@@ -851,3 +851,4 @@ NAVINFLUOR,Sell,30-Nov-26,10375.0,71.1,01-Dec-26,10700.0,72.9,1,155625*3,-73125,
 HEROMOTOCO,Sell,27-Nov-26,5765.0,66.9,02-Dec-26,5476.75,,3,172950*1,43238,first_target,"lot 1 booked — 5% target ₹5,476.75"
 BEL,Buy,23-Oct-26,364.3,32.5,02-Dec-26,418.95,70.8,28,103826*1,77876,rsi_target,final lot booked — RSI 70.8 reached 70
 CUB,Sell,23-Nov-26,245.8,65.7,03-Dec-26,223.06,,8,114297*1,52878,second_target,lot 2 booked — SMMA 50 ₹223.06
+KARURVYSYA,Sell,18-Nov-26,385.5,63.2,03-Dec-26,343.2,,11,119505*1,65571,second_target,lot 2 booked — SMMA 50 ₹343.20
