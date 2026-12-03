@@ -876,3 +876,4 @@ TATAPOWER,Buy,01-Dec-26,337.5,27.7,02-Dec-26,332.44,,1,97875*3,-22022,stop_loss,
 SBILIFE,Buy,26-Oct-26,1658.6,27.7,02-Dec-26,1849.0,71.5,27,124395*1,71400,rsi_target,final lot booked — RSI 71.5 reached 70
 HINDUNILVR,Buy,28-Oct-26,1812.6,27.9,02-Dec-26,2147.2,71.0,25,108756*1,100380,rsi_target,final lot booked — RSI 71.0 reached 70
 OBEROIRLTY,Buy,28-Oct-26,1618.0,24.2,02-Dec-26,1960.4,71.0,25,113260*1,119840,rsi_target,final lot booked — RSI 71.0 reached 70
+HEROMOTOCO,Sell,30-Nov-26,5620.5,72.1,03-Dec-26,5393.55,,3,168615*1,34042,first_target,"lot 1 booked — SMMA 21 ₹5,393.55"
