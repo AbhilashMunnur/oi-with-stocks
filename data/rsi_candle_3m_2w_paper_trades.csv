@@ -852,3 +852,6 @@ HEROMOTOCO,Sell,27-Nov-26,5765.0,66.9,02-Dec-26,5476.75,,3,172950*1,43238,first_
 BEL,Buy,23-Oct-26,364.3,32.5,02-Dec-26,418.95,70.8,28,103826*1,77876,rsi_target,final lot booked — RSI 70.8 reached 70
 CUB,Sell,23-Nov-26,245.8,65.7,03-Dec-26,223.06,,8,114297*1,52878,second_target,lot 2 booked — SMMA 50 ₹223.06
 KARURVYSYA,Sell,18-Nov-26,385.5,63.2,03-Dec-26,343.2,,11,119505*1,65571,second_target,lot 2 booked — SMMA 50 ₹343.20
+APOLLOHOSP,Buy,22-Oct-26,7714.5,35.9,03-Dec-26,9395.0,71.7,30,192862*1,210062,rsi_target,final lot booked — RSI 71.7 reached 70
+SRF,Buy,23-Oct-26,2344.2,33.6,03-Dec-26,2645.4,72.2,29,93768*1,60240,rsi_target,final lot booked — RSI 72.2 reached 70
+MAXHEALTH,Buy,28-Oct-26,865.7,40.9,03-Dec-26,1113.6,73.0,26,90898*1,130147,rsi_target,final lot booked — RSI 73.0 reached 70

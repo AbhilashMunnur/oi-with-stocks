@@ -880,3 +880,5 @@ HEROMOTOCO,Sell,30-Nov-26,5620.5,72.1,03-Dec-26,5393.55,,3,168615*1,34042,first_
 CUB,Sell,26-Nov-26,238.82,71.4,03-Dec-26,223.06,,5,111051*1,36650,second_target,lot 2 booked — SMMA 50 ₹223.06
 SUZLON,Buy,03-Nov-26,36.04,22.8,03-Dec-26,35.5,,22,91542*2,-13731,stop_loss,1.5% stop ₹35.50 (tightened after lot 1 booked)
 KARURVYSYA,Sell,19-Nov-26,389.85,71.6,03-Dec-26,343.2,,10,120854*1,72314,second_target,lot 2 booked — SMMA 50 ₹343.20
+APOLLOHOSP,Buy,23-Oct-26,7778.5,17.5,03-Dec-26,9395.0,71.7,29,194462*1,202062,rsi_target,final lot booked — RSI 71.7 reached 70
+SRF,Buy,28-Oct-26,2369.0,19.8,03-Dec-26,2646.4,72.2,26,94760*1,55480,rsi_target,final lot booked — RSI 72.2 reached 70
