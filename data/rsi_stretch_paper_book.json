@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4973085.84,
-  "closed_count": 461,
+  "realised_pnl": 4957540.21,
+  "closed_count": 462,
   "day_date": "2026-12-03",
-  "day_realised_pnl": 12038.98,
-  "updated_at": "2026-12-03 12:31:12",
+  "day_realised_pnl": -3506.65,
+  "updated_at": "2026-12-03 13:00:20",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1977,6 +1977,11 @@
       "pnl": -25326.56
     },
     {
+      "symbol": "CONCOR",
+      "exit_date": "2026-12-03",
+      "pnl": 10363.75
+    },
+    {
       "symbol": "RELIANCE",
       "exit_date": "2026-10-01",
       "pnl": -26964.0
@@ -2434,34 +2439,33 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1221.7,
-    "ABCAPITAL": 418.95,
+    "360ONE": 1214.0,
+    "ABCAPITAL": 418.5,
     "APLAPOLLO": 1598.0,
-    "APOLLOHOSP": 9309.0,
-    "ASIANPAINT": 2593.7,
-    "BLUESTARCO": 1733.6,
-    "BRITANNIA": 4850.0,
-    "CONCOR": 409.2,
-    "CUB": 221.64,
-    "DABUR": 411.0,
-    "DELHIVERY": 457.15,
+    "APOLLOHOSP": 9315.5,
+    "ASIANPAINT": 2588.1,
+    "BLUESTARCO": 1736.7,
+    "BRITANNIA": 4847.1,
+    "CUB": 221.66,
+    "DABUR": 412.0,
+    "DELHIVERY": 458.1,
     "DLF": 801.05,
-    "DMART": 3555.2,
-    "FEDERALBNK": 348.95,
+    "DMART": 3542.4,
+    "FEDERALBNK": 348.3,
     "ICICILIFE": 479.35,
-    "LODHA": 1250.0,
-    "LTF": 266.2,
-    "M&M": 3402.0,
-    "MARUTI": 13700.0,
-    "MAZDOCK": 1946.2,
+    "LODHA": 1249.4,
+    "LTF": 266.5,
+    "M&M": 3398.8,
+    "MARUTI": 13686.0,
+    "MAZDOCK": 1935.6,
     "MFSL": 1388.8,
-    "NESTLEIND": 1294.2,
+    "NESTLEIND": 1287.4,
     "OBEROIRLTY": 1957.1,
-    "PIIND": 1659.0,
+    "PIIND": 1647.0,
     "PRESTIGE": 1797.9,
-    "SRF": 2605.9,
-    "TATAPOWER": 329.1,
-    "VOLTAS": 1210.1
+    "SRF": 2621.8,
+    "TATAPOWER": 328.9,
+    "VOLTAS": 1213.6
   },
   "positions": [
     {
@@ -2650,31 +2654,6 @@
           "exit_time": "2026-11-25 15:58:20",
           "reason": "second_target",
           "pnl": 53209.21
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "CONCOR",
-      "direction": "LONG",
-      "entry_price": 414.55,
-      "entry_time": "2026-10-26 21:50:04",
-      "lot_size": 1250,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 24.977489531214374,
-      "strike": 0.0,
-      "margin_blocked": 207275.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 435.28,
-          "exit_time": "2026-11-03 11:00:27",
-          "reason": "first_target",
-          "pnl": 25909.38
         }
       ],
       "priced_on": "futures",
