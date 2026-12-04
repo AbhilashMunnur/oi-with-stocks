@@ -860,3 +860,5 @@ OFSS,Buy,26-Oct-26,9897.0,36.1,03-Dec-26,9598.5,,28,197940*3,-89550,stop_loss,"c
 SONACOMS,Sell,12-Nov-26,926.55,68.9,03-Dec-26,971.6,,15,227005*3,-165559,stop_loss,candle stop — cash closed 969.00 above the entry-candle stop ₹945.08
 UNOMINDA,Sell,16-Nov-26,1355.0,78.1,03-Dec-26,1447.1,,13,149050*3,-151965,stop_loss,"candle stop — cash closed 1,430.00 above the entry-candle stop ₹1,398.90"
 TECHM,Buy,30-Nov-26,937.6,15.5,03-Dec-26,908.9,,3,225024*3,-103320,stop_loss,candle stop — cash closed 896.00 below the entry-candle stop ₹897.90
+INDUSINDBK,Sell,23-Nov-26,975.0,70.2,04-Dec-26,926.25,,9,136500*1,34125,first_target,lot 1 booked — 5% target ₹926.25
+INDUSINDBK,Sell,23-Nov-26,975.0,70.2,04-Dec-26,956.47,,9,136500*1,12972,second_target,lot 2 booked — SMMA 50 ₹956.47
