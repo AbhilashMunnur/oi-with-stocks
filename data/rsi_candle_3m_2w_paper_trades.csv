@@ -863,3 +863,8 @@ TECHM,Buy,30-Nov-26,937.6,15.5,03-Dec-26,908.9,,3,225024*3,-103320,stop_loss,can
 INDUSINDBK,Sell,23-Nov-26,975.0,70.2,04-Dec-26,926.25,,9,136500*1,34125,first_target,lot 1 booked — 5% target ₹926.25
 INDUSINDBK,Sell,23-Nov-26,975.0,70.2,04-Dec-26,956.47,,9,136500*1,12972,second_target,lot 2 booked — SMMA 50 ₹956.47
 ULTRACEMCO,Sell,23-Nov-26,12789.0,75.0,04-Dec-26,12149.55,,9,127890*1,31973,first_target,"lot 1 booked — 5% target ₹12,149.55"
+POWERGRID,Buy,09-Oct-26,249.55,28.5,04-Dec-26,263.2,36.6,40,94829*1,25935,smma_cross,final lot booked — strong candle closed 261.55 below SMMA 21 ₹262.95
+BAJAJFINSV,Buy,23-Oct-26,1671.1,29.7,04-Dec-26,1791.1,30.8,30,100266*1,36000,smma_cross,"final lot booked — strong candle closed 1,776.60 below SMMA 21 ₹1,822.66"
+POLYCAB,Buy,26-Oct-26,7775.0,26.7,04-Dec-26,7346.0,21.2,29,194375*2,-107250,stop_loss,"candle stop — cash closed 7,349.00 below the entry-candle stop ₹7,372.50"
+CHOLAFIN,Buy,28-Oct-26,1565.1,45.7,04-Dec-26,1741.0,40.3,27,195638*1,109938,smma_cross,"final lot booked — strong candle closed 1,732.70 below SMMA 21 ₹1,753.23"
+BANKINDIA,Sell,23-Nov-26,162.02,77.5,04-Dec-26,171.17,80.1,9,168501*3,-142740,stop_loss,candle stop — cash closed 168.59 above the entry-candle stop ₹165.68

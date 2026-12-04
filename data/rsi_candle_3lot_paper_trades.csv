@@ -1147,3 +1147,5 @@ CONCOR,Buy,26-Oct-26,414.55,25.0,03-Dec-26,408.33,,28,103638*2,-15546,stop_loss,
 APOLLOHOSP,Buy,22-Oct-26,7714.5,35.9,03-Dec-26,9395.0,71.7,30,192862*1,210062,rsi_target,final lot booked — RSI 71.7 reached 70
 SRF,Buy,26-Oct-26,2359.0,29.7,03-Dec-26,2646.4,72.2,28,94360*1,57480,rsi_target,final lot booked — RSI 72.2 reached 70
 MAXHEALTH,Buy,28-Oct-26,865.7,40.9,03-Dec-26,1113.7,73.0,26,90898*1,130200,rsi_target,final lot booked — RSI 73.0 reached 70
+BAJAJFINSV,Buy,23-Oct-26,1671.1,29.7,04-Dec-26,1791.1,30.8,30,100266*1,36000,smma_cross,"final lot booked — strong candle closed 1,776.60 below SMMA 21 ₹1,822.66"
+CHOLAFIN,Buy,28-Oct-26,1565.1,45.7,04-Dec-26,1741.0,40.3,27,195638*1,109938,smma_cross,"final lot booked — strong candle closed 1,732.70 below SMMA 21 ₹1,753.23"

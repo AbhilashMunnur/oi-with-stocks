@@ -885,3 +885,5 @@ SRF,Buy,28-Oct-26,2369.0,19.8,03-Dec-26,2646.4,72.2,26,94760*1,55480,rsi_target,
 NATIONALUM,Buy,27-Nov-26,306.25,27.7,04-Dec-26,301.66,,5,114844*3,-25840,stop_loss,1.5% stop ₹301.66
 OFSS,Buy,30-Nov-26,9670.0,26.3,04-Dec-26,9524.95,,4,96700*3,-21757,stop_loss,"1.5% stop ₹9,524.95"
 PREMIERENE,Buy,30-Nov-26,834.5,27.8,04-Dec-26,821.98,,4,108485*3,-24409,stop_loss,1.5% stop ₹821.98
+CHOLAFIN,Buy,28-Oct-26,1565.1,17.3,04-Dec-26,1741.0,40.3,27,195638*1,109938,smma_cross,"final lot booked — strong candle closed 1,732.70 below SMMA 21 ₹1,753.23"
+BAJAJFINSV,Buy,29-Oct-26,1691.7,17.5,04-Dec-26,1791.1,30.8,26,101502*1,29820,smma_cross,"final lot booked — strong candle closed 1,776.60 below SMMA 21 ₹1,822.66"
