@@ -862,3 +862,4 @@ UNOMINDA,Sell,16-Nov-26,1355.0,78.1,03-Dec-26,1447.1,,13,149050*3,-151965,stop_l
 TECHM,Buy,30-Nov-26,937.6,15.5,03-Dec-26,908.9,,3,225024*3,-103320,stop_loss,candle stop — cash closed 896.00 below the entry-candle stop ₹897.90
 INDUSINDBK,Sell,23-Nov-26,975.0,70.2,04-Dec-26,926.25,,9,136500*1,34125,first_target,lot 1 booked — 5% target ₹926.25
 INDUSINDBK,Sell,23-Nov-26,975.0,70.2,04-Dec-26,956.47,,9,136500*1,12972,second_target,lot 2 booked — SMMA 50 ₹956.47
+ULTRACEMCO,Sell,23-Nov-26,12789.0,75.0,04-Dec-26,12149.55,,9,127890*1,31973,first_target,"lot 1 booked — 5% target ₹12,149.55"
