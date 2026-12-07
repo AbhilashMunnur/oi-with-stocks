@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 1315985.61,
-  "closed_count": 570,
+  "realised_pnl": 917075.61,
+  "closed_count": 577,
   "day_date": "2026-12-07",
-  "day_realised_pnl": 0.0,
-  "updated_at": "2026-12-07 15:00:02",
+  "day_realised_pnl": -398910.0,
+  "updated_at": "2026-12-07 17:02:22",
   "blocked_reentry": [],
   "session_dates": [
     "2026-08-04",
@@ -634,6 +634,11 @@
       "pnl": 161047.8
     },
     {
+      "symbol": "COFORGE",
+      "exit_date": "2026-12-07",
+      "pnl": -123770.75
+    },
+    {
       "symbol": "HAVELLS",
       "exit_date": "2026-08-05",
       "pnl": 0.0
@@ -1057,6 +1062,11 @@
       "symbol": "HCLTECH",
       "exit_date": "2026-10-21",
       "pnl": -42120.0
+    },
+    {
+      "symbol": "HCLTECH",
+      "exit_date": "2026-12-07",
+      "pnl": -45528.67
     },
     {
       "symbol": "SHRIRAMFIN",
@@ -1669,6 +1679,11 @@
       "pnl": -84187.5
     },
     {
+      "symbol": "DRREDDY",
+      "exit_date": "2026-12-07",
+      "pnl": -109125.0
+    },
+    {
       "symbol": "BHARATFORG",
       "exit_date": "2026-09-28",
       "pnl": 146206.97
@@ -1789,6 +1804,11 @@
       "pnl": -113685.0
     },
     {
+      "symbol": "GODREJPROP",
+      "exit_date": "2026-12-07",
+      "pnl": 170235.0
+    },
+    {
       "symbol": "PREMIERENE",
       "exit_date": "2026-09-29",
       "pnl": -48360.0
@@ -1864,6 +1884,11 @@
       "pnl": -101955.0
     },
     {
+      "symbol": "INDUSINDBK",
+      "exit_date": "2026-12-07",
+      "pnl": 70092.22
+    },
+    {
       "symbol": "OBEROIRLTY",
       "exit_date": "2026-09-29",
       "pnl": 76842.28
@@ -1887,6 +1912,11 @@
       "symbol": "TCS",
       "exit_date": "2026-11-23",
       "pnl": 145565.8
+    },
+    {
+      "symbol": "TCS",
+      "exit_date": "2026-12-07",
+      "pnl": -63375.0
     },
     {
       "symbol": "LICHSGFIN",
@@ -2587,6 +2617,11 @@
       "symbol": "OFSS",
       "exit_date": "2026-12-03",
       "pnl": -89550.0
+    },
+    {
+      "symbol": "AXISBANK",
+      "exit_date": "2026-12-07",
+      "pnl": -88875.0
     }
   ],
   "qualify_skips": {
@@ -2596,77 +2631,72 @@
     "RECLTD": 3
   },
   "last_marks": {
-    "360ONE": 1227.8,
-    "ABCAPITAL": 413.5,
-    "ADANIENT": 2626.3,
-    "ADANIGREEN": 1214.1,
-    "ADANIPORTS": 1937.9,
-    "ANGELONE": 386.2,
-    "APLAPOLLO": 1543.6,
-    "ASIANPAINT": 2583.0,
-    "ATHERENERG": 1945.0,
-    "AUBANK": 974.1,
-    "AXISBANK": 1456.0,
-    "BHARATFORG": 1833.0,
-    "BLUESTARCO": 1761.8,
-    "BRITANNIA": 4936.1,
-    "CANBK": 135.08,
-    "CDSL": 1428.0,
-    "CIPLA": 1501.3,
-    "COFORGE": 2262.1,
-    "CUB": 218.75,
-    "CUMMINSIND": 4352.4,
-    "DABUR": 411.95,
-    "DELHIVERY": 465.2,
-    "DLF": 788.9,
-    "DMART": 3523.7,
-    "DRREDDY": 1448.2,
-    "GODREJCP": 928.45,
-    "GODREJPROP": 1804.2,
-    "HCLTECH": 1517.8,
-    "HEROMOTOCO": 5508.0,
+    "360ONE": 1223.9,
+    "ABCAPITAL": 413.45,
+    "ACUTAAS": 3936.7,
+    "ADANIENT": 2626.4,
+    "ADANIGREEN": 1221.8,
+    "ADANIPORTS": 1936.1,
+    "ANGELONE": 387.6,
+    "APLAPOLLO": 1548.0,
+    "ASIANPAINT": 2585.8,
+    "ATHERENERG": 1945.6,
+    "AUBANK": 970.8,
+    "BHARATFORG": 1834.2,
+    "BLUESTARCO": 1749.5,
+    "BRITANNIA": 4952.4,
+    "CANBK": 135.0,
+    "CDSL": 1430.2,
+    "CIPLA": 1497.8,
+    "CUB": 219.26,
+    "CUMMINSIND": 4366.6,
+    "DABUR": 412.25,
+    "DELHIVERY": 463.8,
+    "DLF": 790.85,
+    "DMART": 3523.0,
+    "GODREJCP": 932.5,
+    "HEROMOTOCO": 5482.0,
     "ICICILIFE": 472.0,
-    "INDHOTEL": 911.5,
-    "INDIANB": 930.75,
-    "INDUSINDBK": 939.5,
-    "IOC": 146.83,
-    "KARURVYSYA": 347.3,
-    "KEI": 3717.6,
-    "LICHSGFIN": 619.2,
-    "LODHA": 1198.0,
-    "LTF": 261.8,
-    "M&M": 3384.1,
-    "MARUTI": 13638.0,
-    "MAXHEALTH": 1091.4,
-    "MAZDOCK": 1942.0,
-    "MCX": 4128.0,
-    "MFSL": 1395.6,
-    "MOTILALOFS": 1227.0,
-    "NATIONALUM": 308.45,
-    "NESTLEIND": 1310.8,
-    "NTPC": 327.1,
+    "INDHOTEL": 912.4,
+    "INDIANB": 930.0,
+    "IOC": 146.9,
+    "KARURVYSYA": 350.0,
+    "KEI": 3718.0,
+    "LICHSGFIN": 620.9,
+    "LODHA": 1199.9,
+    "LTF": 261.6,
+    "M&M": 3385.0,
+    "MARUTI": 13645.0,
+    "MAXHEALTH": 1098.4,
+    "MAZDOCK": 1951.9,
+    "MCX": 4113.4,
+    "MFSL": 1395.0,
+    "MOTILALOFS": 1232.0,
+    "NATIONALUM": 307.9,
+    "NESTLEIND": 1309.1,
+    "NTPC": 328.9,
     "OBEROIRLTY": 1912.0,
-    "ONGC": 227.18,
-    "PAGEIND": 31665.0,
+    "ONGC": 226.84,
+    "PAGEIND": 31900.0,
     "PFC": 325.05,
     "PHOENIXLTD": 2312.5,
-    "PIIND": 1640.4,
-    "PNB": 153.16,
-    "PRESTIGE": 1760.0,
-    "RELIANCE": 1351.9,
-    "SBIN": 1137.8,
-    "SWIGGY": 179.78,
-    "TATAELXSI": 4089.7,
-    "TATAPOWER": 330.9,
-    "TATASTEEL": 164.32,
-    "TCS": 2675.4,
-    "TECHM": 973.95,
-    "TIINDIA": 2242.0,
-    "ULTRACEMCO": 12101.0,
-    "UNIONBANK": 213.78,
-    "UPL": 564.2,
-    "VMM": 88.17,
-    "VOLTAS": 1201.1
+    "PIIND": 1642.1,
+    "PNB": 153.39,
+    "PRESTIGE": 1758.4,
+    "RBLBANK": 413.9,
+    "RELIANCE": 1355.0,
+    "SBIN": 1139.4,
+    "SWIGGY": 179.48,
+    "TATAELXSI": 4080.0,
+    "TATAPOWER": 331.0,
+    "TATASTEEL": 163.92,
+    "TECHM": 975.0,
+    "TIINDIA": 2251.6,
+    "ULTRACEMCO": 12155.0,
+    "UNIONBANK": 213.75,
+    "UPL": 560.75,
+    "VMM": 88.0,
+    "VOLTAS": 1206.3
   },
   "positions": [
     {
@@ -3026,31 +3056,6 @@
       "stop_price": 3116.4
     },
     {
-      "symbol": "HCLTECH",
-      "direction": "SHORT",
-      "entry_price": 1424.0,
-      "entry_time": "2026-10-23 19:32:36",
-      "lot_size": 400,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 72.70504790145415,
-      "strike": 0.0,
-      "margin_blocked": 227840.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1356.82,
-          "exit_time": "2026-11-18 16:00:35",
-          "reason": "first_target",
-          "pnl": 26871.33
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 1452.48
-    },
-    {
       "symbol": "NESTLEIND",
       "direction": "LONG",
       "entry_price": 1185.4,
@@ -3177,38 +3182,6 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 365.9
-    },
-    {
-      "symbol": "GODREJPROP",
-      "direction": "LONG",
-      "entry_price": 1540.0,
-      "entry_time": "2026-10-26 21:49:34",
-      "lot_size": 325,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 28.889197891374224,
-      "strike": 0.0,
-      "margin_blocked": 100100.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1617.0,
-          "exit_time": "2026-10-29 16:54:32",
-          "reason": "first_target",
-          "pnl": 25025.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 1724.8,
-          "exit_time": "2026-11-04 10:30:02",
-          "reason": "second_target",
-          "pnl": 60060.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 1468.4
     },
     {
       "symbol": "KEI",
@@ -3569,31 +3542,6 @@
       "stop_price": 149.40959999999998
     },
     {
-      "symbol": "COFORGE",
-      "direction": "SHORT",
-      "entry_price": 2084.6,
-      "entry_time": "2026-11-06 17:32:23",
-      "lot_size": 475,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 66.7917975442279,
-      "strike": 0.0,
-      "margin_blocked": 396074.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1980.37,
-          "exit_time": "2026-11-26 13:00:02",
-          "reason": "first_target",
-          "pnl": 49509.25
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 2127.9
-    },
-    {
       "symbol": "CUMMINSIND",
       "direction": "LONG",
       "entry_price": 4139.3,
@@ -3683,23 +3631,6 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 1494.81
-    },
-    {
-      "symbol": "DRREDDY",
-      "direction": "SHORT",
-      "entry_price": 1388.8,
-      "entry_time": "2026-11-13 17:41:00",
-      "lot_size": 625,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 73.0283925523529,
-      "strike": 0.0,
-      "margin_blocked": 520800.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 1416.576
     },
     {
       "symbol": "ASIANPAINT",
@@ -3836,23 +3767,6 @@
       "stop_price": 1805.4
     },
     {
-      "symbol": "AXISBANK",
-      "direction": "SHORT",
-      "entry_price": 1410.0,
-      "entry_time": "2026-11-23 16:03:25",
-      "lot_size": 625,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 78.5472983261621,
-      "strike": 0.0,
-      "margin_blocked": 528750.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 1450.0
-    },
-    {
       "symbol": "CANBK",
       "direction": "SHORT",
       "entry_price": 135.2,
@@ -3900,38 +3814,6 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 253.99
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "direction": "SHORT",
-      "entry_price": 975.0,
-      "entry_time": "2026-11-23 16:03:25",
-      "lot_size": 700,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 70.23876417106776,
-      "strike": 0.0,
-      "margin_blocked": 136500.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 926.25,
-          "exit_time": "2026-12-04 10:30:03",
-          "reason": "first_target",
-          "pnl": 34125.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 956.47,
-          "exit_time": "2026-12-04 10:30:03",
-          "reason": "second_target",
-          "pnl": 12972.22
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 1003.0
     },
     {
       "symbol": "LICHSGFIN",
@@ -4212,23 +4094,6 @@
       "stop_price": 5880.3
     },
     {
-      "symbol": "TCS",
-      "direction": "SHORT",
-      "entry_price": 2592.5,
-      "entry_time": "2026-11-27 16:05:47",
-      "lot_size": 250,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 70.89810205617898,
-      "strike": 0.0,
-      "margin_blocked": 388875.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 2644.35
-    },
-    {
       "symbol": "MCX",
       "direction": "SHORT",
       "entry_price": 4033.5,
@@ -4363,6 +4228,40 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 886.5
+    },
+    {
+      "symbol": "ACUTAAS",
+      "direction": "SHORT",
+      "entry_price": 3936.7,
+      "entry_time": "2026-12-07 17:02:22",
+      "lot_size": 150,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 51.11289077572435,
+      "strike": 0.0,
+      "margin_blocked": 354303.0,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": 4293.4
+    },
+    {
+      "symbol": "RBLBANK",
+      "direction": "SHORT",
+      "entry_price": 413.9,
+      "entry_time": "2026-12-07 17:02:22",
+      "lot_size": 1275,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 67.58631408354861,
+      "strike": 0.0,
+      "margin_blocked": 316633.5,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": 425.9
     }
   ]
 }

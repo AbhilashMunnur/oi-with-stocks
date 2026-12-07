@@ -868,3 +868,10 @@ BAJAJFINSV,Buy,23-Oct-26,1671.1,29.7,04-Dec-26,1791.1,30.8,30,100266*1,36000,smm
 POLYCAB,Buy,26-Oct-26,7775.0,26.7,04-Dec-26,7346.0,21.2,29,194375*2,-107250,stop_loss,"candle stop — cash closed 7,349.00 below the entry-candle stop ₹7,372.50"
 CHOLAFIN,Buy,28-Oct-26,1565.1,45.7,04-Dec-26,1741.0,40.3,27,195638*1,109938,smma_cross,"final lot booked — strong candle closed 1,732.70 below SMMA 21 ₹1,753.23"
 BANKINDIA,Sell,23-Nov-26,162.02,77.5,04-Dec-26,171.17,80.1,9,168501*3,-142740,stop_loss,candle stop — cash closed 168.59 above the entry-candle stop ₹165.68
+HCLTECH,Sell,23-Oct-26,1424.0,72.7,07-Dec-26,1514.5,75.8,31,113920*2,-72400,stop_loss,"candle stop — cash closed 1,512.00 above the entry-candle stop ₹1,452.48"
+GODREJPROP,Buy,26-Oct-26,1540.0,28.9,07-Dec-26,1802.0,33.1,30,100100*1,85150,smma_cross,"final lot booked — strong candle closed 1,791.00 below SMMA 21 ₹1,808.97"
+COFORGE,Sell,06-Nov-26,2084.6,66.8,07-Dec-26,2267.0,85.4,21,198037*2,-173280,stop_loss,"candle stop — cash closed 2,252.00 above the entry-candle stop ₹2,127.90"
+DRREDDY,Sell,13-Nov-26,1388.8,73.0,07-Dec-26,1447.0,80.9,16,173600*3,-109125,stop_loss,"candle stop — cash closed 1,437.00 above the entry-candle stop ₹1,416.58"
+AXISBANK,Sell,23-Nov-26,1410.0,78.5,07-Dec-26,1457.4,78.8,10,176250*3,-88875,stop_loss,"candle stop — cash closed 1,454.00 above the entry-candle stop ₹1,450.00"
+INDUSINDBK,Sell,23-Nov-26,975.0,70.2,07-Dec-26,942.15,33.8,10,136500*1,22995,smma_cross,final lot booked — strong candle closed 932.00 above SMMA 21 ₹922.87
+TCS,Sell,27-Nov-26,2592.5,70.9,07-Dec-26,2677.0,72.1,6,129625*3,-63375,stop_loss,"candle stop — cash closed 2,664.60 above the entry-candle stop ₹2,644.35"
