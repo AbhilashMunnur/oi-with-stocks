@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4987807.49,
-  "closed_count": 464,
+  "realised_pnl": 4959750.44,
+  "closed_count": 465,
   "day_date": "2026-12-08",
-  "day_realised_pnl": -26572.72,
-  "updated_at": "2026-12-08 14:00:25",
+  "day_realised_pnl": -54629.77,
+  "updated_at": "2026-12-08 14:30:27",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -2395,6 +2395,11 @@
       "pnl": -27877.5
     },
     {
+      "symbol": "BLUESTARCO",
+      "exit_date": "2026-12-08",
+      "pnl": -28057.05
+    },
+    {
       "symbol": "AXISBANK",
       "exit_date": "2026-11-25",
       "pnl": -39656.25
@@ -2452,34 +2457,33 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1239.0,
-    "ABCAPITAL": 417.35,
-    "APLAPOLLO": 1571.8,
-    "APOLLOHOSP": 9451.5,
-    "ASIANPAINT": 2634.1,
-    "BLUESTARCO": 1795.8,
-    "BRITANNIA": 5011.0,
-    "CUB": 217.96,
-    "DABUR": 414.4,
-    "DELHIVERY": 469.4,
-    "DLF": 809.65,
-    "DMART": 3519.5,
-    "FEDERALBNK": 357.85,
-    "ICICILIFE": 476.0,
-    "LODHA": 1209.6,
-    "LTF": 268.45,
-    "M&M": 3423.0,
-    "MARUTI": 13920.0,
-    "MAZDOCK": 1984.0,
-    "MFSL": 1421.5,
-    "NESTLEIND": 1325.0,
+    "360ONE": 1235.5,
+    "ABCAPITAL": 416.75,
+    "APLAPOLLO": 1560.0,
+    "APOLLOHOSP": 9450.0,
+    "ASIANPAINT": 2626.7,
+    "BRITANNIA": 5008.0,
+    "CUB": 217.31,
+    "DABUR": 413.1,
+    "DELHIVERY": 469.65,
+    "DLF": 808.05,
+    "DMART": 3500.0,
+    "FEDERALBNK": 358.15,
+    "ICICILIFE": 475.0,
+    "LODHA": 1214.3,
+    "LTF": 266.8,
+    "M&M": 3417.2,
+    "MARUTI": 13915.0,
+    "MAZDOCK": 1976.6,
+    "MFSL": 1426.2,
+    "NESTLEIND": 1326.1,
     "OBEROIRLTY": 1958.7,
-    "PIIND": 1660.0,
+    "PIIND": 1654.0,
     "PRESTIGE": 1809.1,
     "RBLBANK": 414.0,
-    "TATAPOWER": 330.65,
+    "TATAPOWER": 330.5,
     "TECHM": 969.7,
-    "VOLTAS": 1251.8
+    "VOLTAS": 1256.3
   },
   "positions": [
     {
@@ -3042,23 +3046,6 @@
           "pnl": 25865.0
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "BLUESTARCO",
-      "direction": "SHORT",
-      "entry_price": 1781.4,
-      "entry_time": "2026-11-26 16:07:11",
-      "lot_size": 350,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 74.32242449175207,
-      "strike": 0.0,
-      "margin_blocked": 374094.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
