@@ -875,3 +875,4 @@ DRREDDY,Sell,13-Nov-26,1388.8,73.0,07-Dec-26,1447.0,80.9,16,173600*3,-109125,sto
 AXISBANK,Sell,23-Nov-26,1410.0,78.5,07-Dec-26,1457.4,78.8,10,176250*3,-88875,stop_loss,"candle stop — cash closed 1,454.00 above the entry-candle stop ₹1,450.00"
 INDUSINDBK,Sell,23-Nov-26,975.0,70.2,07-Dec-26,942.15,33.8,10,136500*1,22995,smma_cross,final lot booked — strong candle closed 932.00 above SMMA 21 ₹922.87
 TCS,Sell,27-Nov-26,2592.5,70.9,07-Dec-26,2677.0,72.1,6,129625*3,-63375,stop_loss,"candle stop — cash closed 2,664.60 above the entry-candle stop ₹2,644.35"
+BHARATFORG,Buy,23-Oct-26,1728.6,29.2,08-Dec-26,1936.03,,32,172860*1,103716,second_target,"lot 2 booked — 12% target ₹1,936.03"
