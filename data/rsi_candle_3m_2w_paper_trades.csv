@@ -884,3 +884,6 @@ ACUTAAS,Sell,07-Dec-26,3936.7,51.1,08-Dec-26,4345.6,73.7,1,118101*3,-184005,stop
 ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,467.97,,6,108372*1,27093,first_target,lot 1 booked — 5% target ₹467.97
 ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,472.84,,6,108372*1,21741,second_target,lot 2 booked — SMMA 50 ₹472.84
 TECHM,Buy,04-Dec-26,932.0,14.8,09-Dec-26,978.6,,3,223680*1,55920,first_target,lot 1 booked — 5% target ₹978.60
+TATAELXSI,Buy,01-Oct-26,3101.6,23.8,09-Dec-26,4197.0,73.3,49,77540*1,136925,rsi_target,final lot booked — RSI 73.3 reached 70
+NTPC,Buy,22-Oct-26,303.1,29.7,09-Dec-26,320.3,28.9,34,90930*1,25800,smma_cross,final lot booked — strong candle closed 317.80 below SMMA 21 ₹321.90
+MOTILALOFS,Sell,18-Nov-26,1234.3,75.3,09-Dec-26,1292.7,88.0,15,191316*3,-135780,stop_loss,"candle stop — cash closed 1,279.50 above the entry-candle stop ₹1,277.80"
