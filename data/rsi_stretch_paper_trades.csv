@@ -711,3 +711,4 @@ ACUTAAS,Sell,07-Dec-26,3936.7,51.1,08-Dec-26,3995.75,,1,118101*3,-26573,stop_los
 BLUESTARCO,Sell,26-Nov-26,1781.4,74.3,08-Dec-26,1808.12,,8,124698*3,-28057,stop_loss,"1.5% stop ₹1,808.12"
 ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,467.97,,6,108372*1,27093,first_target,lot 1 booked — 5% target ₹467.97
 ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,472.84,,6,108372*1,21741,second_target,lot 2 booked — SMMA 50 ₹472.84
+TECHM,Buy,04-Dec-26,932.0,14.8,09-Dec-26,978.6,,3,223680*1,55920,first_target,lot 1 booked — 5% target ₹978.60
