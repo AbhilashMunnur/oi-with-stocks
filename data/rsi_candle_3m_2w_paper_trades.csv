@@ -881,3 +881,5 @@ SWIGGY,Buy,04-Nov-26,182.53,24.3,08-Dec-26,177.01,19.7,24,70274*2,-21252,stop_lo
 ATHERENERG,Sell,17-Nov-26,1891.9,74.6,08-Dec-26,2038.8,81.3,15,141892*3,-165262,stop_loss,"candle stop — cash closed 2,032.90 above the entry-candle stop ₹2,021.50"
 MCX,Sell,30-Nov-26,4033.5,72.7,08-Dec-26,4158.2,86.8,6,181508*3,-84172,stop_loss,"candle stop — cash closed 4,116.00 above the entry-candle stop ₹4,114.17"
 ACUTAAS,Sell,07-Dec-26,3936.7,51.1,08-Dec-26,4345.6,73.7,1,118101*3,-184005,stop_loss,"candle stop — cash closed 4,295.20 above the entry-candle stop ₹4,293.40"
+ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,467.97,,6,108372*1,27093,first_target,lot 1 booked — 5% target ₹467.97
+ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,472.84,,6,108372*1,21741,second_target,lot 2 booked — SMMA 50 ₹472.84

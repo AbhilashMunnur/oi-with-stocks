@@ -894,3 +894,5 @@ TECHM,Buy,07-Dec-26,975.0,14.0,08-Dec-26,960.38,,1,234000*3,-52650,stop_loss,1.5
 ACUTAAS,Sell,01-Dec-26,3936.7,72.6,08-Dec-26,3995.75,,5,118101*3,-26573,stop_loss,"1.5% stop ₹3,995.75"
 CIPLA,Buy,12-Oct-26,1329.1,26.8,08-Dec-26,1500.5,70.0,41,112974*1,72845,rsi_target,final lot booked — RSI 70.0 reached 70
 GMRAIRPORT,Buy,02-Nov-26,90.0,26.6,08-Dec-26,98.9,29.5,26,125550*1,62078,smma_cross,final lot booked — strong candle closed 97.30 below SMMA 21 ₹98.20
+KFINTECH,Sell,01-Dec-26,960.6,71.0,09-Dec-26,975.01,,6,110469*3,-24856,stop_loss,1.5% stop ₹975.01
+INDHOTEL,Sell,04-Dec-26,915.85,79.3,09-Dec-26,929.59,,3,183170*3,-41213,stop_loss,1.5% stop ₹929.59
