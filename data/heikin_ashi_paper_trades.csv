@@ -898,3 +898,4 @@ KFINTECH,Sell,01-Dec-26,960.6,71.0,09-Dec-26,975.01,,6,110469*3,-24856,stop_loss
 INDHOTEL,Sell,04-Dec-26,915.85,79.3,09-Dec-26,929.59,,3,183170*3,-41213,stop_loss,1.5% stop ₹929.59
 MAZDOCK,Buy,03-Nov-26,1779.9,14.8,09-Dec-26,1993.49,,26,80096*1,48057,second_target,"lot 2 booked — 12% target ₹1,993.49"
 BEL,Sell,08-Dec-26,415.25,75.3,09-Dec-26,421.48,,1,118346*3,-26628,stop_loss,1.5% stop ₹421.48
+POLICYBZR,Buy,23-Nov-26,1107.4,29.2,09-Dec-26,1240.29,,12,77518*1,46511,second_target,"lot 2 booked — 12% target ₹1,240.29"
