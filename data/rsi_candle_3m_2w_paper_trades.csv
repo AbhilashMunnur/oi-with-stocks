@@ -889,3 +889,4 @@ NTPC,Buy,22-Oct-26,303.1,29.7,09-Dec-26,320.3,28.9,34,90930*1,25800,smma_cross,f
 MOTILALOFS,Sell,18-Nov-26,1234.3,75.3,09-Dec-26,1292.7,88.0,15,191316*3,-135780,stop_loss,"candle stop — cash closed 1,279.50 above the entry-candle stop ₹1,277.80"
 RELIANCE,Sell,23-Nov-26,1367.4,75.5,10-Dec-26,1310.43,,13,136740*1,28483,first_target,"lot 1 booked — SMMA 21 ₹1,310.43"
 RELIANCE,Sell,23-Nov-26,1367.4,75.5,10-Dec-26,1331.84,,13,136740*1,17782,second_target,"lot 2 booked — SMMA 50 ₹1,331.84"
+LICHSGFIN,Sell,23-Nov-26,616.95,72.0,10-Dec-26,586.1,,13,123390*1,30848,first_target,lot 1 booked — 5% target ₹586.10
