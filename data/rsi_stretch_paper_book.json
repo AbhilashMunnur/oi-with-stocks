@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5064504.33,
-  "closed_count": 465,
-  "day_date": "2026-12-09",
-  "day_realised_pnl": 104753.89,
-  "updated_at": "2026-12-09 16:54:30",
+  "realised_pnl": 5040756.82,
+  "closed_count": 466,
+  "day_date": "2026-12-10",
+  "day_realised_pnl": -23747.51,
+  "updated_at": "2026-12-10 09:38:19",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -112,7 +112,8 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "closed_results": [
     {
@@ -1796,6 +1797,11 @@
       "pnl": -59293.12
     },
     {
+      "symbol": "RBLBANK",
+      "exit_date": "2026-12-10",
+      "pnl": -23747.51
+    },
+    {
       "symbol": "LICHSGFIN",
       "exit_date": "2026-09-23",
       "pnl": -25292.25
@@ -2458,35 +2464,34 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1277.4,
-    "ABCAPITAL": 414.5,
-    "APLAPOLLO": 1634.6,
-    "APOLLOHOSP": 9469.0,
-    "ASIANPAINT": 2592.2,
-    "BOSCHLTD": 57000.0,
-    "BRITANNIA": 4945.0,
-    "CUB": 218.49,
-    "DABUR": 406.0,
-    "DELHIVERY": 469.55,
-    "DLF": 795.65,
-    "DMART": 3586.5,
-    "FEDERALBNK": 356.2,
-    "ICICILIFE": 464.4,
-    "LODHA": 1196.3,
-    "LTF": 268.4,
-    "M&M": 3383.0,
-    "MARUTI": 13670.0,
-    "MAZDOCK": 1950.0,
-    "MFSL": 1407.1,
-    "NESTLEIND": 1303.4,
+    "360ONE": 1279.8,
+    "ABCAPITAL": 414.45,
+    "APLAPOLLO": 1632.1,
+    "APOLLOHOSP": 9450.0,
+    "ASIANPAINT": 2605.0,
+    "BOSCHLTD": 57300.0,
+    "BRITANNIA": 4933.8,
+    "CUB": 216.39,
+    "DABUR": 404.5,
+    "DELHIVERY": 471.0,
+    "DLF": 803.2,
+    "DMART": 3594.0,
+    "FEDERALBNK": 354.6,
+    "ICICILIFE": 464.35,
+    "LODHA": 1200.5,
+    "LTF": 265.8,
+    "M&M": 3429.4,
+    "MARUTI": 13817.0,
+    "MAZDOCK": 1995.0,
+    "MFSL": 1422.0,
+    "NESTLEIND": 1301.8,
     "OBEROIRLTY": 1910.5,
-    "PIIND": 1615.0,
+    "PIIND": 1619.9,
     "PRESTIGE": 1809.1,
-    "RBLBANK": 417.75,
     "SONACOMS": 988.95,
-    "TATAPOWER": 329.25,
-    "TECHM": 982.25,
-    "VOLTAS": 1236.9
+    "TATAPOWER": 329.0,
+    "TECHM": 975.0,
+    "VOLTAS": 1234.5
   },
   "positions": [
     {
@@ -3199,23 +3204,6 @@
           "pnl": 55920.0
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "RBLBANK",
-      "direction": "SHORT",
-      "entry_price": 413.9,
-      "entry_time": "2026-12-07 17:02:45",
-      "lot_size": 1275,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 67.58631408354861,
-      "strike": 0.0,
-      "margin_blocked": 316633.5,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null

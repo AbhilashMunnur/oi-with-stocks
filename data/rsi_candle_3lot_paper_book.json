@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 6459690.53,
-  "closed_count": 769,
-  "day_date": "2026-12-09",
-  "day_realised_pnl": 144943.75,
-  "updated_at": "2026-12-09 16:54:20",
+  "realised_pnl": 6398710.02,
+  "closed_count": 771,
+  "day_date": "2026-12-10",
+  "day_realised_pnl": -60980.51,
+  "updated_at": "2026-12-10 09:37:45",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -118,7 +118,8 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "closed_results": [
     {
@@ -2122,6 +2123,11 @@
       "pnl": 145423.73
     },
     {
+      "symbol": "HAL",
+      "exit_date": "2026-12-10",
+      "pnl": -37233.0
+    },
+    {
       "symbol": "KEI",
       "exit_date": "2026-08-12",
       "pnl": -44100.0
@@ -3242,6 +3248,11 @@
       "pnl": -59293.12
     },
     {
+      "symbol": "RBLBANK",
+      "exit_date": "2026-12-10",
+      "pnl": -23747.51
+    },
+    {
       "symbol": "EICHERMOT",
       "exit_date": "2026-09-24",
       "pnl": -33750.0
@@ -4011,44 +4022,42 @@
     "VBL": 2
   },
   "last_marks": {
-    "360ONE": 1277.4,
-    "ABCAPITAL": 414.5,
-    "ADANIENT": 2532.0,
-    "ADANIPOWER": 189.79,
-    "AUBANK": 967.2,
-    "BOSCHLTD": 57000.0,
-    "BRITANNIA": 4945.0,
-    "CUB": 218.49,
-    "DABUR": 406.0,
-    "DELHIVERY": 469.55,
-    "DLF": 795.65,
-    "DMART": 3586.5,
-    "GODREJCP": 901.9,
-    "HAL": 5516.0,
-    "HEROMOTOCO": 5499.5,
-    "ICICILIFE": 463.15,
-    "KARURVYSYA": 345.1,
-    "LICHSGFIN": 596.0,
-    "LODHA": 1196.3,
-    "LTF": 268.4,
-    "MARUTI": 13582.0,
-    "MAXHEALTH": 1092.5,
-    "MAZDOCK": 1950.0,
-    "MFSL": 1407.1,
-    "NATIONALUM": 311.4,
-    "NESTLEIND": 1303.4,
-    "OFSS": 9838.0,
-    "ONGC": 223.38,
+    "360ONE": 1278.3,
+    "ABCAPITAL": 414.55,
+    "ADANIENT": 2532.9,
+    "ADANIPOWER": 194.81,
+    "AUBANK": 963.5,
+    "BOSCHLTD": 57300.0,
+    "BRITANNIA": 4933.8,
+    "CUB": 216.39,
+    "DABUR": 404.5,
+    "DELHIVERY": 470.35,
+    "DLF": 803.2,
+    "DMART": 3591.9,
+    "GODREJCP": 901.55,
+    "HEROMOTOCO": 5532.0,
+    "ICICILIFE": 464.2,
+    "KARURVYSYA": 339.05,
+    "LICHSGFIN": 594.95,
+    "LODHA": 1199.9,
+    "LTF": 265.8,
+    "MARUTI": 13734.0,
+    "MAXHEALTH": 1093.3,
+    "MAZDOCK": 1995.7,
+    "MFSL": 1441.1,
+    "NATIONALUM": 310.25,
+    "NESTLEIND": 1301.4,
+    "OFSS": 9700.0,
+    "ONGC": 222.35,
     "PAGEIND": 31900.0,
     "PHOENIXLTD": 2264.3,
-    "PIIND": 1615.0,
-    "POWERGRID": 269.2,
+    "PIIND": 1619.9,
+    "POWERGRID": 267.2,
     "PRESTIGE": 1809.1,
-    "RBLBANK": 417.75,
     "SONACOMS": 988.95,
-    "TATAPOWER": 329.25,
-    "TATASTEEL": 166.24,
-    "TECHM": 982.25
+    "TATAPOWER": 329.0,
+    "TATASTEEL": 165.1,
+    "TECHM": 975.0
   },
   "positions": [
     {
@@ -4917,23 +4926,6 @@
       "stop_price": null
     },
     {
-      "symbol": "RBLBANK",
-      "direction": "SHORT",
-      "entry_price": 413.9,
-      "entry_time": "2026-12-07 17:02:32",
-      "lot_size": 1275,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 67.58631408354861,
-      "strike": 0.0,
-      "margin_blocked": 316633.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "ADANIPOWER",
       "direction": "LONG",
       "entry_price": 190.8,
@@ -4979,23 +4971,6 @@
       "rsi_at_entry": 76.97798389302245,
       "strike": 0.0,
       "margin_blocked": 513000.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "HAL",
-      "direction": "SHORT",
-      "entry_price": 5516.0,
-      "entry_time": "2026-12-09 16:54:20",
-      "lot_size": 150,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 74.33011682413056,
-      "strike": 0.0,
-      "margin_blocked": 496440.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
