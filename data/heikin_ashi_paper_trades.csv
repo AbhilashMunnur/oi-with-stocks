@@ -906,3 +906,6 @@ ENRIN,Sell,07-Dec-26,3328.9,70.7,10-Dec-26,3378.83,,3,116512*3,-26215,stop_loss,
 ABB,Sell,09-Dec-26,7456.0,76.2,10-Dec-26,7567.84,,1,186400*3,-41940,stop_loss,"1.5% stop ₹7,567.84"
 SWIGGY,Buy,09-Dec-26,186.69,26.6,10-Dec-26,196.02,,1,71876*1,17969,first_target,lot 1 booked — 5% target ₹196.02
 TVSMOTOR,Sell,27-Nov-26,4581.9,73.0,10-Dec-26,4352.8,,9,160366*1,40092,first_target,"lot 1 booked — 5% target ₹4,352.80"
+COLPAL,Buy,03-Nov-26,1647.6,20.8,10-Dec-26,1735.0,21.1,27,90618*1,24035,smma_cross,"final lot booked — strong candle closed 1,712.70 below SMMA 21 ₹1,747.88"
+GODREJCP,Buy,03-Nov-26,837.0,23.8,10-Dec-26,899.6,28.7,27,100440*1,37560,smma_cross,final lot booked — strong candle closed 892.00 below SMMA 21 ₹897.04
+ICICILIFE,Buy,04-Nov-26,428.0,20.9,10-Dec-26,452.2,46.9,26,94160*1,26620,smma_cross,final lot booked — strong candle closed 454.80 below SMMA 21 ₹460.00

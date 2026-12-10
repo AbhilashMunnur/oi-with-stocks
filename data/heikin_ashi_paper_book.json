@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 3077068.13,
-  "closed_count": 587,
+  "realised_pnl": 3165283.13,
+  "closed_count": 590,
   "day_date": "2026-12-10",
-  "day_realised_pnl": -10094.55,
-  "updated_at": "2026-12-10 15:00:19",
+  "day_realised_pnl": 78120.45,
+  "updated_at": "2026-12-10 16:59:25",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -1676,6 +1676,11 @@
       "pnl": -19687.5
     },
     {
+      "symbol": "GODREJCP",
+      "exit_date": "2026-12-10",
+      "pnl": 122934.0
+    },
+    {
       "symbol": "MOTILALOFS",
       "exit_date": "2026-08-25",
       "pnl": 134767.54
@@ -1889,6 +1894,11 @@
       "symbol": "COLPAL",
       "exit_date": "2026-10-30",
       "pnl": -20054.92
+    },
+    {
+      "symbol": "COLPAL",
+      "exit_date": "2026-12-10",
+      "pnl": 96988.93
     },
     {
       "symbol": "IREDA",
@@ -3089,6 +3099,11 @@
       "symbol": "ENRIN",
       "exit_date": "2026-12-10",
       "pnl": -26215.09
+    },
+    {
+      "symbol": "ICICILIFE",
+      "exit_date": "2026-12-10",
+      "pnl": 94251.12
     }
   ],
   "qualify_skips": {
@@ -3097,48 +3112,49 @@
     "NAUKRI": 2
   },
   "last_marks": {
-    "ADANIGREEN": 1200.5,
-    "ADANIPORTS": 1918.2,
-    "ASTRAL": 1244.0,
-    "BAJFINANCE": 1081.6,
-    "BDL": 1140.5,
-    "BHARTIARTL": 2017.0,
+    "ADANIGREEN": 1193.8,
+    "ADANIPORTS": 1907.6,
+    "ADANIPOWER": 193.16,
+    "ASTRAL": 1251.7,
+    "BAJFINANCE": 1080.5,
+    "BDL": 1144.1,
+    "BHARATFORG": 1921.7,
+    "BHARTIARTL": 2017.2,
+    "BLUESTARCO": 1767.8,
     "COCHINSHIP": 1142.1,
-    "COLPAL": 1735.4,
-    "CUB": 213.0,
-    "CUMMINSIND": 4320.0,
-    "DABUR": 401.9,
-    "DMART": 3527.2,
-    "FORTIS": 882.35,
-    "GODREJCP": 901.8,
-    "HEROMOTOCO": 5491.0,
-    "HYUNDAI": 1947.0,
-    "ICICILIFE": 456.15,
-    "INDIGO": 5700.0,
-    "INDUSINDBK": 975.0,
-    "KARURVYSYA": 336.4,
-    "LT": 4174.9,
-    "LTF": 264.2,
-    "LUPIN": 2129.0,
-    "M&M": 3415.1,
-    "MANAPPURAM": 268.9,
+    "CUB": 212.29,
+    "CUMMINSIND": 4295.9,
+    "DABUR": 400.0,
+    "DMART": 3528.7,
+    "FORTIS": 879.45,
+    "HDFCBANK": 872.0,
+    "HEROMOTOCO": 5501.0,
+    "HYUNDAI": 1952.7,
+    "INDIGO": 5702.5,
+    "INDUSINDBK": 979.3,
+    "KARURVYSYA": 338.3,
+    "LT": 4164.2,
+    "LTF": 263.85,
+    "LUPIN": 2130.0,
+    "M&M": 3408.0,
+    "MANAPPURAM": 272.4,
     "MARICO": 941.0,
-    "MARUTI": 13601.0,
-    "MAZDOCK": 1925.3,
-    "MFSL": 1407.0,
-    "NESTLEIND": 1291.3,
+    "MARUTI": 13650.0,
+    "MAZDOCK": 1914.6,
+    "MFSL": 1403.6,
+    "NESTLEIND": 1290.4,
     "OFSS": 9775.0,
-    "OIL": 429.2,
-    "PAGEIND": 31835.0,
-    "PIIND": 1606.5,
-    "POLICYBZR": 1237.2,
-    "SBIN": 1141.5,
-    "SWIGGY": 195.63,
-    "TATACONSUM": 1143.3,
-    "TATASTEEL": 164.65,
-    "TVSMOTOR": 4382.6,
-    "UNITDSPR": 1448.2,
-    "VOLTAS": 1226.2
+    "OIL": 427.1,
+    "PAGEIND": 31730.0,
+    "PIIND": 1605.1,
+    "POLICYBZR": 1234.6,
+    "SBIN": 1136.0,
+    "SWIGGY": 196.48,
+    "TATACONSUM": 1146.8,
+    "TATASTEEL": 164.52,
+    "TVSMOTOR": 4367.3,
+    "UNITDSPR": 1445.7,
+    "VOLTAS": 1231.7
   },
   "positions": [
     {
@@ -3462,70 +3478,6 @@
       "stop_price": null
     },
     {
-      "symbol": "COLPAL",
-      "direction": "LONG",
-      "entry_price": 1647.6,
-      "entry_time": "2026-11-03 16:58:13",
-      "lot_size": 275,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 20.762001553628778,
-      "strike": 0.0,
-      "margin_blocked": 90618.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1729.98,
-          "exit_time": "2026-11-11 10:00:24",
-          "reason": "first_target",
-          "pnl": 22654.5
-        },
-        {
-          "lots": 1,
-          "exit_price": 1830.51,
-          "exit_time": "2026-11-25 15:58:14",
-          "reason": "second_target",
-          "pnl": 50299.43
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "GODREJCP",
-      "direction": "LONG",
-      "entry_price": 837.0,
-      "entry_time": "2026-11-03 16:58:13",
-      "lot_size": 600,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 23.75147920059908,
-      "strike": 0.0,
-      "margin_blocked": 100440.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 878.85,
-          "exit_time": "2026-11-05 09:32:40",
-          "reason": "first_target",
-          "pnl": 25110.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 937.44,
-          "exit_time": "2026-11-19 13:01:03",
-          "reason": "second_target",
-          "pnl": 60264.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "INDUSINDBK",
       "direction": "LONG",
       "entry_price": 868.75,
@@ -3583,38 +3535,6 @@
           "exit_time": "2026-12-09 10:01:14",
           "reason": "second_target",
           "pnl": 48057.3
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ICICILIFE",
-      "direction": "LONG",
-      "entry_price": 428.0,
-      "entry_time": "2026-11-04 17:39:25",
-      "lot_size": 1100,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 20.899624417738252,
-      "strike": 0.0,
-      "margin_blocked": 94160.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 445.43,
-          "exit_time": "2026-11-11 09:33:43",
-          "reason": "first_target",
-          "pnl": 19170.87
-        },
-        {
-          "lots": 1,
-          "exit_price": 472.05,
-          "exit_time": "2026-11-23 11:30:13",
-          "reason": "second_target",
-          "pnl": 48460.25
         }
       ],
       "priced_on": "futures",
@@ -4229,6 +4149,74 @@
           "pnl": 17968.91
         }
       ],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "direction": "LONG",
+      "entry_price": 193.16,
+      "entry_time": "2026-12-10 16:59:25",
+      "lot_size": 3550,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 27.801113690037838,
+      "strike": 0.0,
+      "margin_blocked": 411430.8,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "BHARATFORG",
+      "direction": "SHORT",
+      "entry_price": 1921.7,
+      "entry_time": "2026-12-10 16:59:25",
+      "lot_size": 500,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 74.57679693934816,
+      "strike": 0.0,
+      "margin_blocked": 576510.0,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "direction": "SHORT",
+      "entry_price": 1767.8,
+      "entry_time": "2026-12-10 16:59:25",
+      "lot_size": 350,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 79.14942214765323,
+      "strike": 0.0,
+      "margin_blocked": 371238.0,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "HDFCBANK",
+      "direction": "SHORT",
+      "entry_price": 872.0,
+      "entry_time": "2026-12-10 16:59:25",
+      "lot_size": 750,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 86.3150054236819,
+      "strike": 0.0,
+      "margin_blocked": 392400.0,
+      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null

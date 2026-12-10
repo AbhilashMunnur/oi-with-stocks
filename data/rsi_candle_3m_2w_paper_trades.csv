@@ -890,3 +890,7 @@ MOTILALOFS,Sell,18-Nov-26,1234.3,75.3,09-Dec-26,1292.7,88.0,15,191316*3,-135780,
 RELIANCE,Sell,23-Nov-26,1367.4,75.5,10-Dec-26,1310.43,,13,136740*1,28483,first_target,"lot 1 booked — SMMA 21 ₹1,310.43"
 RELIANCE,Sell,23-Nov-26,1367.4,75.5,10-Dec-26,1331.84,,13,136740*1,17782,second_target,"lot 2 booked — SMMA 50 ₹1,331.84"
 LICHSGFIN,Sell,23-Nov-26,616.95,72.0,10-Dec-26,586.1,,13,123390*1,30848,first_target,lot 1 booked — 5% target ₹586.10
+AUBANK,Buy,26-Oct-26,879.5,24.8,10-Dec-26,953.0,28.2,33,175900*1,73500,smma_cross,final lot booked — strong candle closed 951.00 below SMMA 21 ₹971.37
+GODREJCP,Buy,29-Oct-26,847.0,44.9,10-Dec-26,892.95,28.7,30,84700*1,22975,smma_cross,final lot booked — strong candle closed 892.00 below SMMA 21 ₹896.73
+VMM,Buy,02-Nov-26,88.6,23.7,10-Dec-26,83.8,26.8,28,85942*2,-46560,stop_loss,candle stop — cash closed 84.20 below the entry-candle stop ₹84.33
+PIIND,Buy,19-Nov-26,1625.4,24.4,10-Dec-26,1605.1,11.0,15,73143*3,-13703,stop_loss,"candle stop — cash closed 1,591.00 below the entry-candle stop ₹1,592.89"
