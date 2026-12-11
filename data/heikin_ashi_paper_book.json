@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 3019735.23,
-  "closed_count": 596,
+  "realised_pnl": 3180715.23,
+  "closed_count": 597,
   "day_date": "2026-12-11",
-  "day_realised_pnl": -145547.91,
-  "updated_at": "2026-12-11 15:00:18",
+  "day_realised_pnl": 15432.09,
+  "updated_at": "2026-12-11 15:15:23",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -2107,6 +2107,11 @@
       "pnl": -34992.0
     },
     {
+      "symbol": "ADANIGREEN",
+      "exit_date": "2026-12-11",
+      "pnl": 268459.24
+    },
+    {
       "symbol": "CROMPTON",
       "exit_date": "2026-09-16",
       "pnl": -22484.7
@@ -3143,43 +3148,42 @@
     "NAUKRI": 2
   },
   "last_marks": {
-    "ADANIGREEN": 1171.1,
-    "ADANIPORTS": 1893.2,
-    "ADANIPOWER": 192.55,
+    "ADANIPORTS": 1892.4,
+    "ADANIPOWER": 192.0,
     "BAJFINANCE": 1100.0,
-    "BDL": 1151.6,
+    "BDL": 1149.7,
     "BHARATFORG": 1920.7,
-    "BHARTIARTL": 2044.0,
+    "BHARTIARTL": 2040.7,
     "BLUESTARCO": 1767.8,
-    "COCHINSHIP": 1131.0,
-    "CUB": 208.33,
-    "CUMMINSIND": 4300.0,
+    "COCHINSHIP": 1130.8,
+    "CUB": 207.61,
+    "CUMMINSIND": 4293.0,
     "DABUR": 403.75,
-    "DMART": 3541.4,
-    "FORTIS": 877.0,
-    "HDFCBANK": 884.95,
-    "HEROMOTOCO": 5543.0,
-    "HYUNDAI": 1937.5,
-    "INDUSINDBK": 981.5,
-    "KARURVYSYA": 327.15,
-    "LT": 4195.0,
-    "LTF": 269.2,
+    "DMART": 3534.2,
+    "FORTIS": 876.6,
+    "HDFCBANK": 883.3,
+    "HEROMOTOCO": 5541.0,
+    "HYUNDAI": 1940.6,
+    "INDUSINDBK": 981.0,
+    "KARURVYSYA": 328.55,
+    "LT": 4190.0,
+    "LTF": 269.0,
     "LUPIN": 2130.0,
-    "M&M": 3476.0,
-    "MARUTI": 13797.0,
-    "MAZDOCK": 1935.0,
+    "M&M": 3493.3,
+    "MARUTI": 13822.0,
+    "MAZDOCK": 1932.0,
     "MFSL": 1397.0,
-    "NESTLEIND": 1295.5,
+    "NESTLEIND": 1292.8,
     "OIL": 427.95,
-    "PAGEIND": 31830.0,
+    "PAGEIND": 31795.0,
     "POLICYBZR": 1246.0,
-    "SBIN": 1147.5,
-    "SWIGGY": 218.61,
-    "TATACONSUM": 1158.0,
+    "SBIN": 1147.2,
+    "SWIGGY": 218.82,
+    "TATACONSUM": 1156.3,
     "TATASTEEL": 164.0,
-    "TVSMOTOR": 4492.2,
-    "UNITDSPR": 1434.8,
-    "VOLTAS": 1235.1
+    "TVSMOTOR": 4501.7,
+    "UNITDSPR": 1433.5,
+    "VOLTAS": 1241.8
   },
   "positions": [
     {
@@ -3624,38 +3628,6 @@
           "exit_time": "2026-11-25 15:58:14",
           "reason": "second_target",
           "pnl": 14080.31
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "direction": "SHORT",
-      "entry_price": 1437.0,
-      "entry_time": "2026-11-12 17:48:03",
-      "lot_size": 600,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 72.55499260274024,
-      "strike": 0.0,
-      "margin_blocked": 172440.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1365.15,
-          "exit_time": "2026-11-25 14:00:57",
-          "reason": "first_target",
-          "pnl": 43110.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 1329.72,
-          "exit_time": "2026-11-27 14:31:11",
-          "reason": "second_target",
-          "pnl": 64369.24
         }
       ],
       "priced_on": "futures",

@@ -916,3 +916,4 @@ ASTRAL,Buy,08-Dec-26,1259.7,29.6,11-Dec-26,1240.8,,3,107074*3,-24092,stop_loss,"
 INDIGO,Sell,30-Nov-26,5681.6,75.6,11-Dec-26,5766.82,,9,170448*3,-38351,stop_loss,"1.5% stop ₹5,766.82"
 MANAPPURAM,Buy,04-Dec-26,272.0,27.2,11-Dec-26,267.92,,5,163200*3,-36720,stop_loss,1.5% stop ₹267.92
 MARICO,Sell,09-Dec-26,941.0,78.9,11-Dec-26,955.11,,2,225840*3,-50814,stop_loss,1.5% stop ₹955.11
+ADANIGREEN,Sell,12-Nov-26,1437.0,72.6,11-Dec-26,1168.7,30.0,21,172440*1,160980,rsi_target,final lot booked — RSI 30.0 reached 30
