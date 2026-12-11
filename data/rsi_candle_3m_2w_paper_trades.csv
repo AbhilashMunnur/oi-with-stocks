@@ -898,3 +898,4 @@ CDSL,Sell,13-Nov-26,1465.5,74.6,11-Dec-26,1392.22,,20,139222*1,34806,first_targe
 DABUR,Sell,26-Nov-26,418.75,73.7,11-Dec-26,399.24,,11,115156*1,26830,second_target,lot 2 booked — SMMA 50 ₹399.24
 PRESTIGE,Sell,01-Dec-26,1826.8,74.7,11-Dec-26,1735.46,,8,164412*1,41103,first_target,"lot 1 booked — 5% target ₹1,735.46"
 ADANIGREEN,Sell,11-Nov-26,1429.2,64.0,11-Dec-26,1168.7,30.0,22,171504*1,156300,rsi_target,final lot booked — RSI 30.0 reached 30
+ONGC,Buy,01-Oct-26,226.29,35.7,11-Dec-26,220.22,,51,101830*2,-27315,stop_loss,candle stop — cash closed 219.20 below the entry-candle stop ₹220.60
