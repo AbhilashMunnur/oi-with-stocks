@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5108690.15,
-  "closed_count": 466,
+  "realised_pnl": 5097988.03,
+  "closed_count": 467,
   "day_date": "2026-12-11",
-  "day_realised_pnl": 67933.33,
-  "updated_at": "2026-12-11 11:00:20",
+  "day_realised_pnl": 57231.2,
+  "updated_at": "2026-12-11 11:30:18",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1176,6 +1176,11 @@
       "symbol": "PIIND",
       "exit_date": "2026-11-20",
       "pnl": -16457.18
+    },
+    {
+      "symbol": "PIIND",
+      "exit_date": "2026-12-11",
+      "pnl": 7134.75
     },
     {
       "symbol": "GODREJCP",
@@ -2465,38 +2470,37 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1254.0,
-    "ABCAPITAL": 406.65,
+    "360ONE": 1259.0,
+    "ABCAPITAL": 405.5,
     "APLAPOLLO": 1612.1,
-    "APOLLOHOSP": 9470.0,
-    "ASIANPAINT": 2585.0,
-    "BANKINDIA": 180.5,
+    "APOLLOHOSP": 9450.0,
+    "ASIANPAINT": 2582.5,
+    "BANKINDIA": 180.03,
     "BOSCHLTD": 56700.0,
-    "BRITANNIA": 4895.3,
-    "CUB": 204.1,
-    "DABUR": 397.25,
-    "DELHIVERY": 459.6,
-    "DLF": 793.5,
-    "DMART": 3524.1,
-    "FEDERALBNK": 345.5,
+    "BRITANNIA": 4906.0,
+    "CUB": 204.25,
+    "DABUR": 398.85,
+    "DELHIVERY": 459.5,
+    "DLF": 793.0,
+    "DMART": 3515.5,
+    "FEDERALBNK": 344.15,
     "HCLTECH": 1550.3,
     "ICICILIFE": 462.0,
-    "LODHA": 1166.5,
-    "LTF": 266.15,
-    "M&M": 3445.1,
-    "MAHABANK": 103.12,
-    "MARUTI": 13800.0,
-    "MAZDOCK": 1910.6,
+    "LODHA": 1167.3,
+    "LTF": 264.75,
+    "M&M": 3443.6,
+    "MAHABANK": 103.28,
+    "MARUTI": 13818.0,
+    "MAZDOCK": 1913.0,
     "MFSL": 1389.0,
-    "NESTLEIND": 1284.3,
+    "NESTLEIND": 1287.0,
     "OBEROIRLTY": 1900.0,
     "PETRONET": 348.0,
-    "PIIND": 1563.4,
     "PRESTIGE": 1733.5,
-    "SONACOMS": 980.0,
-    "TATAPOWER": 327.2,
-    "TECHM": 968.9,
-    "VOLTAS": 1222.1
+    "SONACOMS": 986.0,
+    "TATAPOWER": 327.85,
+    "TECHM": 960.0,
+    "VOLTAS": 1220.9
   },
   "positions": [
     {
@@ -3007,31 +3011,6 @@
           "exit_time": "2026-12-01 12:01:05",
           "reason": "second_target",
           "pnl": 21281.81
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "PIIND",
-      "direction": "LONG",
-      "entry_price": 1585.5,
-      "entry_time": "2026-11-23 16:03:49",
-      "lot_size": 225,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 23.76656503833169,
-      "strike": 0.0,
-      "margin_blocked": 142695.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1664.78,
-          "exit_time": "2026-11-30 11:30:21",
-          "reason": "first_target",
-          "pnl": 17836.88
         }
       ],
       "priced_on": "futures",
