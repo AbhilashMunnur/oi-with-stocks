@@ -910,3 +910,4 @@ COLPAL,Buy,03-Nov-26,1647.6,20.8,10-Dec-26,1735.0,21.1,27,90618*1,24035,smma_cro
 GODREJCP,Buy,03-Nov-26,837.0,23.8,10-Dec-26,899.6,28.7,27,100440*1,37560,smma_cross,final lot booked — strong candle closed 892.00 below SMMA 21 ₹897.04
 ICICILIFE,Buy,04-Nov-26,428.0,20.9,10-Dec-26,452.2,46.9,26,94160*1,26620,smma_cross,final lot booked — strong candle closed 454.80 below SMMA 21 ₹460.00
 PIIND,Buy,27-Nov-26,1624.9,17.5,11-Dec-26,1600.53,,10,73120*3,-16452,stop_loss,"1.5% stop ₹1,600.53"
+OFSS,Buy,07-Dec-26,9886.5,26.3,11-Dec-26,9738.2,,4,98865*3,-22245,stop_loss,"1.5% stop ₹9,738.20"
