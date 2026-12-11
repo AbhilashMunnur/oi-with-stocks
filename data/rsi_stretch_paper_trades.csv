@@ -713,3 +713,5 @@ ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,467.97,,6,108372*1,27093,first_tar
 ICICILIFE,Sell,01-Dec-26,492.6,69.2,09-Dec-26,472.84,,6,108372*1,21741,second_target,lot 2 booked — SMMA 50 ₹472.84
 TECHM,Buy,04-Dec-26,932.0,14.8,09-Dec-26,978.6,,3,223680*1,55920,first_target,lot 1 booked — 5% target ₹978.60
 RBLBANK,Sell,07-Dec-26,413.9,67.6,10-Dec-26,420.11,,3,105544*3,-23748,stop_loss,1.5% stop ₹420.11
+DABUR,Sell,26-Nov-26,418.75,73.7,11-Dec-26,399.24,,11,115156*1,26830,second_target,lot 2 booked — SMMA 50 ₹399.24
+PRESTIGE,Sell,01-Dec-26,1826.8,74.7,11-Dec-26,1735.46,,8,164412*1,41103,first_target,"lot 1 booked — 5% target ₹1,735.46"

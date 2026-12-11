@@ -895,3 +895,5 @@ GODREJCP,Buy,29-Oct-26,847.0,44.9,10-Dec-26,892.95,28.7,30,84700*1,22975,smma_cr
 VMM,Buy,02-Nov-26,88.6,23.7,10-Dec-26,83.8,26.8,28,85942*2,-46560,stop_loss,candle stop — cash closed 84.20 below the entry-candle stop ₹84.33
 PIIND,Buy,19-Nov-26,1625.4,24.4,10-Dec-26,1605.1,11.0,15,73143*3,-13703,stop_loss,"candle stop — cash closed 1,591.00 below the entry-candle stop ₹1,592.89"
 CDSL,Sell,13-Nov-26,1465.5,74.6,11-Dec-26,1392.22,,20,139222*1,34806,first_target,"lot 1 booked — 5% target ₹1,392.22"
+DABUR,Sell,26-Nov-26,418.75,73.7,11-Dec-26,399.24,,11,115156*1,26830,second_target,lot 2 booked — SMMA 50 ₹399.24
+PRESTIGE,Sell,01-Dec-26,1826.8,74.7,11-Dec-26,1735.46,,8,164412*1,41103,first_target,"lot 1 booked — 5% target ₹1,735.46"
