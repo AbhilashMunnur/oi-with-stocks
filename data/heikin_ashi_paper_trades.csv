@@ -919,3 +919,4 @@ MARICO,Sell,09-Dec-26,941.0,78.9,11-Dec-26,955.11,,2,225840*3,-50814,stop_loss,1
 ADANIGREEN,Sell,12-Nov-26,1437.0,72.6,11-Dec-26,1168.7,30.0,21,172440*1,160980,rsi_target,final lot booked — RSI 30.0 reached 30
 HDFCBANK,Sell,10-Dec-26,872.0,86.3,11-Dec-26,885.08,,1,130800*3,-29430,stop_loss,1.5% stop ₹885.08
 HEROMOTOCO,Sell,30-Nov-26,5620.5,72.1,14-Dec-26,5278.99,,10,168615*1,51227,second_target,"lot 2 booked — SMMA 50 ₹5,278.99"
+COCHINSHIP,Buy,27-Nov-26,1136.1,29.1,14-Dec-26,1119.06,,11,90888*3,-20450,stop_loss,"1.5% stop ₹1,119.06"
