@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5097988.03,
-  "closed_count": 467,
-  "day_date": "2026-12-11",
-  "day_realised_pnl": 57231.2,
-  "updated_at": "2026-12-11 15:45:21",
+  "realised_pnl": 4973771.72,
+  "closed_count": 470,
+  "day_date": "2026-12-14",
+  "day_realised_pnl": -124216.31,
+  "updated_at": "2026-12-14 09:32:12",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -114,7 +114,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
   ],
   "closed_results": [
     {
@@ -356,6 +357,11 @@
       "symbol": "SONACOMS",
       "exit_date": "2026-08-05",
       "pnl": -43383.37
+    },
+    {
+      "symbol": "SONACOMS",
+      "exit_date": "2026-12-14",
+      "pnl": -54050.06
     },
     {
       "symbol": "ASTRAL",
@@ -1021,6 +1027,11 @@
       "symbol": "BOSCHLTD",
       "exit_date": "2026-11-30",
       "pnl": 15615.0
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "exit_date": "2026-12-14",
+      "pnl": -38475.0
     },
     {
       "symbol": "ASHOKLEY",
@@ -2118,6 +2129,11 @@
       "pnl": -45025.31
     },
     {
+      "symbol": "APOLLOHOSP",
+      "exit_date": "2026-12-14",
+      "pnl": -31691.25
+    },
+    {
       "symbol": "HDFCAMC",
       "exit_date": "2026-10-08",
       "pnl": -31178.25
@@ -2470,37 +2486,34 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1256.1,
-    "ABCAPITAL": 414.4,
+    "360ONE": 1267.6,
+    "ABCAPITAL": 414.7,
     "APLAPOLLO": 1614.6,
-    "APOLLOHOSP": 9450.0,
-    "ASIANPAINT": 2652.0,
-    "BANKINDIA": 182.94,
-    "BOSCHLTD": 57200.0,
-    "BRITANNIA": 4945.0,
-    "CUB": 207.93,
-    "DABUR": 404.85,
-    "DELHIVERY": 467.75,
-    "DLF": 805.15,
-    "DMART": 3539.8,
-    "FEDERALBNK": 346.55,
-    "HCLTECH": 1550.0,
+    "ASIANPAINT": 2654.4,
+    "BANKINDIA": 178.1,
+    "BRITANNIA": 4950.0,
+    "CUB": 207.99,
+    "DABUR": 403.85,
+    "DELHIVERY": 470.45,
+    "DLF": 810.9,
+    "DMART": 3582.9,
+    "FEDERALBNK": 348.0,
+    "HCLTECH": 1551.0,
     "ICICILIFE": 458.0,
-    "LODHA": 1204.0,
-    "LTF": 269.2,
-    "M&M": 3486.6,
-    "MAHABANK": 107.06,
-    "MARUTI": 13908.0,
-    "MAZDOCK": 1933.9,
-    "MFSL": 1383.5,
+    "LODHA": 1208.0,
+    "LTF": 272.35,
+    "M&M": 3490.0,
+    "MAHABANK": 104.8,
+    "MARUTI": 13723.0,
+    "MAZDOCK": 1924.0,
+    "MFSL": 1390.0,
     "NESTLEIND": 1291.0,
     "OBEROIRLTY": 1893.0,
-    "PETRONET": 346.0,
+    "PETRONET": 348.0,
     "PRESTIGE": 1754.3,
-    "SONACOMS": 989.2,
-    "TATAPOWER": 330.9,
-    "TECHM": 967.2,
-    "VOLTAS": 1237.3
+    "TATAPOWER": 331.5,
+    "TECHM": 970.0,
+    "VOLTAS": 1232.3
   },
   "positions": [
     {
@@ -2937,23 +2950,6 @@
       "stop_price": null
     },
     {
-      "symbol": "APOLLOHOSP",
-      "direction": "SHORT",
-      "entry_price": 9390.0,
-      "entry_time": "2026-11-23 16:03:49",
-      "lot_size": 75,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 70.74396354882134,
-      "strike": 0.0,
-      "margin_blocked": 422550.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "CUB",
       "direction": "SHORT",
       "entry_price": 245.8,
@@ -3203,40 +3199,6 @@
           "pnl": 55920.0
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "SONACOMS",
-      "direction": "SHORT",
-      "entry_price": 980.5,
-      "entry_time": "2026-12-08 17:03:33",
-      "lot_size": 1225,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 70.90735946203108,
-      "strike": 0.0,
-      "margin_blocked": 720667.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "direction": "SHORT",
-      "entry_price": 57000.0,
-      "entry_time": "2026-12-09 16:54:30",
-      "lot_size": 15,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 76.97798389302245,
-      "strike": 0.0,
-      "margin_blocked": 513000.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
