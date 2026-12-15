@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 6504923.33,
-  "closed_count": 780,
+  "realised_pnl": 6481739.06,
+  "closed_count": 781,
   "day_date": "2026-12-15",
-  "day_realised_pnl": 0.0,
-  "updated_at": "2026-12-15 14:31:06",
+  "day_realised_pnl": -23184.27,
+  "updated_at": "2026-12-15 15:01:00",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -3941,6 +3941,11 @@
       "pnl": -35010.01
     },
     {
+      "symbol": "ADANIENT",
+      "exit_date": "2026-12-15",
+      "pnl": 15456.18
+    },
+    {
       "symbol": "AUBANK",
       "exit_date": "2026-10-27",
       "pnl": -39577.5
@@ -4070,40 +4075,39 @@
     "VBL": 2
   },
   "last_marks": {
-    "360ONE": 1261.0,
-    "ABCAPITAL": 413.55,
-    "ADANIENT": 2468.0,
-    "ADANIPOWER": 195.6,
-    "BDL": 1145.0,
-    "BRITANNIA": 4879.8,
-    "CUB": 203.27,
-    "DABUR": 401.25,
-    "DELHIVERY": 481.5,
-    "DLF": 816.1,
-    "DMART": 3508.0,
-    "HAL": 5541.0,
-    "HCLTECH": 1549.9,
-    "HEROMOTOCO": 5386.0,
-    "KARURVYSYA": 322.0,
-    "LICHSGFIN": 572.65,
-    "LODHA": 1244.4,
-    "LTF": 269.35,
-    "MAHABANK": 103.04,
-    "MARUTI": 13756.0,
+    "360ONE": 1264.0,
+    "ABCAPITAL": 413.2,
+    "ADANIPOWER": 195.19,
+    "BDL": 1148.0,
+    "BRITANNIA": 4880.8,
+    "CUB": 203.31,
+    "DABUR": 401.35,
+    "DELHIVERY": 478.3,
+    "DLF": 815.45,
+    "DMART": 3503.8,
+    "HAL": 5559.0,
+    "HCLTECH": 1548.0,
+    "HEROMOTOCO": 5385.0,
+    "KARURVYSYA": 322.75,
+    "LICHSGFIN": 571.95,
+    "LODHA": 1243.9,
+    "LTF": 268.8,
+    "MAHABANK": 103.39,
+    "MARUTI": 13733.0,
     "MAXHEALTH": 1101.2,
-    "MAZDOCK": 1894.8,
-    "MFSL": 1433.0,
-    "NATIONALUM": 300.3,
-    "NESTLEIND": 1295.9,
+    "MAZDOCK": 1892.5,
+    "MFSL": 1434.0,
+    "NATIONALUM": 300.35,
+    "NESTLEIND": 1294.5,
     "OFSS": 9616.0,
-    "ONGC": 218.91,
-    "PAGEIND": 31660.0,
+    "ONGC": 218.58,
+    "PAGEIND": 31590.0,
     "PETRONET": 340.0,
-    "POWERGRID": 265.35,
+    "POWERGRID": 265.0,
     "PRESTIGE": 1769.8,
-    "TATAPOWER": 330.9,
-    "TATASTEEL": 162.85,
-    "TECHM": 979.4
+    "TATAPOWER": 330.35,
+    "TATASTEEL": 162.86,
+    "TECHM": 978.15
   },
   "positions": [
     {
@@ -4381,31 +4385,6 @@
           "exit_time": "2026-11-05 09:32:27",
           "reason": "second_target",
           "pnl": 59700.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ADANIENT",
-      "direction": "LONG",
-      "entry_price": 2501.0,
-      "entry_time": "2026-10-28 16:50:05",
-      "lot_size": 309,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 32.37352207199359,
-      "strike": 0.0,
-      "margin_blocked": 309123.6,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 2626.05,
-          "exit_time": "2026-10-29 13:00:54",
-          "reason": "first_target",
-          "pnl": 38640.45
         }
       ],
       "priced_on": "futures",
