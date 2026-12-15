@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4973771.72,
-  "closed_count": 470,
+  "realised_pnl": 5178262.97,
+  "closed_count": 471,
   "day_date": "2026-12-15",
-  "day_realised_pnl": 0.0,
-  "updated_at": "2026-12-15 15:01:10",
+  "day_realised_pnl": 204491.25,
+  "updated_at": "2026-12-15 15:16:11",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -203,6 +203,11 @@
       "symbol": "DELHIVERY",
       "exit_date": "2026-09-28",
       "pnl": -39385.57
+    },
+    {
+      "symbol": "DELHIVERY",
+      "exit_date": "2026-12-15",
+      "pnl": 338553.89
     },
     {
       "symbol": "GODREJPROP",
@@ -2488,33 +2493,32 @@
   },
   "last_marks": {
     "360ONE": 1264.0,
-    "ABCAPITAL": 413.2,
-    "APLAPOLLO": 1610.0,
+    "ABCAPITAL": 414.15,
+    "APLAPOLLO": 1605.2,
     "ASIANPAINT": 2644.0,
     "BANKINDIA": 178.66,
-    "BRITANNIA": 4882.3,
-    "CUB": 203.31,
-    "DABUR": 401.35,
-    "DELHIVERY": 478.3,
-    "DLF": 815.45,
-    "DMART": 3505.5,
-    "FEDERALBNK": 351.7,
+    "BRITANNIA": 4876.6,
+    "CUB": 203.84,
+    "DABUR": 401.7,
+    "DLF": 817.1,
+    "DMART": 3506.2,
+    "FEDERALBNK": 351.35,
     "HCLTECH": 1548.0,
     "ICICILIFE": 464.0,
-    "LODHA": 1244.9,
-    "LTF": 268.85,
-    "M&M": 3544.0,
-    "MAHABANK": 103.39,
-    "MARUTI": 13822.0,
-    "MAZDOCK": 1894.0,
+    "LODHA": 1249.5,
+    "LTF": 268.6,
+    "M&M": 3545.5,
+    "MAHABANK": 104.0,
+    "MARUTI": 13849.0,
+    "MAZDOCK": 1899.8,
     "MFSL": 1435.0,
-    "NESTLEIND": 1295.4,
+    "NESTLEIND": 1294.8,
     "OBEROIRLTY": 1891.1,
     "PETRONET": 340.0,
     "PRESTIGE": 1769.8,
-    "TATAPOWER": 330.35,
+    "TATAPOWER": 330.65,
     "TECHM": 978.15,
-    "VOLTAS": 1237.0
+    "VOLTAS": 1240.0
   },
   "positions": [
     {
@@ -2703,38 +2707,6 @@
           "exit_time": "2026-11-25 15:58:20",
           "reason": "second_target",
           "pnl": 53209.21
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "DELHIVERY",
-      "direction": "LONG",
-      "entry_price": 380.05,
-      "entry_time": "2026-10-26 21:50:04",
-      "lot_size": 2075,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 27.054214337146206,
-      "strike": 0.0,
-      "margin_blocked": 157720.75,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 399.05,
-          "exit_time": "2026-10-29 16:55:02",
-          "reason": "first_target",
-          "pnl": 39430.19
-        },
-        {
-          "lots": 1,
-          "exit_price": 425.66,
-          "exit_time": "2026-11-05 09:32:47",
-          "reason": "second_target",
-          "pnl": 94632.45
         }
       ],
       "priced_on": "futures",
