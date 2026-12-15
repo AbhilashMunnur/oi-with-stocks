@@ -902,3 +902,6 @@ ONGC,Buy,01-Oct-26,226.29,35.7,11-Dec-26,220.22,,51,101830*2,-27315,stop_loss,ca
 HEROMOTOCO,Sell,27-Nov-26,5765.0,66.9,14-Dec-26,5279.31,,11,172950*1,72854,second_target,"lot 2 booked — SMMA 50 ₹5,279.31"
 ADANIPORTS,Sell,05-Nov-26,1909.0,67.1,15-Dec-26,1867.41,,28,181355*1,19756,first_target,"lot 1 booked — SMMA 21 ₹1,867.41"
 DELHIVERY,Buy,26-Oct-26,380.05,27.1,15-Dec-26,478.7,75.5,36,157721*1,204699,rsi_target,final lot booked — RSI 75.5 reached 70
+ADANIENT,Buy,23-Oct-26,2517.8,30.6,15-Dec-26,2462.3,,37,155600*2,-34299,stop_loss,"candle stop — cash closed 2,450.00 below the entry-candle stop ₹2,462.10"
+ANGELONE,Sell,01-Dec-26,388.95,74.8,15-Dec-26,404.1,,10,194475*3,-113625,stop_loss,candle stop — cash closed 399.20 above the entry-candle stop ₹396.95
+BOSCHLTD,Sell,09-Dec-26,57000.0,77.0,15-Dec-26,58300.0,,4,171000*3,-58500,stop_loss,"candle stop — cash closed 58,280.00 above the entry-candle stop ₹58,140.00"
