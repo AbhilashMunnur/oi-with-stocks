@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 6686230.31,
-  "closed_count": 782,
-  "day_date": "2026-12-15",
-  "day_realised_pnl": 181306.98,
-  "updated_at": "2026-12-15 15:45:56",
+  "realised_pnl": 6705729.18,
+  "closed_count": 783,
+  "day_date": "2026-12-16",
+  "day_realised_pnl": 19498.88,
+  "updated_at": "2026-12-16 09:30:56",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -122,7 +122,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "closed_results": [
     {
@@ -2596,6 +2597,11 @@
       "pnl": -22911.86
     },
     {
+      "symbol": "ONGC",
+      "exit_date": "2026-12-16",
+      "pnl": 4383.03
+    },
+    {
       "symbol": "HYUNDAI",
       "exit_date": "2026-08-26",
       "pnl": -27311.62
@@ -4080,65 +4086,39 @@
     "VBL": 2
   },
   "last_marks": {
-    "360ONE": 1263.9,
-    "ABCAPITAL": 413.5,
-    "ADANIPOWER": 195.35,
-    "BDL": 1152.0,
-    "BRITANNIA": 4886.2,
-    "CUB": 204.25,
-    "DABUR": 400.55,
-    "DLF": 816.2,
-    "DMART": 3491.8,
-    "HAL": 5561.5,
-    "HCLTECH": 1543.3,
-    "HEROMOTOCO": 5392.0,
-    "KARURVYSYA": 325.0,
-    "LICHSGFIN": 573.0,
-    "LODHA": 1241.0,
-    "LTF": 268.4,
-    "MAHABANK": 103.67,
-    "MARUTI": 13717.0,
+    "360ONE": 1263.3,
+    "ABCAPITAL": 413.45,
+    "ADANIPOWER": 196.0,
+    "BDL": 1160.6,
+    "BRITANNIA": 4903.5,
+    "CUB": 200.3,
+    "DABUR": 399.2,
+    "DLF": 818.15,
+    "DMART": 3491.4,
+    "HAL": 5599.0,
+    "HCLTECH": 1509.3,
+    "HEROMOTOCO": 5360.0,
+    "KARURVYSYA": 323.95,
+    "LICHSGFIN": 567.35,
+    "LODHA": 1254.0,
+    "LTF": 260.75,
+    "MAHABANK": 95.0,
+    "MARUTI": 13635.0,
     "MAXHEALTH": 1110.9,
-    "MAZDOCK": 1900.0,
-    "MFSL": 1423.0,
-    "NATIONALUM": 300.3,
-    "NESTLEIND": 1295.0,
-    "OFSS": 9644.0,
-    "ONGC": 218.77,
-    "PAGEIND": 31515.0,
+    "MAZDOCK": 1910.6,
+    "MFSL": 1435.3,
+    "NATIONALUM": 304.1,
+    "NESTLEIND": 1290.9,
+    "OFSS": 9509.0,
+    "PAGEIND": 31315.0,
     "PETRONET": 336.0,
-    "POWERGRID": 264.85,
+    "POWERGRID": 264.2,
     "PRESTIGE": 1757.5,
-    "TATAPOWER": 329.5,
-    "TATASTEEL": 162.2,
-    "TECHM": 975.85
+    "TATAPOWER": 329.7,
+    "TATASTEEL": 163.15,
+    "TECHM": 960.0
   },
   "positions": [
-    {
-      "symbol": "ONGC",
-      "direction": "LONG",
-      "entry_price": 221.45,
-      "entry_time": "2026-10-08 16:03:05",
-      "lot_size": 2250,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 33.77264387783333,
-      "strike": 0.0,
-      "margin_blocked": 199305.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 230.04,
-          "exit_time": "2026-10-26 21:49:43",
-          "reason": "first_target",
-          "pnl": 19330.91
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
     {
       "symbol": "MARUTI",
       "direction": "LONG",
@@ -4888,13 +4868,21 @@
       "entry_price": 105.99,
       "entry_time": "2026-12-10 16:59:19",
       "lot_size": 6500,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 72.1141662469674,
       "strike": 0.0,
-      "margin_blocked": 413361.0,
-      "closed_legs": [],
+      "margin_blocked": 275574.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 100.69,
+          "exit_time": "2026-12-16 09:30:56",
+          "reason": "first_target",
+          "pnl": 34446.75
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null

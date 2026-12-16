@@ -905,3 +905,4 @@ DELHIVERY,Buy,26-Oct-26,380.05,27.1,15-Dec-26,478.7,75.5,36,157721*1,204699,rsi_
 ADANIENT,Buy,23-Oct-26,2517.8,30.6,15-Dec-26,2462.3,,37,155600*2,-34299,stop_loss,"candle stop — cash closed 2,450.00 below the entry-candle stop ₹2,462.10"
 ANGELONE,Sell,01-Dec-26,388.95,74.8,15-Dec-26,404.1,,10,194475*3,-113625,stop_loss,candle stop — cash closed 399.20 above the entry-candle stop ₹396.95
 BOSCHLTD,Sell,09-Dec-26,57000.0,77.0,15-Dec-26,58300.0,,4,171000*3,-58500,stop_loss,"candle stop — cash closed 58,280.00 above the entry-candle stop ₹58,140.00"
+MAHABANK,Sell,10-Dec-26,105.99,72.1,16-Dec-26,100.69,,4,137787*1,34447,first_target,lot 1 booked — 5% target ₹100.69

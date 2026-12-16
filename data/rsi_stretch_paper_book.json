@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5178262.97,
+  "realised_pnl": 5212709.72,
   "closed_count": 471,
-  "day_date": "2026-12-15",
-  "day_realised_pnl": 204491.25,
-  "updated_at": "2026-12-15 15:46:07",
+  "day_date": "2026-12-16",
+  "day_realised_pnl": 34446.75,
+  "updated_at": "2026-12-16 09:31:05",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -116,7 +116,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "closed_results": [
     {
@@ -2492,33 +2493,33 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1263.9,
-    "ABCAPITAL": 413.5,
-    "APLAPOLLO": 1605.7,
-    "ASIANPAINT": 2642.6,
+    "360ONE": 1263.3,
+    "ABCAPITAL": 413.45,
+    "APLAPOLLO": 1583.1,
+    "ASIANPAINT": 2638.0,
     "BANKINDIA": 178.66,
-    "BRITANNIA": 4886.2,
-    "CUB": 204.25,
-    "DABUR": 400.55,
-    "DLF": 816.2,
-    "DMART": 3491.8,
-    "FEDERALBNK": 351.65,
-    "HCLTECH": 1543.3,
+    "BRITANNIA": 4903.5,
+    "CUB": 200.3,
+    "DABUR": 399.2,
+    "DLF": 815.9,
+    "DMART": 3491.4,
+    "FEDERALBNK": 349.6,
+    "HCLTECH": 1509.3,
     "ICICILIFE": 464.0,
-    "LODHA": 1241.0,
-    "LTF": 268.4,
-    "M&M": 3537.0,
-    "MAHABANK": 103.67,
-    "MARUTI": 13804.0,
-    "MAZDOCK": 1900.0,
-    "MFSL": 1423.0,
-    "NESTLEIND": 1295.0,
+    "LODHA": 1254.0,
+    "LTF": 260.7,
+    "M&M": 3515.0,
+    "MAHABANK": 95.0,
+    "MARUTI": 13718.0,
+    "MAZDOCK": 1908.7,
+    "MFSL": 1435.3,
+    "NESTLEIND": 1292.0,
     "OBEROIRLTY": 1891.0,
     "PETRONET": 336.0,
     "PRESTIGE": 1757.5,
-    "TATAPOWER": 329.5,
-    "TECHM": 975.85,
-    "VOLTAS": 1233.3
+    "TATAPOWER": 329.7,
+    "TECHM": 960.0,
+    "VOLTAS": 1222.7
   },
   "positions": [
     {
@@ -3216,13 +3217,21 @@
       "entry_price": 105.99,
       "entry_time": "2026-12-10 16:59:31",
       "lot_size": 6500,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 72.1141662469674,
       "strike": 0.0,
-      "margin_blocked": 413361.0,
-      "closed_legs": [],
+      "margin_blocked": 275574.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 100.69,
+          "exit_time": "2026-12-16 09:31:05",
+          "reason": "first_target",
+          "pnl": 34446.75
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
