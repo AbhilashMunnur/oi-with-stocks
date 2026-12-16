@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 3147292.98,
-  "closed_count": 601,
+  "realised_pnl": 3129321.18,
+  "closed_count": 602,
   "day_date": "2026-12-16",
-  "day_realised_pnl": 0.0,
-  "updated_at": "2026-12-16 09:31:01",
+  "day_realised_pnl": -17971.8,
+  "updated_at": "2026-12-16 10:01:07",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -3163,6 +3163,11 @@
       "symbol": "BHARATFORG",
       "exit_date": "2026-12-15",
       "pnl": -43238.25
+    },
+    {
+      "symbol": "OIL",
+      "exit_date": "2026-12-16",
+      "pnl": 7275.02
     }
   ],
   "qualify_skips": {
@@ -3171,38 +3176,37 @@
     "NAUKRI": 2
   },
   "last_marks": {
-    "ADANIPORTS": 1860.5,
-    "ADANIPOWER": 196.0,
-    "BAJFINANCE": 1093.4,
-    "BDL": 1152.0,
-    "BHARTIARTL": 2032.1,
+    "ADANIPORTS": 1851.3,
+    "ADANIPOWER": 194.11,
+    "BAJFINANCE": 1086.5,
+    "BDL": 1148.0,
+    "BHARTIARTL": 2027.9,
     "BLUESTARCO": 1760.6,
-    "CUB": 200.3,
-    "CUMMINSIND": 4342.7,
-    "DABUR": 399.2,
-    "DMART": 3491.4,
-    "FORTIS": 884.25,
-    "HEROMOTOCO": 5356.0,
-    "HYUNDAI": 1956.3,
-    "INDUSINDBK": 983.9,
-    "KARURVYSYA": 323.95,
-    "LTF": 260.7,
-    "LUPIN": 2129.0,
-    "M&M": 3515.1,
-    "MARUTI": 13627.0,
-    "MAZDOCK": 1910.6,
-    "MFSL": 1435.3,
-    "NESTLEIND": 1292.0,
-    "OIL": 421.7,
-    "PAGEIND": 31315.0,
-    "POLICYBZR": 1217.0,
-    "SBIN": 1121.4,
-    "SWIGGY": 219.31,
-    "TATACONSUM": 1158.7,
-    "TATASTEEL": 164.21,
-    "TVSMOTOR": 4439.0,
-    "UNITDSPR": 1432.0,
-    "VOLTAS": 1222.7
+    "CUB": 198.91,
+    "CUMMINSIND": 4323.4,
+    "DABUR": 399.85,
+    "DMART": 3478.5,
+    "FORTIS": 880.1,
+    "HEROMOTOCO": 5380.5,
+    "HYUNDAI": 1945.0,
+    "INDUSINDBK": 977.1,
+    "KARURVYSYA": 322.7,
+    "LTF": 260.85,
+    "LUPIN": 2134.4,
+    "M&M": 3518.8,
+    "MARUTI": 13631.0,
+    "MAZDOCK": 1896.0,
+    "MFSL": 1422.4,
+    "NESTLEIND": 1297.7,
+    "PAGEIND": 31150.0,
+    "POLICYBZR": 1209.0,
+    "SBIN": 1109.6,
+    "SWIGGY": 216.0,
+    "TATACONSUM": 1159.0,
+    "TATASTEEL": 165.25,
+    "TVSMOTOR": 4424.1,
+    "UNITDSPR": 1410.1,
+    "VOLTAS": 1218.3
   },
   "positions": [
     {
@@ -3867,31 +3871,6 @@
           "exit_time": "2026-12-03 12:00:15",
           "reason": "second_target",
           "pnl": 36649.67
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "OIL",
-      "direction": "LONG",
-      "entry_price": 427.9,
-      "entry_time": "2026-11-26 16:07:05",
-      "lot_size": 1400,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 27.276168083853676,
-      "strike": 0.0,
-      "margin_blocked": 239624.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 445.93,
-          "exit_time": "2026-12-01 16:44:54",
-          "reason": "first_target",
-          "pnl": 25246.82
         }
       ],
       "priced_on": "futures",

@@ -923,3 +923,4 @@ COCHINSHIP,Buy,27-Nov-26,1136.1,29.1,14-Dec-26,1119.06,,11,90888*3,-20450,stop_l
 BHARATFORG,Sell,10-Dec-26,1921.7,74.6,15-Dec-26,1950.53,,3,192170*3,-43238,stop_loss,"1.5% stop ₹1,950.53"
 ADANIPORTS,Sell,12-Nov-26,1955.0,78.0,15-Dec-26,1867.46,,23,185725*1,41584,first_target,"lot 1 booked — SMMA 21 ₹1,867.46"
 LT,Sell,13-Nov-26,4205.0,84.9,15-Dec-26,4268.07,,22,147175*3,-33114,stop_loss,"1.5% stop ₹4,268.07"
+OIL,Buy,26-Nov-26,427.9,27.3,16-Dec-26,421.48,,14,119812*2,-17972,stop_loss,1.5% stop ₹421.48 (tightened after lot 1 booked)

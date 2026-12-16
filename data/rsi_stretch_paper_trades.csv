@@ -721,3 +721,6 @@ SONACOMS,Sell,08-Dec-26,980.5,70.9,14-Dec-26,995.21,,4,240222*3,-54050,stop_loss
 BOSCHLTD,Sell,09-Dec-26,57000.0,77.0,14-Dec-26,57855.0,,3,171000*3,-38475,stop_loss,"1.5% stop ₹57,855.00"
 DELHIVERY,Buy,26-Oct-26,380.05,27.1,15-Dec-26,478.6,75.5,36,157721*1,204491,rsi_target,final lot booked — RSI 75.5 reached 70
 MAHABANK,Sell,10-Dec-26,105.99,72.1,16-Dec-26,100.69,,4,137787*1,34447,first_target,lot 1 booked — 5% target ₹100.69
+BANKINDIA,Sell,10-Dec-26,182.1,78.6,16-Dec-26,172.99,,4,189384*1,47346,first_target,lot 1 booked — 5% target ₹172.99
+HCLTECH,Sell,10-Dec-26,1574.8,73.1,16-Dec-26,1496.06,,4,125984*1,31496,first_target,"lot 1 booked — 5% target ₹1,496.06"
+MAHABANK,Sell,10-Dec-26,105.99,72.1,16-Dec-26,93.27,,4,137787*1,82672,second_target,lot 2 booked — 12% target ₹93.27

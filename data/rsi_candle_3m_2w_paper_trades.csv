@@ -906,3 +906,10 @@ ADANIENT,Buy,23-Oct-26,2517.8,30.6,15-Dec-26,2462.3,,37,155600*2,-34299,stop_los
 ANGELONE,Sell,01-Dec-26,388.95,74.8,15-Dec-26,404.1,,10,194475*3,-113625,stop_loss,candle stop — cash closed 399.20 above the entry-candle stop ₹396.95
 BOSCHLTD,Sell,09-Dec-26,57000.0,77.0,15-Dec-26,58300.0,,4,171000*3,-58500,stop_loss,"candle stop — cash closed 58,280.00 above the entry-candle stop ₹58,140.00"
 MAHABANK,Sell,10-Dec-26,105.99,72.1,16-Dec-26,100.69,,4,137787*1,34447,first_target,lot 1 booked — 5% target ₹100.69
+INDIANB,Sell,11-Nov-26,945.0,71.2,16-Dec-26,905.8,,25,189000*1,39201,first_target,lot 1 booked — SMMA 21 ₹905.80
+CANBK,Sell,23-Nov-26,135.2,73.7,16-Dec-26,129.36,,17,182520*1,39427,first_target,lot 1 booked — SMMA 21 ₹129.36
+CANBK,Sell,23-Nov-26,135.2,73.7,16-Dec-26,128.13,,17,182520*1,47695,second_target,lot 2 booked — SMMA 50 ₹128.13
+UNIONBANK,Sell,23-Nov-26,211.59,82.8,16-Dec-26,201.01,,17,187257*1,46814,first_target,lot 1 booked — 5% target ₹201.01
+BANKINDIA,Sell,10-Dec-26,182.1,78.6,16-Dec-26,172.99,,4,189384*1,47346,first_target,lot 1 booked — 5% target ₹172.99
+HCLTECH,Sell,10-Dec-26,1574.8,73.1,16-Dec-26,1496.06,,4,125984*1,31496,first_target,"lot 1 booked — 5% target ₹1,496.06"
+MAHABANK,Sell,10-Dec-26,105.99,72.1,16-Dec-26,93.27,,4,137787*1,82672,second_target,lot 2 booked — 12% target ₹93.27

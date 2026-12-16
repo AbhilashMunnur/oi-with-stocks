@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 6705729.18,
-  "closed_count": 783,
+  "realised_pnl": 6793864.99,
+  "closed_count": 784,
   "day_date": "2026-12-16",
-  "day_realised_pnl": 19498.88,
-  "updated_at": "2026-12-16 09:30:56",
+  "day_realised_pnl": 107634.69,
+  "updated_at": "2026-12-16 10:01:00",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -3022,6 +3022,11 @@
       "pnl": 207463.73
     },
     {
+      "symbol": "MAXHEALTH",
+      "exit_date": "2026-12-16",
+      "pnl": -26032.39
+    },
+    {
       "symbol": "WIPRO",
       "exit_date": "2026-09-09",
       "pnl": 10207.8
@@ -4086,37 +4091,36 @@
     "VBL": 2
   },
   "last_marks": {
-    "360ONE": 1263.3,
-    "ABCAPITAL": 413.45,
-    "ADANIPOWER": 196.0,
-    "BDL": 1160.6,
-    "BRITANNIA": 4903.5,
-    "CUB": 200.3,
-    "DABUR": 399.2,
-    "DLF": 818.15,
-    "DMART": 3491.4,
-    "HAL": 5599.0,
-    "HCLTECH": 1509.3,
-    "HEROMOTOCO": 5360.0,
-    "KARURVYSYA": 323.95,
-    "LICHSGFIN": 567.35,
-    "LODHA": 1254.0,
-    "LTF": 260.75,
-    "MAHABANK": 95.0,
-    "MARUTI": 13635.0,
-    "MAXHEALTH": 1110.9,
-    "MAZDOCK": 1910.6,
-    "MFSL": 1435.3,
-    "NATIONALUM": 304.1,
-    "NESTLEIND": 1290.9,
-    "OFSS": 9509.0,
-    "PAGEIND": 31315.0,
+    "360ONE": 1256.5,
+    "ABCAPITAL": 412.2,
+    "ADANIPOWER": 194.11,
+    "BDL": 1155.0,
+    "BRITANNIA": 4892.2,
+    "CUB": 198.91,
+    "DABUR": 399.85,
+    "DLF": 810.75,
+    "DMART": 3478.5,
+    "HAL": 5590.0,
+    "HCLTECH": 1485.0,
+    "HEROMOTOCO": 5380.5,
+    "KARURVYSYA": 322.7,
+    "LICHSGFIN": 566.15,
+    "LODHA": 1235.3,
+    "LTF": 260.8,
+    "MAHABANK": 91.92,
+    "MARUTI": 13646.0,
+    "MAZDOCK": 1893.3,
+    "MFSL": 1422.4,
+    "NATIONALUM": 302.2,
+    "NESTLEIND": 1297.7,
+    "OFSS": 9427.0,
+    "PAGEIND": 31150.0,
     "PETRONET": 336.0,
-    "POWERGRID": 264.2,
+    "POWERGRID": 264.25,
     "PRESTIGE": 1757.5,
-    "TATAPOWER": 329.7,
-    "TATASTEEL": 163.15,
-    "TECHM": 960.0
+    "TATAPOWER": 328.65,
+    "TATASTEEL": 164.55,
+    "TECHM": 954.7
   },
   "positions": [
     {
@@ -4753,23 +4757,6 @@
       "stop_price": null
     },
     {
-      "symbol": "MAXHEALTH",
-      "direction": "SHORT",
-      "entry_price": 1101.9,
-      "entry_time": "2026-12-04 16:46:15",
-      "lot_size": 525,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 71.85422224941917,
-      "strike": 0.0,
-      "margin_blocked": 347098.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "TECHM",
       "direction": "LONG",
       "entry_price": 932.0,
@@ -4851,13 +4838,21 @@
       "entry_price": 1574.8,
       "entry_time": "2026-12-10 16:59:19",
       "lot_size": 400,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 73.07251053555127,
       "strike": 0.0,
-      "margin_blocked": 377952.0,
-      "closed_legs": [],
+      "margin_blocked": 251968.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 1496.06,
+          "exit_time": "2026-12-16 10:01:00",
+          "reason": "first_target",
+          "pnl": 31496.0
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
@@ -4868,12 +4863,12 @@
       "entry_price": 105.99,
       "entry_time": "2026-12-10 16:59:19",
       "lot_size": 6500,
-      "lots_open": 2,
+      "lots_open": 1,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 72.1141662469674,
       "strike": 0.0,
-      "margin_blocked": 275574.0,
+      "margin_blocked": 137787.0,
       "closed_legs": [
         {
           "lots": 1,
@@ -4881,6 +4876,13 @@
           "exit_time": "2026-12-16 09:30:56",
           "reason": "first_target",
           "pnl": 34446.75
+        },
+        {
+          "lots": 1,
+          "exit_price": 93.27,
+          "exit_time": "2026-12-16 10:01:00",
+          "reason": "second_target",
+          "pnl": 82672.2
         }
       ],
       "priced_on": "futures",
