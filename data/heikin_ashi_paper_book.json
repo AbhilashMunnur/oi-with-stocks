@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 3131867.58,
-  "closed_count": 603,
-  "day_date": "2026-12-16",
-  "day_realised_pnl": -15425.4,
-  "updated_at": "2026-12-16 20:27:12",
+  "realised_pnl": 3103823.58,
+  "closed_count": 604,
+  "day_date": "2026-12-17",
+  "day_realised_pnl": -28044.0,
+  "updated_at": "2026-12-17 09:32:00",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -121,7 +121,8 @@
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "closed_results": [
     {
@@ -1578,6 +1579,11 @@
       "symbol": "PAGEIND",
       "exit_date": "2026-11-12",
       "pnl": 2187.79
+    },
+    {
+      "symbol": "PAGEIND",
+      "exit_date": "2026-12-17",
+      "pnl": -28044.0
     },
     {
       "symbol": "JUBLFOOD",
@@ -3181,36 +3187,35 @@
     "NAUKRI": 2
   },
   "last_marks": {
-    "ADANIPORTS": 1850.9,
-    "ADANIPOWER": 194.01,
-    "BAJFINANCE": 1085.9,
-    "BDL": 1139.0,
-    "BHARTIARTL": 2038.5,
+    "ADANIPORTS": 1840.0,
+    "ADANIPOWER": 195.67,
+    "BAJFINANCE": 1078.2,
+    "BDL": 1139.3,
+    "BHARTIARTL": 2022.0,
     "BLUESTARCO": 1705.0,
-    "CUB": 196.93,
-    "CUMMINSIND": 4331.7,
-    "DABUR": 404.5,
-    "DMART": 3530.0,
-    "FORTIS": 887.0,
-    "HEROMOTOCO": 5329.0,
-    "HYUNDAI": 1919.9,
-    "INDUSINDBK": 988.45,
-    "KARURVYSYA": 325.65,
-    "LTF": 263.75,
-    "M&M": 3487.0,
-    "MARUTI": 13610.0,
-    "MAZDOCK": 1870.0,
-    "MFSL": 1452.4,
-    "NESTLEIND": 1315.1,
-    "PAGEIND": 30825.0,
-    "POLICYBZR": 1246.6,
-    "SBIN": 1086.0,
-    "SWIGGY": 222.28,
-    "TATACONSUM": 1162.5,
-    "TATASTEEL": 164.26,
-    "TVSMOTOR": 4380.8,
-    "UNITDSPR": 1423.5,
-    "VOLTAS": 1234.3
+    "CUB": 199.08,
+    "CUMMINSIND": 4365.0,
+    "DABUR": 396.1,
+    "DMART": 3525.3,
+    "FORTIS": 881.05,
+    "HEROMOTOCO": 5304.5,
+    "HYUNDAI": 1910.1,
+    "INDUSINDBK": 979.95,
+    "KARURVYSYA": 325.6,
+    "LTF": 266.35,
+    "M&M": 3453.4,
+    "MARUTI": 13442.0,
+    "MAZDOCK": 1886.5,
+    "MFSL": 1442.6,
+    "NESTLEIND": 1299.2,
+    "POLICYBZR": 1245.1,
+    "SBIN": 1088.5,
+    "SWIGGY": 218.66,
+    "TATACONSUM": 1160.0,
+    "TATASTEEL": 164.81,
+    "TVSMOTOR": 4348.1,
+    "UNITDSPR": 1406.4,
+    "VOLTAS": 1225.1
   },
   "positions": [
     {
@@ -3885,23 +3890,6 @@
           "pnl": 36649.67
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "PAGEIND",
-      "direction": "LONG",
-      "entry_price": 31160.0,
-      "entry_time": "2026-11-26 16:07:05",
-      "lot_size": 20,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 24.77970789702249,
-      "strike": 0.0,
-      "margin_blocked": 373920.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
