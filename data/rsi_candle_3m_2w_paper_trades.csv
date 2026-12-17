@@ -920,3 +920,8 @@ PFC,Buy,05-Oct-26,324.8,22.4,16-Dec-26,313.55,,52,84448*2,-29250,stop_loss,candl
 SBIN,Sell,23-Nov-26,1144.15,82.3,16-Dec-26,1086.94,,17,171623*1,42906,first_target,"lot 1 booked — 5% target ₹1,086.94"
 OBEROIRLTY,Sell,01-Dec-26,1980.6,74.4,17-Dec-26,1881.57,,12,138642*1,34660,first_target,"lot 1 booked — 5% target ₹1,881.57"
 APLAPOLLO,Buy,25-Nov-26,1478.0,18.8,17-Dec-26,1655.36,,16,103460*1,62076,second_target,"lot 2 booked — 12% target ₹1,655.36"
+UPL,Buy,06-Oct-26,515.85,25.2,17-Dec-26,508.9,26.4,52,139795*1,-9417,smma_cross,final lot booked — strong candle closed 508.00 below SMMA 21 ₹544.30
+PAGEIND,Buy,17-Nov-26,31140.0,29.6,17-Dec-26,30840.0,17.7,22,124560*3,-18000,stop_loss,"candle stop — cash closed 30,505.00 below the entry-candle stop ₹30,517.20"
+MAXHEALTH,Sell,04-Dec-26,1101.9,71.9,17-Dec-26,1141.0,66.6,9,115700*3,-61582,stop_loss,"candle stop — cash closed 1,127.00 above the entry-candle stop ₹1,123.94"
+SONACOMS,Sell,08-Dec-26,980.5,70.9,17-Dec-26,1010.5,87.1,7,240222*3,-110250,stop_loss,"candle stop — cash closed 1,005.00 above the entry-candle stop ₹1,000.11"
+NAVINFLUOR,Sell,09-Dec-26,11650.0,76.5,17-Dec-26,11962.0,77.8,6,174750*3,-70200,stop_loss,"candle stop — cash closed 11,959.00 above the entry-candle stop ₹11,883.00"

@@ -927,3 +927,6 @@ OIL,Buy,26-Nov-26,427.9,27.3,16-Dec-26,421.48,,14,119812*2,-17972,stop_loss,1.5%
 LUPIN,Sell,04-Dec-26,2129.6,75.3,16-Dec-26,2161.54,,8,181016*3,-40729,stop_loss,"1.5% stop ₹2,161.54"
 SBIN,Sell,25-Nov-26,1154.0,91.0,16-Dec-26,1096.3,,15,173100*1,43275,first_target,"lot 1 booked — 5% target ₹1,096.30"
 PAGEIND,Buy,26-Nov-26,31160.0,24.8,17-Dec-26,30692.6,,15,124640*3,-28044,stop_loss,"1.5% stop ₹30,692.60"
+UNITDSPR,Buy,29-Oct-26,1308.4,23.4,17-Dec-26,1412.2,37.9,35,104672*1,41520,smma_cross,"final lot booked — strong candle closed 1,405.10 below SMMA 21 ₹1,427.50"
+DABUR,Buy,11-Nov-26,386.8,27.6,17-Dec-26,399.0,31.8,26,106370*1,16775,smma_cross,final lot booked — strong candle closed 394.35 below SMMA 21 ₹395.73
+HYUNDAI,Sell,23-Nov-26,2060.0,70.4,17-Dec-26,1890.5,29.3,18,113300*1,46612,rsi_target,final lot booked — RSI 29.3 reached 30
