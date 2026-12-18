@@ -925,3 +925,4 @@ PAGEIND,Buy,17-Nov-26,31140.0,29.6,17-Dec-26,30840.0,17.7,22,124560*3,-18000,sto
 MAXHEALTH,Sell,04-Dec-26,1101.9,71.9,17-Dec-26,1141.0,66.6,9,115700*3,-61582,stop_loss,"candle stop — cash closed 1,127.00 above the entry-candle stop ₹1,123.94"
 SONACOMS,Sell,08-Dec-26,980.5,70.9,17-Dec-26,1010.5,87.1,7,240222*3,-110250,stop_loss,"candle stop — cash closed 1,005.00 above the entry-candle stop ₹1,000.11"
 NAVINFLUOR,Sell,09-Dec-26,11650.0,76.5,17-Dec-26,11962.0,77.8,6,174750*3,-70200,stop_loss,"candle stop — cash closed 11,959.00 above the entry-candle stop ₹11,883.00"
+SIEMENS,Sell,17-Dec-26,3855.0,66.0,18-Dec-26,3808.44,,1,134925*1,8148,first_target,"lot 1 booked — SMMA 21 ₹3,808.44"
