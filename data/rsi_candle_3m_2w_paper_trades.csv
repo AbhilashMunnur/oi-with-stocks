@@ -926,3 +926,6 @@ MAXHEALTH,Sell,04-Dec-26,1101.9,71.9,17-Dec-26,1141.0,66.6,9,115700*3,-61582,sto
 SONACOMS,Sell,08-Dec-26,980.5,70.9,17-Dec-26,1010.5,87.1,7,240222*3,-110250,stop_loss,"candle stop — cash closed 1,005.00 above the entry-candle stop ₹1,000.11"
 NAVINFLUOR,Sell,09-Dec-26,11650.0,76.5,17-Dec-26,11962.0,77.8,6,174750*3,-70200,stop_loss,"candle stop — cash closed 11,959.00 above the entry-candle stop ₹11,883.00"
 SIEMENS,Sell,17-Dec-26,3855.0,66.0,18-Dec-26,3808.44,,1,134925*1,8148,first_target,"lot 1 booked — SMMA 21 ₹3,808.44"
+KEI,Buy,26-Oct-26,3897.5,20.4,18-Dec-26,3684.9,19.1,39,136412*2,-74410,stop_loss,"candle stop — cash closed 3,641.60 below the entry-candle stop ₹3,666.10"
+CANBK,Sell,23-Nov-26,135.2,73.7,18-Dec-26,130.4,55.3,19,182520*1,32400,smma_cross,final lot booked — strong candle closed 129.55 above SMMA 21 ₹129.17
+SUZLON,Buy,17-Dec-26,34.57,39.7,18-Dec-26,33.87,14.1,1,87808*3,-26670,stop_loss,candle stop — cash closed 33.46 below the entry-candle stop ₹33.56
