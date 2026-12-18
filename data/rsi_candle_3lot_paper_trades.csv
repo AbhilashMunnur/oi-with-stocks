@@ -1183,3 +1183,4 @@ MAXHEALTH,Sell,04-Dec-26,1101.9,71.9,16-Dec-26,1118.43,,8,115700*3,-26032,stop_l
 HCLTECH,Sell,10-Dec-26,1574.8,73.1,16-Dec-26,1496.06,,4,125984*1,31496,first_target,"lot 1 booked — 5% target ₹1,496.06"
 MAHABANK,Sell,10-Dec-26,105.99,72.1,16-Dec-26,93.27,,4,137787*1,82672,second_target,lot 2 booked — 12% target ₹93.27
 PAGEIND,Buy,25-Nov-26,31100.0,27.1,17-Dec-26,30633.5,,16,124400*3,-27990,stop_loss,"1.5% stop ₹30,633.50"
+SUZLON,Buy,17-Dec-26,34.57,39.7,18-Dec-26,34.05,,1,87808*3,-19757,stop_loss,1.5% stop ₹34.05
