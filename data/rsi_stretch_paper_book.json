@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5479108.4,
-  "closed_count": 471,
-  "day_date": "2026-12-18",
-  "day_realised_pnl": 8147.98,
-  "updated_at": "2026-12-18 16:59:25",
+  "realised_pnl": 5445319.25,
+  "closed_count": 472,
+  "day_date": "2026-12-21",
+  "day_realised_pnl": -33789.15,
+  "updated_at": "2026-12-21 09:39:10",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -119,7 +119,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "closed_results": [
     {
@@ -2333,6 +2334,11 @@
       "pnl": -35359.02
     },
     {
+      "symbol": "ADANIENT",
+      "exit_date": "2026-12-21",
+      "pnl": -33789.15
+    },
+    {
       "symbol": "AUBANK",
       "exit_date": "2026-10-30",
       "pnl": -20056.5
@@ -2494,41 +2500,40 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1243.1,
-    "ABCAPITAL": 410.95,
-    "ADANIENT": 2430.0,
-    "ADANIGREEN": 1140.4,
-    "APLAPOLLO": 1656.7,
-    "ASIANPAINT": 2566.0,
-    "ATHERENERG": 2167.1,
-    "BANKINDIA": 174.0,
-    "BOSCHLTD": 58190.0,
-    "BRITANNIA": 4879.9,
-    "CUB": 209.55,
-    "DABUR": 394.0,
-    "DLF": 801.1,
-    "DMART": 3545.0,
-    "FEDERALBNK": 343.35,
+    "360ONE": 1261.2,
+    "ABCAPITAL": 405.5,
+    "ADANIGREEN": 1122.3,
+    "APLAPOLLO": 1652.4,
+    "ASIANPAINT": 2548.0,
+    "ATHERENERG": 2140.0,
+    "BANKINDIA": 168.02,
+    "BOSCHLTD": 57995.0,
+    "BRITANNIA": 4860.7,
+    "CUB": 196.0,
+    "DABUR": 389.8,
+    "DLF": 792.05,
+    "DMART": 3560.4,
+    "FEDERALBNK": 338.3,
     "FORCEMOT": 25650.0,
-    "HCLTECH": 1456.2,
-    "ICICILIFE": 454.0,
-    "LODHA": 1227.2,
-    "LTF": 268.45,
-    "M&M": 3468.8,
-    "MAHABANK": 93.47,
-    "MARUTI": 13645.0,
-    "MAZDOCK": 1856.0,
-    "MFSL": 1434.3,
-    "NESTLEIND": 1326.3,
+    "HCLTECH": 1453.0,
+    "ICICILIFE": 452.0,
+    "LODHA": 1221.8,
+    "LTF": 267.0,
+    "M&M": 3468.5,
+    "MAHABANK": 89.56,
+    "MARUTI": 13655.0,
+    "MAZDOCK": 1882.5,
+    "MFSL": 1419.0,
+    "NESTLEIND": 1315.4,
     "OBEROIRLTY": 1842.7,
-    "PATANJALI": 312.8,
+    "PATANJALI": 308.15,
     "PETRONET": 339.8,
-    "PIIND": 1354.9,
+    "PIIND": 1349.9,
     "PRESTIGE": 1675.9,
-    "SIEMENS": 3800.0,
-    "TATAPOWER": 326.55,
-    "TECHM": 970.45,
-    "VOLTAS": 1196.7
+    "SIEMENS": 3825.5,
+    "TATAPOWER": 325.1,
+    "TECHM": 971.0,
+    "VOLTAS": 1173.0
   },
   "positions": [
     {
@@ -3372,23 +3377,6 @@
           "pnl": 8147.98
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ADANIENT",
-      "direction": "LONG",
-      "entry_price": 2430.0,
-      "entry_time": "2026-12-18 16:59:25",
-      "lot_size": 309,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 23.36171890067027,
-      "strike": 0.0,
-      "margin_blocked": 450522.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
