@@ -930,3 +930,13 @@ KEI,Buy,26-Oct-26,3897.5,20.4,18-Dec-26,3684.9,19.1,39,136412*2,-74410,stop_loss
 CANBK,Sell,23-Nov-26,135.2,73.7,18-Dec-26,130.4,55.3,19,182520*1,32400,smma_cross,final lot booked — strong candle closed 129.55 above SMMA 21 ₹129.17
 SUZLON,Buy,17-Dec-26,34.57,39.7,18-Dec-26,33.87,14.1,1,87808*3,-26670,stop_loss,candle stop — cash closed 33.46 below the entry-candle stop ₹33.56
 BLUESTARCO,Sell,20-Nov-26,1770.0,71.1,21-Dec-26,1681.5,,21,123900*1,30975,first_target,"lot 1 booked — 5% target ₹1,681.50"
+BRITANNIA,Buy,26-Oct-26,4597.6,29.6,21-Dec-26,4827.2,26.9,40,114940*1,28700,smma_cross,"final lot booked — strong candle closed 4,837.00 below SMMA 21 ₹4,888.31"
+LTF,Buy,26-Oct-26,238.75,24.3,21-Dec-26,264.3,27.5,40,107438*1,57488,smma_cross,final lot booked — strong candle closed 263.95 below SMMA 21 ₹270.11
+INDIANB,Sell,11-Nov-26,945.0,71.2,21-Dec-26,883.97,59.9,28,189000*1,61027,second_target,lot 2 booked — SMMA 50 ₹883.97
+LICHSGFIN,Sell,23-Nov-26,616.95,72.0,21-Dec-26,555.81,65.0,20,123390*1,61143,second_target,lot 2 booked — SMMA 50 ₹555.81
+DABUR,Sell,26-Nov-26,418.75,73.7,21-Dec-26,388.75,27.3,17,115156*1,41250,rsi_target,final lot booked — RSI 27.3 reached 30
+HAL,Sell,09-Dec-26,5516.0,74.3,21-Dec-26,5819.0,82.5,8,165480*3,-136350,stop_loss,"candle stop — cash closed 5,762.50 above the entry-candle stop ₹5,626.32"
+ADANIGREEN,Buy,17-Dec-26,1134.0,25.7,21-Dec-26,1110.9,27.9,2,136080*3,-41580,stop_loss,"candle stop — cash closed 1,094.70 below the entry-candle stop ₹1,111.32"
+ADANIENT,Buy,18-Dec-26,2430.0,23.4,21-Dec-26,2304.0,19.0,1,150174*3,-116802,stop_loss,"candle stop — cash closed 2,265.80 below the entry-candle stop ₹2,381.40"
+MANAPPURAM,Buy,18-Dec-26,253.75,33.0,21-Dec-26,253.75,22.9,1,152250*3,0,stop_loss,candle stop — cash closed 246.90 below the entry-candle stop ₹246.90
+SUZLON,Buy,18-Dec-26,33.87,32.0,21-Dec-26,32.51,13.2,1,86030*3,-51816,stop_loss,candle stop — cash closed 31.98 below the entry-candle stop ₹33.16

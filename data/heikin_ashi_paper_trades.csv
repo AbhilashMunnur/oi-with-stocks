@@ -934,3 +934,6 @@ ADANIPOWER,Buy,10-Dec-26,193.16,27.8,21-Dec-26,190.26,,7,137144*3,-30857,stop_lo
 CONCOR,Buy,17-Dec-26,410.9,25.1,21-Dec-26,404.74,,2,102725*3,-23113,stop_loss,1.5% stop ₹404.74
 UJJIVANSFB,Buy,18-Dec-26,52.89,22.3,21-Dec-26,52.1,,1,84624*3,-19040,stop_loss,1.5% stop ₹52.10
 BANDHANBNK,Buy,18-Dec-26,155.53,29.9,21-Dec-26,153.2,,1,111982*3,-25196,stop_loss,1.5% stop ₹153.20
+LTF,Buy,28-Oct-26,245.5,17.2,21-Dec-26,264.3,27.5,38,110475*1,42300,smma_cross,final lot booked — strong candle closed 263.95 below SMMA 21 ₹270.11
+BLUESTARCO,Sell,10-Dec-26,1767.8,79.1,21-Dec-26,1691.12,62.4,7,123746*1,26839,first_target,"lot 1 booked — SMMA 21 ₹1,691.12"
+FORCEMOT,Sell,18-Dec-26,25650.0,92.3,21-Dec-26,26034.75,83.0,1,153900*3,-34627,stop_loss,"1.5% stop ₹26,034.75"
