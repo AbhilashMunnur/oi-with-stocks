@@ -929,3 +929,4 @@ SIEMENS,Sell,17-Dec-26,3855.0,66.0,18-Dec-26,3808.44,,1,134925*1,8148,first_targ
 KEI,Buy,26-Oct-26,3897.5,20.4,18-Dec-26,3684.9,19.1,39,136412*2,-74410,stop_loss,"candle stop — cash closed 3,641.60 below the entry-candle stop ₹3,666.10"
 CANBK,Sell,23-Nov-26,135.2,73.7,18-Dec-26,130.4,55.3,19,182520*1,32400,smma_cross,final lot booked — strong candle closed 129.55 above SMMA 21 ₹129.17
 SUZLON,Buy,17-Dec-26,34.57,39.7,18-Dec-26,33.87,14.1,1,87808*3,-26670,stop_loss,candle stop — cash closed 33.46 below the entry-candle stop ₹33.56
+BLUESTARCO,Sell,20-Nov-26,1770.0,71.1,21-Dec-26,1681.5,,21,123900*1,30975,first_target,"lot 1 booked — 5% target ₹1,681.50"
