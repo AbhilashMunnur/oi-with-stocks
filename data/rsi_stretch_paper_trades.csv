@@ -738,3 +738,5 @@ BRITANNIA,Buy,26-Oct-26,4597.6,29.6,21-Dec-26,4827.2,26.9,40,114940*1,28700,smma
 LTF,Buy,26-Oct-26,238.75,24.3,21-Dec-26,264.3,27.5,40,107438*1,57488,smma_cross,final lot booked — strong candle closed 263.95 below SMMA 21 ₹270.11
 DABUR,Sell,26-Nov-26,418.75,73.7,21-Dec-26,388.75,27.3,17,115156*1,41250,rsi_target,final lot booked — RSI 27.3 reached 30
 ADANIGREEN,Buy,21-Dec-26,1110.9,26.9,22-Dec-26,1094.24,,1,133308*3,-29994,stop_loss,"1.5% stop ₹1,094.24"
+ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,22-Dec-26,2512.18,,25,132220*1,33055,first_target,"lot 1 booked — 5% target ₹2,512.18"
+ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,22-Dec-26,2630.1,,25,132220*1,3576,second_target,"lot 2 booked — SMMA 50 ₹2,630.10"

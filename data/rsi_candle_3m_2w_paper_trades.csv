@@ -940,3 +940,5 @@ ADANIGREEN,Buy,17-Dec-26,1134.0,25.7,21-Dec-26,1110.9,27.9,2,136080*3,-41580,sto
 ADANIENT,Buy,18-Dec-26,2430.0,23.4,21-Dec-26,2304.0,19.0,1,150174*3,-116802,stop_loss,"candle stop — cash closed 2,265.80 below the entry-candle stop ₹2,381.40"
 MANAPPURAM,Buy,18-Dec-26,253.75,33.0,21-Dec-26,253.75,22.9,1,152250*3,0,stop_loss,candle stop — cash closed 246.90 below the entry-candle stop ₹246.90
 SUZLON,Buy,18-Dec-26,33.87,32.0,21-Dec-26,32.51,13.2,1,86030*3,-51816,stop_loss,candle stop — cash closed 31.98 below the entry-candle stop ₹33.16
+ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,22-Dec-26,2512.18,,25,132220*1,33055,first_target,"lot 1 booked — 5% target ₹2,512.18"
+ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,22-Dec-26,2630.1,,25,132220*1,3576,second_target,"lot 2 booked — SMMA 50 ₹2,630.10"
