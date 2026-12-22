@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 3145035.45,
-  "closed_count": 613,
-  "day_date": "2026-12-21",
-  "day_realised_pnl": -63695.64,
-  "updated_at": "2026-12-21 17:43:01",
+  "realised_pnl": 3095000.79,
+  "closed_count": 615,
+  "day_date": "2026-12-22",
+  "day_realised_pnl": -50034.66,
+  "updated_at": "2026-12-22 09:37:06",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -124,7 +124,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "closed_results": [
     {
@@ -2118,6 +2119,11 @@
       "pnl": -5886.21
     },
     {
+      "symbol": "RECLTD",
+      "exit_date": "2026-12-22",
+      "pnl": -21538.41
+    },
+    {
       "symbol": "KEI",
       "exit_date": "2026-09-11",
       "pnl": 321414.27
@@ -2898,6 +2904,11 @@
       "pnl": -26887.5
     },
     {
+      "symbol": "RELIANCE",
+      "exit_date": "2026-12-22",
+      "pnl": -28496.25
+    },
+    {
       "symbol": "FORTIS",
       "exit_date": "2026-10-12",
       "pnl": -26996.74
@@ -3234,41 +3245,39 @@
     "NAUKRI": 1
   },
   "last_marks": {
-    "ADANIPORTS": 1828.6,
-    "BAJFINANCE": 1084.8,
-    "BDL": 1153.4,
-    "BHARATFORG": 1912.3,
-    "BHARTIARTL": 2026.2,
-    "BLUESTARCO": 1669.3,
-    "BOSCHLTD": 56265.0,
-    "CUB": 193.55,
-    "CUMMINSIND": 4370.0,
-    "DMART": 3521.3,
-    "ETERNAL": 408.0,
-    "FORTIS": 891.0,
-    "HEROMOTOCO": 5346.5,
-    "INDUSINDBK": 1002.7,
-    "KARURVYSYA": 317.45,
-    "M&M": 3470.6,
-    "MARUTI": 13563.0,
-    "MAZDOCK": 1912.5,
-    "MFSL": 1431.7,
-    "NESTLEIND": 1311.0,
-    "ONGC": 219.21,
-    "POLICYBZR": 1263.4,
-    "RBLBANK": 411.55,
-    "RECLTD": 282.3,
-    "RELIANCE": 1252.5,
-    "SBIN": 1090.0,
+    "ADANIPORTS": 1825.5,
+    "BAJFINANCE": 1082.2,
+    "BDL": 1130.2,
+    "BHARATFORG": 1900.0,
+    "BHARTIARTL": 2018.9,
+    "BLUESTARCO": 1688.0,
+    "BOSCHLTD": 56185.0,
+    "CUB": 196.55,
+    "CUMMINSIND": 4312.9,
+    "DMART": 3450.1,
+    "ETERNAL": 404.0,
+    "FORTIS": 886.7,
+    "HEROMOTOCO": 5320.0,
+    "INDUSINDBK": 996.3,
+    "KARURVYSYA": 314.4,
+    "M&M": 3481.6,
+    "MARUTI": 13588.0,
+    "MAZDOCK": 1873.0,
+    "MFSL": 1418.2,
+    "NESTLEIND": 1310.7,
+    "ONGC": 218.66,
+    "POLICYBZR": 1250.9,
+    "RBLBANK": 408.5,
+    "SBIN": 1085.0,
     "SUPREMEIND": 3022.1,
-    "SWIGGY": 215.95,
-    "TATACONSUM": 1161.1,
-    "TATASTEEL": 162.7,
-    "TECHM": 965.1,
-    "TVSMOTOR": 4297.5,
+    "SWIGGY": 210.62,
+    "TATACONSUM": 1147.5,
+    "TATASTEEL": 163.2,
+    "TECHM": 963.25,
+    "TVSMOTOR": 4286.1,
     "UNOMINDA": 1360.2,
-    "VMM": 83.92,
-    "VOLTAS": 1173.1
+    "VMM": 81.93,
+    "VOLTAS": 1193.6
   },
   "positions": [
     {
@@ -4030,40 +4039,6 @@
       "rsi_at_entry": 25.631810959171986,
       "strike": 0.0,
       "margin_blocked": 298174.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "RECLTD",
-      "direction": "LONG",
-      "entry_price": 285.75,
-      "entry_time": "2026-12-18 16:59:21",
-      "lot_size": 1675,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 28.744857124440927,
-      "strike": 0.0,
-      "margin_blocked": 287178.75,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "RELIANCE",
-      "direction": "LONG",
-      "entry_price": 1266.5,
-      "entry_time": "2026-12-18 16:59:21",
-      "lot_size": 500,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 26.803100360829504,
-      "strike": 0.0,
-      "margin_blocked": 379950.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
