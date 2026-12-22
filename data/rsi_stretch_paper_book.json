@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5458971.89,
-  "closed_count": 483,
+  "realised_pnl": 5615569.3,
+  "closed_count": 485,
   "day_date": "2026-12-22",
-  "day_realised_pnl": -13532.35,
-  "updated_at": "2026-12-22 15:01:11",
+  "day_realised_pnl": 143065.06,
+  "updated_at": "2026-12-22 17:51:45",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1360,6 +1360,11 @@
       "pnl": -35018.55
     },
     {
+      "symbol": "APLAPOLLO",
+      "exit_date": "2026-12-22",
+      "pnl": 139881.0
+    },
+    {
       "symbol": "NBCC",
       "exit_date": "2026-08-18",
       "pnl": -26251.87
@@ -2245,6 +2250,11 @@
       "pnl": -23051.25
     },
     {
+      "symbol": "DMART",
+      "exit_date": "2026-12-22",
+      "pnl": 121290.0
+    },
+    {
       "symbol": "YESBANK",
       "exit_date": "2026-10-19",
       "pnl": -24967.08
@@ -2541,14 +2551,13 @@
     }
   ],
   "qualify_skips": {
-    "AMBUJACEM": 2,
+    "AMBUJACEM": 1,
     "ANGELONE": 2,
     "FORTIS": 1,
     "GODREJPROP": 1,
     "KALYANKJIL": 1,
     "NMDC": 1,
     "RADICO": 2,
-    "SUZLON": 1,
     "SWIGGY": 2,
     "TIINDIA": 2,
     "TMPV": 1,
@@ -2556,35 +2565,37 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1239.5,
-    "ABCAPITAL": 400.45,
-    "ADANIENT": 2297.0,
-    "APLAPOLLO": 1625.4,
-    "ASIANPAINT": 2510.0,
-    "ATHERENERG": 2156.0,
-    "BANKINDIA": 164.89,
-    "BOSCHLTD": 56970.0,
-    "CUB": 197.86,
-    "DLF": 790.35,
-    "DMART": 3451.1,
-    "HAL": 5789.0,
-    "HCLTECH": 1441.7,
-    "ICICILIFE": 448.0,
-    "LODHA": 1249.6,
-    "M&M": 3466.6,
-    "MAHABANK": 84.93,
-    "MARUTI": 13704.0,
-    "MAZDOCK": 1914.6,
-    "MFSL": 1400.3,
-    "NESTLEIND": 1303.6,
+    "360ONE": 1237.8,
+    "ABCAPITAL": 400.15,
+    "ADANIENT": 2298.1,
+    "ASIANPAINT": 2504.0,
+    "ATHERENERG": 2145.0,
+    "BANKINDIA": 164.64,
+    "BOSCHLTD": 55700.0,
+    "CUB": 195.54,
+    "DLF": 789.85,
+    "HAL": 5805.0,
+    "HCLTECH": 1446.6,
+    "ICICILIFE": 448.3,
+    "JIOFIN": 203.75,
+    "LODHA": 1248.6,
+    "M&M": 3472.5,
+    "MAHABANK": 84.51,
+    "MARUTI": 13652.0,
+    "MAZDOCK": 1906.0,
+    "MFSL": 1400.0,
+    "NESTLEIND": 1302.8,
     "OBEROIRLTY": 1784.0,
-    "PETRONET": 338.95,
-    "PRESTIGE": 1663.0,
-    "SIEMENS": 3733.0,
-    "SUNPHARMA": 2153.0,
-    "TATAPOWER": 325.0,
-    "TECHM": 944.0,
-    "VOLTAS": 1191.6
+    "PATANJALI": 304.0,
+    "PETRONET": 340.1,
+    "PREMIERENE": 699.55,
+    "PRESTIGE": 1663.7,
+    "SIEMENS": 3736.3,
+    "SUNPHARMA": 2166.9,
+    "TATAPOWER": 324.3,
+    "TECHM": 960.25,
+    "UPL": 497.5,
+    "VOLTAS": 1190.2
   },
   "positions": [
     {
@@ -2613,38 +2624,6 @@
           "exit_time": "2026-11-05 13:01:09",
           "reason": "second_target",
           "pnl": 66748.8
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "DMART",
-      "direction": "LONG",
-      "entry_price": 3180.0,
-      "entry_time": "2026-10-23 19:33:08",
-      "lot_size": 150,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 22.171040035221665,
-      "strike": 0.0,
-      "margin_blocked": 95400.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 3339.0,
-          "exit_time": "2026-11-03 13:01:15",
-          "reason": "first_target",
-          "pnl": 23850.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 3561.6,
-          "exit_time": "2026-11-25 12:01:07",
-          "reason": "second_target",
-          "pnl": 57240.0
         }
       ],
       "priced_on": "futures",
@@ -2972,38 +2951,6 @@
       "stop_price": null
     },
     {
-      "symbol": "APLAPOLLO",
-      "direction": "LONG",
-      "entry_price": 1478.0,
-      "entry_time": "2026-11-25 15:58:20",
-      "lot_size": 350,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 18.768243012412086,
-      "strike": 0.0,
-      "margin_blocked": 103460.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1551.9,
-          "exit_time": "2026-11-30 09:32:55",
-          "reason": "first_target",
-          "pnl": 25865.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 1655.36,
-          "exit_time": "2026-12-17 11:01:09",
-          "reason": "second_target",
-          "pnl": 62076.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "TATAPOWER",
       "direction": "LONG",
       "entry_price": 328.4,
@@ -3075,12 +3022,12 @@
       "entry_price": 1980.6,
       "entry_time": "2026-12-01 16:45:00",
       "lot_size": 350,
-      "lots_open": 2,
+      "lots_open": 1,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 74.40084144925925,
       "strike": 0.0,
-      "margin_blocked": 277284.0,
+      "margin_blocked": 138642.0,
       "closed_legs": [
         {
           "lots": 1,
@@ -3088,6 +3035,13 @@
           "exit_time": "2026-12-17 10:01:11",
           "reason": "first_target",
           "pnl": 34660.5
+        },
+        {
+          "lots": 1,
+          "exit_price": 1796.44,
+          "exit_time": "2026-12-22 17:51:45",
+          "reason": "second_target",
+          "pnl": 64457.41
         }
       ],
       "priced_on": "futures",
@@ -3348,6 +3302,74 @@
       "rsi_at_entry": 78.02407470771634,
       "strike": 0.0,
       "margin_blocked": 456120.0,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "JIOFIN",
+      "direction": "LONG",
+      "entry_price": 203.75,
+      "entry_time": "2026-12-22 17:51:45",
+      "lot_size": 2350,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 29.614278180628347,
+      "strike": 0.0,
+      "margin_blocked": 287287.5,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "PATANJALI",
+      "direction": "LONG",
+      "entry_price": 304.0,
+      "entry_time": "2026-12-22 17:51:45",
+      "lot_size": 1450,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 25.111096891406888,
+      "strike": 0.0,
+      "margin_blocked": 264480.0,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "PREMIERENE",
+      "direction": "LONG",
+      "entry_price": 699.55,
+      "entry_time": "2026-12-22 17:51:45",
+      "lot_size": 650,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 22.806559926450532,
+      "strike": 0.0,
+      "margin_blocked": 272824.49999999994,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "UPL",
+      "direction": "LONG",
+      "entry_price": 497.5,
+      "entry_time": "2026-12-22 17:51:45",
+      "lot_size": 1355,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 28.94558018883484,
+      "strike": 0.0,
+      "margin_blocked": 404467.5,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",

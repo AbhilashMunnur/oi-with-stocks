@@ -942,3 +942,11 @@ MANAPPURAM,Buy,18-Dec-26,253.75,33.0,21-Dec-26,253.75,22.9,1,152250*3,0,stop_los
 SUZLON,Buy,18-Dec-26,33.87,32.0,21-Dec-26,32.51,13.2,1,86030*3,-51816,stop_loss,candle stop — cash closed 31.98 below the entry-candle stop ₹33.16
 ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,22-Dec-26,2512.18,,25,132220*1,33055,first_target,"lot 1 booked — 5% target ₹2,512.18"
 ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,22-Dec-26,2630.1,,25,132220*1,3576,second_target,"lot 2 booked — SMMA 50 ₹2,630.10"
+DMART,Buy,23-Oct-26,3180.0,22.2,22-Dec-26,3448.0,23.1,42,95400*1,40200,smma_cross,"final lot booked — strong candle closed 3,459.00 below SMMA 21 ₹3,512.18"
+APLAPOLLO,Buy,25-Nov-26,1478.0,18.8,22-Dec-26,1626.4,22.9,19,103460*1,51940,smma_cross,"final lot booked — strong candle closed 1,616.00 below SMMA 21 ₹1,800.77"
+OBEROIRLTY,Sell,01-Dec-26,1980.6,74.4,22-Dec-26,1796.44,43.3,15,138642*1,64457,second_target,"lot 2 booked — SMMA 50 ₹1,796.44"
+FORCEMOT,Sell,17-Dec-26,25485.0,85.0,22-Dec-26,26565.0,83.3,3,152910*3,-97200,stop_loss,"candle stop — cash closed 26,320.00 above the entry-candle stop ₹26,295.00"
+PIIND,Buy,17-Dec-26,1358.0,22.6,22-Dec-26,1287.9,8.8,3,61110*3,-47317,stop_loss,"candle stop — cash closed 1,270.00 below the entry-candle stop ₹1,300.00"
+ADANIGREEN,Buy,21-Dec-26,1110.9,26.9,22-Dec-26,1069.0,25.8,1,133308*3,-75420,stop_loss,"candle stop — cash closed 1,053.90 below the entry-candle stop ₹1,088.68"
+MANAPPURAM,Buy,21-Dec-26,253.75,33.6,22-Dec-26,253.75,22.9,1,152250*3,0,stop_loss,candle stop — cash closed 239.00 below the entry-candle stop ₹245.70
+UPL,Buy,21-Dec-26,507.0,33.5,22-Dec-26,497.5,23.3,1,137397*3,-38618,stop_loss,candle stop — cash closed 489.00 below the entry-candle stop ₹496.86
