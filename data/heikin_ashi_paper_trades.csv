@@ -945,3 +945,6 @@ TECHM,Buy,18-Dec-26,970.45,15.1,22-Dec-26,955.89,,2,232908*3,-52404,stop_loss,1.
 SUPREMEIND,Buy,18-Dec-26,3049.0,26.1,22-Dec-26,3003.26,,2,106715*3,-24011,stop_loss,"1.5% stop ₹3,003.26"
 ONGC,Buy,18-Dec-26,220.87,25.6,22-Dec-26,217.56,,2,99392*3,-22363,stop_loss,1.5% stop ₹217.56
 DMART,Buy,29-Oct-26,3219.0,13.9,22-Dec-26,3448.0,23.1,38,96570*1,34350,smma_cross,"final lot booked — strong candle closed 3,459.00 below SMMA 21 ₹3,512.18"
+BOSCHLTD,Sell,17-Dec-26,57600.0,84.3,23-Dec-26,54720.0,,4,172800*1,43200,first_target,"lot 1 booked — 5% target ₹54,720.00"
+BOSCHLTD,Sell,17-Dec-26,57600.0,84.3,23-Dec-26,50688.0,,4,172800*1,103680,second_target,"lot 2 booked — 12% target ₹50,688.00"
+UNOMINDA,Sell,17-Dec-26,1425.0,77.1,23-Dec-26,1353.75,,4,156750*1,39188,first_target,"lot 1 booked — 5% target ₹1,353.75"

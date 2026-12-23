@@ -950,3 +950,5 @@ PIIND,Buy,17-Dec-26,1358.0,22.6,22-Dec-26,1287.9,8.8,3,61110*3,-47317,stop_loss,
 ADANIGREEN,Buy,21-Dec-26,1110.9,26.9,22-Dec-26,1069.0,25.8,1,133308*3,-75420,stop_loss,"candle stop — cash closed 1,053.90 below the entry-candle stop ₹1,088.68"
 MANAPPURAM,Buy,21-Dec-26,253.75,33.6,22-Dec-26,253.75,22.9,1,152250*3,0,stop_loss,candle stop — cash closed 239.00 below the entry-candle stop ₹245.70
 UPL,Buy,21-Dec-26,507.0,33.5,22-Dec-26,497.5,23.3,1,137397*3,-38618,stop_loss,candle stop — cash closed 489.00 below the entry-candle stop ₹496.86
+BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,55280.5,,3,174570*1,43642,first_target,"lot 1 booked — 5% target ₹55,280.50"
+BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,51207.2,,3,174570*1,104742,second_target,"lot 2 booked — 12% target ₹51,207.20"

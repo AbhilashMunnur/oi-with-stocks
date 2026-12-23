@@ -744,3 +744,5 @@ PATANJALI,Buy,21-Dec-26,309.1,26.2,22-Dec-26,304.46,,1,89639*3,-20169,stop_loss,
 DMART,Buy,23-Oct-26,3180.0,22.2,22-Dec-26,3448.0,23.1,42,95400*1,40200,smma_cross,"final lot booked — strong candle closed 3,459.00 below SMMA 21 ₹3,512.18"
 APLAPOLLO,Buy,25-Nov-26,1478.0,18.8,22-Dec-26,1626.4,22.9,19,103460*1,51940,smma_cross,"final lot booked — strong candle closed 1,616.00 below SMMA 21 ₹1,800.77"
 OBEROIRLTY,Sell,01-Dec-26,1980.6,74.4,22-Dec-26,1796.44,43.3,15,138642*1,64457,second_target,"lot 2 booked — SMMA 50 ₹1,796.44"
+BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,55280.5,,3,174570*1,43642,first_target,"lot 1 booked — 5% target ₹55,280.50"
+BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,51207.2,,3,174570*1,104742,second_target,"lot 2 booked — 12% target ₹51,207.20"
