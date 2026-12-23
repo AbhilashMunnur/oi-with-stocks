@@ -953,3 +953,9 @@ UPL,Buy,21-Dec-26,507.0,33.5,22-Dec-26,497.5,23.3,1,137397*3,-38618,stop_loss,ca
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,55280.5,,3,174570*1,43642,first_target,"lot 1 booked — 5% target ₹55,280.50"
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,51207.2,,3,174570*1,104742,second_target,"lot 2 booked — 12% target ₹51,207.20"
 BLUESTARCO,Sell,20-Nov-26,1770.0,71.1,23-Dec-26,1653.21,,23,123900*1,40876,second_target,"lot 2 booked — SMMA 50 ₹1,653.21"
+NESTLEIND,Buy,23-Oct-26,1185.4,28.0,23-Dec-26,1292.3,24.0,43,118540*1,53450,smma_cross,"final lot booked — strong candle closed 1,294.10 below SMMA 21 ₹1,299.41"
+MAZDOCK,Buy,02-Nov-26,1742.0,22.2,23-Dec-26,1894.4,18.5,37,78390*1,34290,smma_cross,"final lot booked — strong candle closed 1,896.10 below SMMA 21 ₹1,922.10"
+TATAPOWER,Buy,25-Nov-26,326.8,31.5,23-Dec-26,320.35,14.4,20,94772*3,-28057,stop_loss,candle stop — cash closed 318.90 below the entry-candle stop ₹319.10
+BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,2920.0,10.2,3,174570*1,829050,rsi_target,final lot booked — RSI 10.2 reached 30
+PATANJALI,Buy,18-Dec-26,312.8,26.5,23-Dec-26,300.95,17.8,3,90712*3,-51548,stop_loss,candle stop — cash closed 296.60 below the entry-candle stop ₹299.20
+UPL,Buy,22-Dec-26,497.5,28.9,23-Dec-26,491.0,22.4,1,134822*3,-26422,stop_loss,candle stop — cash closed 486.30 below the entry-candle stop ₹487.55
