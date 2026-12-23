@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 5763953.8,
-  "closed_count": 485,
+  "realised_pnl": 5742525.7,
+  "closed_count": 486,
   "day_date": "2026-12-23",
-  "day_realised_pnl": 148384.5,
-  "updated_at": "2026-12-23 10:30:21",
+  "day_realised_pnl": 126956.4,
+  "updated_at": "2026-12-23 11:01:09",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1461,6 +1461,11 @@
       "pnl": 10203.65
     },
     {
+      "symbol": "TATAPOWER",
+      "exit_date": "2026-12-23",
+      "pnl": -21428.1
+    },
+    {
       "symbol": "MOTILALOFS",
       "exit_date": "2026-08-25",
       "pnl": -34526.25
@@ -2566,37 +2571,36 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1256.8,
-    "ABCAPITAL": 398.4,
-    "ADANIENT": 2305.1,
-    "ASIANPAINT": 2488.9,
+    "360ONE": 1255.7,
+    "ABCAPITAL": 399.6,
+    "ADANIENT": 2301.7,
+    "ASIANPAINT": 2488.7,
     "ATHERENERG": 2147.9,
     "BANKINDIA": 165.25,
-    "BOSCHLTD": 2830.0,
-    "CUB": 198.3,
-    "DLF": 790.0,
-    "HAL": 5747.5,
-    "HCLTECH": 1435.8,
+    "BOSCHLTD": 2860.0,
+    "CUB": 198.63,
+    "DLF": 795.4,
+    "HAL": 5748.0,
+    "HCLTECH": 1436.7,
     "ICICILIFE": 447.0,
-    "JIOFIN": 205.68,
-    "LODHA": 1248.2,
-    "M&M": 3453.2,
+    "JIOFIN": 205.8,
+    "LODHA": 1250.0,
+    "M&M": 3477.2,
     "MAHABANK": 86.3,
-    "MARUTI": 13409.0,
-    "MAZDOCK": 1889.7,
-    "MFSL": 1408.1,
-    "NESTLEIND": 1301.4,
-    "OBEROIRLTY": 1812.0,
-    "PATANJALI": 304.3,
+    "MARUTI": 13491.0,
+    "MAZDOCK": 1892.5,
+    "MFSL": 1416.9,
+    "NESTLEIND": 1309.1,
+    "OBEROIRLTY": 1824.6,
+    "PATANJALI": 304.2,
     "PETRONET": 340.1,
     "PREMIERENE": 708.0,
     "PRESTIGE": 1663.7,
     "SIEMENS": 3784.0,
     "SUNPHARMA": 2175.0,
-    "TATAPOWER": 323.9,
-    "TECHM": 939.0,
-    "UPL": 494.0,
-    "VOLTAS": 1172.6
+    "TECHM": 939.1,
+    "UPL": 491.25,
+    "VOLTAS": 1176.6
   },
   "positions": [
     {
@@ -2947,23 +2951,6 @@
           "pnl": 21281.81
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "TATAPOWER",
-      "direction": "LONG",
-      "entry_price": 328.4,
-      "entry_time": "2026-11-26 16:07:11",
-      "lot_size": 1450,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 29.875363316628068,
-      "strike": 0.0,
-      "margin_blocked": 285707.99999999994,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
