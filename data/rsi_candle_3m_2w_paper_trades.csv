@@ -952,3 +952,4 @@ MANAPPURAM,Buy,21-Dec-26,253.75,33.6,22-Dec-26,253.75,22.9,1,152250*3,0,stop_los
 UPL,Buy,21-Dec-26,507.0,33.5,22-Dec-26,497.5,23.3,1,137397*3,-38618,stop_loss,candle stop — cash closed 489.00 below the entry-candle stop ₹496.86
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,55280.5,,3,174570*1,43642,first_target,"lot 1 booked — 5% target ₹55,280.50"
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,51207.2,,3,174570*1,104742,second_target,"lot 2 booked — 12% target ₹51,207.20"
+BLUESTARCO,Sell,20-Nov-26,1770.0,71.1,23-Dec-26,1653.21,,23,123900*1,40876,second_target,"lot 2 booked — SMMA 50 ₹1,653.21"
