@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4038054.63,
-  "closed_count": 626,
-  "day_date": "2026-12-23",
-  "day_realised_pnl": 1045882.34,
-  "updated_at": "2026-12-23 17:41:53",
+  "realised_pnl": 3984039.11,
+  "closed_count": 628,
+  "day_date": "2026-12-24",
+  "day_realised_pnl": -54015.52,
+  "updated_at": "2026-12-24 09:33:19",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -126,7 +126,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "closed_results": [
     {
@@ -2105,6 +2106,11 @@
       "pnl": 19828.76
     },
     {
+      "symbol": "MAXHEALTH",
+      "exit_date": "2026-12-24",
+      "pnl": -26502.52
+    },
+    {
       "symbol": "HINDALCO",
       "exit_date": "2026-09-09",
       "pnl": 61228.63
@@ -3205,6 +3211,11 @@
       "pnl": -26527.5
     },
     {
+      "symbol": "COROMANDEL",
+      "exit_date": "2026-12-24",
+      "pnl": -27513.0
+    },
+    {
       "symbol": "HDFCLIFE",
       "exit_date": "2026-11-20",
       "pnl": -28908.0
@@ -3300,44 +3311,42 @@
     "NAUKRI": 1
   },
   "last_marks": {
-    "ADANIPORTS": 1829.7,
-    "ADANIPOWER": 191.94,
-    "APOLLOHOSP": 9610.0,
-    "ATHERENERG": 2153.8,
-    "BAJFINANCE": 1083.0,
-    "BDL": 1124.5,
-    "BHARATFORG": 1906.8,
-    "BHARTIARTL": 2003.6,
-    "BLUESTARCO": 1632.8,
-    "COROMANDEL": 2051.3,
-    "CUB": 199.15,
-    "CUMMINSIND": 4300.0,
-    "FORTIS": 903.65,
-    "HEROMOTOCO": 5286.0,
-    "INDUSINDBK": 996.5,
-    "KARURVYSYA": 312.75,
-    "KPITTECH": 560.55,
+    "ADANIPORTS": 1841.0,
+    "ADANIPOWER": 197.7,
+    "APOLLOHOSP": 9633.0,
+    "ATHERENERG": 2156.3,
+    "BAJFINANCE": 1081.2,
+    "BDL": 1124.0,
+    "BHARATFORG": 1905.0,
+    "BHARTIARTL": 1978.3,
+    "BLUESTARCO": 1609.0,
+    "CUB": 199.21,
+    "CUMMINSIND": 4312.1,
+    "FORTIS": 914.0,
+    "HEROMOTOCO": 5289.0,
+    "INDUSINDBK": 1009.0,
+    "KARURVYSYA": 315.0,
+    "KPITTECH": 560.7,
     "LT": 4336.5,
-    "LUPIN": 2173.9,
-    "M&M": 3474.6,
-    "MARUTI": 13441.0,
-    "MAXHEALTH": 1121.8,
-    "MCX": 4051.7,
-    "MFSL": 1417.2,
+    "LUPIN": 2157.0,
+    "M&M": 3465.0,
+    "MARUTI": 13379.0,
+    "MCX": 4050.0,
+    "MFSL": 1416.4,
     "NAVINFLUOR": 11855.0,
-    "NBCC": 73.0,
-    "NYKAA": 381.7,
-    "POLICYBZR": 1215.1,
-    "RBLBANK": 414.0,
-    "RECLTD": 282.75,
-    "RELIANCE": 1248.5,
-    "SBIN": 1095.2,
-    "SWIGGY": 209.01,
-    "TATACONSUM": 1164.7,
-    "TORNTPHARM": 5149.5,
-    "TVSMOTOR": 4298.5,
-    "UNOMINDA": 1354.5,
-    "VOLTAS": 1169.8
+    "NBCC": 73.06,
+    "NYKAA": 381.2,
+    "POLICYBZR": 1203.6,
+    "RBLBANK": 413.55,
+    "RECLTD": 282.85,
+    "RELIANCE": 1251.3,
+    "SBIN": 1097.0,
+    "SWIGGY": 211.18,
+    "TATACONSUM": 1155.9,
+    "TORNTPHARM": 5180.5,
+    "TVSMOTOR": 4294.3,
+    "UNOMINDA": 1357.2,
+    "VOLTAS": 1165.5
   },
   "positions": [
     {
@@ -3990,23 +3999,6 @@
       "stop_price": null
     },
     {
-      "symbol": "COROMANDEL",
-      "direction": "SHORT",
-      "entry_price": 2038.0,
-      "entry_time": "2026-12-22 17:51:40",
-      "lot_size": 300,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 72.85482842047348,
-      "strike": 0.0,
-      "margin_blocked": 366840.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "LT",
       "direction": "SHORT",
       "entry_price": 4321.2,
@@ -4171,23 +4163,6 @@
       "rsi_at_entry": 71.11125087236479,
       "strike": 0.0,
       "margin_blocked": 327921.75,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "direction": "SHORT",
-      "entry_price": 1121.8,
-      "entry_time": "2026-12-23 17:41:53",
-      "lot_size": 525,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 74.67032331500444,
-      "strike": 0.0,
-      "margin_blocked": 353367.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",

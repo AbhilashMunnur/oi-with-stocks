@@ -954,3 +954,5 @@ NESTLEIND,Buy,29-Oct-26,1197.1,17.2,23-Dec-26,1292.3,24.0,39,119710*1,47600,smma
 MAZDOCK,Buy,03-Nov-26,1779.9,14.8,23-Dec-26,1894.4,18.5,36,80096*1,25762,smma_cross,"final lot booked — strong candle closed 1,896.10 below SMMA 21 ₹1,922.10"
 BOSCHLTD,Sell,17-Dec-26,57600.0,84.3,23-Dec-26,2920.0,10.2,4,172800*1,820200,rsi_target,final lot booked — RSI 10.2 reached 30
 ETERNAL,Sell,21-Dec-26,408.0,79.9,23-Dec-26,414.12,88.6,2,197880*3,-44523,stop_loss,1.5% stop ₹414.12
+COROMANDEL,Sell,22-Dec-26,2038.0,72.9,24-Dec-26,2068.57,,2,122280*3,-27513,stop_loss,"1.5% stop ₹2,068.57"
+MAXHEALTH,Sell,23-Dec-26,1121.8,74.7,24-Dec-26,1138.63,,1,117789*3,-26503,stop_loss,"1.5% stop ₹1,138.63"

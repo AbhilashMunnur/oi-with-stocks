@@ -1217,3 +1217,4 @@ PREMIERENE,Buy,22-Dec-26,699.55,22.8,23-Dec-26,689.06,,1,90941*3,-20462,stop_los
 NESTLEIND,Buy,23-Oct-26,1185.4,28.0,23-Dec-26,1292.3,24.0,43,118540*1,53450,smma_cross,"final lot booked — strong candle closed 1,294.10 below SMMA 21 ₹1,299.41"
 MAZDOCK,Buy,02-Nov-26,1742.0,22.2,23-Dec-26,1894.4,18.5,37,78390*1,34290,smma_cross,"final lot booked — strong candle closed 1,896.10 below SMMA 21 ₹1,922.10"
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,2920.0,10.2,3,174570*1,829050,rsi_target,final lot booked — RSI 10.2 reached 30
+ASTRAL,Buy,22-Dec-26,1187.0,32.8,24-Dec-26,1169.19,,2,100895*3,-22701,stop_loss,"1.5% stop ₹1,169.19"
