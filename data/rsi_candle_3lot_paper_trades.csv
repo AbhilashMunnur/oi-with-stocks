@@ -1219,3 +1219,5 @@ MAZDOCK,Buy,02-Nov-26,1742.0,22.2,23-Dec-26,1894.4,18.5,37,78390*1,34290,smma_cr
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,2920.0,10.2,3,174570*1,829050,rsi_target,final lot booked — RSI 10.2 reached 30
 ASTRAL,Buy,22-Dec-26,1187.0,32.8,24-Dec-26,1169.19,,2,100895*3,-22701,stop_loss,"1.5% stop ₹1,169.19"
 SUPREMEIND,Buy,17-Dec-26,2993.0,33.5,24-Dec-26,2948.11,,5,104755*3,-23570,stop_loss,"1.5% stop ₹2,948.11"
+TECHM,Buy,04-Dec-26,932.0,14.8,24-Dec-26,918.02,,14,223680*2,-33552,stop_loss,1.5% stop ₹918.02 (tightened after lot 1 booked)
+NAVINFLUOR,Sell,21-Dec-26,11833.0,79.0,24-Dec-26,12010.49,,3,177495*3,-39936,stop_loss,"1.5% stop ₹12,010.49"

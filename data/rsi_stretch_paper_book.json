@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 6608518.8,
-  "closed_count": 491,
+  "realised_pnl": 6574966.8,
+  "closed_count": 492,
   "day_date": "2026-12-24",
-  "day_realised_pnl": 0.0,
-  "updated_at": "2026-12-24 10:31:16",
+  "day_realised_pnl": -33552.0,
+  "updated_at": "2026-12-24 11:01:42",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -860,6 +860,11 @@
       "symbol": "TECHM",
       "exit_date": "2026-12-02",
       "pnl": -50541.3
+    },
+    {
+      "symbol": "TECHM",
+      "exit_date": "2026-12-24",
+      "pnl": 22368.0
     },
     {
       "symbol": "DRREDDY",
@@ -2596,37 +2601,36 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1254.0,
-    "ABCAPITAL": 400.3,
-    "ADANIENT": 2309.0,
-    "ADANIGREEN": 1080.0,
-    "ASIANPAINT": 2501.0,
+    "360ONE": 1258.7,
+    "ABCAPITAL": 399.7,
+    "ADANIENT": 2303.0,
+    "ADANIGREEN": 1072.3,
+    "ASIANPAINT": 2502.0,
     "ATHERENERG": 2156.3,
     "BANKINDIA": 167.14,
-    "CUB": 198.08,
-    "DLF": 792.5,
-    "HAL": 5765.5,
-    "HCLTECH": 1414.0,
+    "CUB": 197.45,
+    "DLF": 792.05,
+    "HAL": 5766.0,
+    "HCLTECH": 1411.2,
     "HYUNDAI": 1829.1,
-    "ICICILIFE": 448.35,
-    "IDEA": 10.99,
-    "JIOFIN": 205.95,
-    "LODHA": 1231.4,
-    "M&M": 3464.0,
-    "MAHABANK": 87.8,
-    "MARUTI": 13406.0,
-    "MFSL": 1412.3,
+    "ICICILIFE": 447.05,
+    "IDEA": 10.94,
+    "JIOFIN": 204.81,
+    "LODHA": 1227.3,
+    "M&M": 3458.8,
+    "MAHABANK": 88.2,
+    "MARUTI": 13444.0,
+    "MFSL": 1408.2,
     "OBEROIRLTY": 1800.0,
-    "PATANJALI": 302.0,
+    "PATANJALI": 302.45,
     "PETRONET": 342.7,
-    "PRESTIGE": 1698.0,
+    "PRESTIGE": 1681.0,
     "SHREECEM": 22045.0,
-    "SIEMENS": 3822.0,
-    "SUNPHARMA": 2160.0,
-    "SUZLON": 31.72,
-    "TECHM": 919.65,
-    "UPL": 487.2,
-    "VOLTAS": 1157.1
+    "SIEMENS": 3766.0,
+    "SUNPHARMA": 2167.4,
+    "SUZLON": 31.55,
+    "UPL": 486.0,
+    "VOLTAS": 1156.2
   },
   "positions": [
     {
@@ -3017,31 +3021,6 @@
           "exit_time": "2026-12-11 11:00:20",
           "reason": "first_target",
           "pnl": 41103.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "TECHM",
-      "direction": "LONG",
-      "entry_price": 932.0,
-      "entry_time": "2026-12-04 16:46:28",
-      "lot_size": 1200,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 14.840261192214442,
-      "strike": 0.0,
-      "margin_blocked": 447360.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 978.6,
-          "exit_time": "2026-12-09 12:31:12",
-          "reason": "first_target",
-          "pnl": 55920.0
         }
       ],
       "priced_on": "futures",
