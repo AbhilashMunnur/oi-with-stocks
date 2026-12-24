@@ -753,3 +753,4 @@ NESTLEIND,Buy,23-Oct-26,1185.4,28.0,23-Dec-26,1292.3,24.0,43,118540*1,53450,smma
 MAZDOCK,Buy,02-Nov-26,1742.0,22.2,23-Dec-26,1894.4,18.5,37,78390*1,34290,smma_cross,"final lot booked — strong candle closed 1,896.10 below SMMA 21 ₹1,922.10"
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,2920.0,10.2,3,174570*1,829050,rsi_target,final lot booked — RSI 10.2 reached 30
 TECHM,Buy,04-Dec-26,932.0,14.8,24-Dec-26,918.02,,14,223680*2,-33552,stop_loss,1.5% stop ₹918.02 (tightened after lot 1 booked)
+PATANJALI,Buy,22-Dec-26,304.0,25.1,24-Dec-26,299.44,,2,88160*3,-19836,stop_loss,1.5% stop ₹299.44
