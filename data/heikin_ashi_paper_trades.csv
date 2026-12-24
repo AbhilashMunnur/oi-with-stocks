@@ -958,3 +958,5 @@ COROMANDEL,Sell,22-Dec-26,2038.0,72.9,24-Dec-26,2068.57,,2,122280*3,-27513,stop_
 MAXHEALTH,Sell,23-Dec-26,1121.8,74.7,24-Dec-26,1138.63,,1,117789*3,-26503,stop_loss,"1.5% stop ₹1,138.63"
 NAVINFLUOR,Sell,22-Dec-26,11751.0,86.4,24-Dec-26,11927.26,,2,176265*3,-39660,stop_loss,"1.5% stop ₹11,927.26"
 RBLBANK,Sell,21-Dec-26,411.55,73.7,24-Dec-26,417.72,,3,104945*3,-23613,stop_loss,1.5% stop ₹417.72
+VOLTAS,Buy,28-Oct-26,1024.1,14.4,24-Dec-26,1125.0,26.3,41,76808*1,37838,smma_cross,"final lot booked — strong candle closed 1,125.50 below SMMA 21 ₹1,171.39"
+BHARTIARTL,Sell,25-Nov-26,2144.6,80.2,24-Dec-26,1973.94,54.4,21,203737*1,81065,second_target,"lot 2 booked — SMMA 50 ₹1,973.94"

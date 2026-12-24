@@ -754,3 +754,6 @@ MAZDOCK,Buy,02-Nov-26,1742.0,22.2,23-Dec-26,1894.4,18.5,37,78390*1,34290,smma_cr
 BOSCHLTD,Sell,18-Dec-26,58190.0,78.8,23-Dec-26,2920.0,10.2,3,174570*1,829050,rsi_target,final lot booked — RSI 10.2 reached 30
 TECHM,Buy,04-Dec-26,932.0,14.8,24-Dec-26,918.02,,14,223680*2,-33552,stop_loss,1.5% stop ₹918.02 (tightened after lot 1 booked)
 PATANJALI,Buy,22-Dec-26,304.0,25.1,24-Dec-26,299.44,,2,88160*3,-19836,stop_loss,1.5% stop ₹299.44
+LODHA,Buy,26-Oct-26,981.5,26.4,24-Dec-26,1191.7,45.3,43,122688*1,131375,smma_cross,"final lot booked — strong candle closed 1,187.00 below SMMA 21 ₹1,200.97"
+VOLTAS,Buy,26-Oct-26,961.8,24.0,24-Dec-26,1125.0,26.3,43,72135*1,61200,smma_cross,"final lot booked — strong candle closed 1,125.50 below SMMA 21 ₹1,171.39"
+ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,24-Dec-26,2475.5,27.7,27,132220*1,42225,rsi_target,final lot booked — RSI 27.7 reached 30

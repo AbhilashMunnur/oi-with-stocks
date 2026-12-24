@@ -1225,3 +1225,6 @@ HAVELLS,Buy,23-Dec-26,1039.4,31.3,24-Dec-26,1023.81,,1,103940*3,-23387,stop_loss
 PATANJALI,Buy,22-Dec-26,304.0,25.1,24-Dec-26,299.44,,2,88160*3,-19836,stop_loss,1.5% stop ₹299.44
 UJJIVANSFB,Buy,23-Dec-26,51.54,28.2,24-Dec-26,54.12,,1,82464*1,20616,first_target,lot 1 booked — 5% target ₹54.12
 PIIND,Buy,23-Dec-26,1309.5,22.6,24-Dec-26,1289.86,,1,58928*3,-13259,stop_loss,"1.5% stop ₹1,289.86"
+LODHA,Buy,26-Oct-26,981.5,26.4,24-Dec-26,1191.7,45.3,43,122688*1,131375,smma_cross,"final lot booked — strong candle closed 1,187.00 below SMMA 21 ₹1,200.97"
+LICHSGFIN,Sell,23-Nov-26,616.95,72.0,24-Dec-26,572.4,69.4,23,123390*1,44550,smma_cross,final lot booked — strong candle closed 572.00 above SMMA 21 ₹567.06
+TATASTEEL,Buy,25-Nov-26,161.15,31.0,24-Dec-26,158.73,21.9,21,88632*3,-19942,stop_loss,1.5% stop ₹158.73
