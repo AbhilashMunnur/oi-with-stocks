@@ -970,3 +970,9 @@ MANAPPURAM,Buy,22-Dec-26,253.75,37.1,24-Dec-26,266.44,25.0,2,152250*1,38062,firs
 TIINDIA,Buy,22-Dec-26,2033.0,30.7,24-Dec-26,2010.0,20.8,2,81320*3,-13800,stop_loss,"candle stop — cash closed 1,985.70 below the entry-candle stop ₹1,986.90"
 BANKINDIA,Sell,10-Dec-26,182.1,78.6,28-Dec-26,160.25,,12,189384*1,113630,second_target,lot 2 booked — 12% target ₹160.25
 SUZLON,Buy,22-Dec-26,31.52,22.8,28-Dec-26,33.1,,4,80061*1,20015,first_target,lot 1 booked — 5% target ₹33.10
+MARUTI,Buy,14-Oct-26,11345.0,29.1,28-Dec-26,13200.0,36.0,53,113450*1,92750,smma_cross,"final lot booked — strong candle closed 13,150.00 below SMMA 21 ₹13,218.58"
+CDSL,Sell,13-Nov-26,1465.5,74.6,28-Dec-26,1361.21,51.3,31,139222*1,49539,second_target,"lot 2 booked — SMMA 50 ₹1,361.21"
+FORTIS,Sell,08-Dec-26,898.0,67.7,28-Dec-26,922.0,47.0,14,139190*3,-55800,stop_loss,candle stop — cash closed 918.00 above the entry-candle stop ₹917.60
+BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1108.61,29.8,12,97673*1,17207,first_target,"lot 1 booked — SMMA 21 ₹1,108.61"
+BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1144.39,29.8,12,97673*1,2001,second_target,"lot 2 booked — SMMA 50 ₹1,144.39"
+BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1102.2,29.8,12,97673*1,19932,rsi_target,final lot booked — RSI 29.8 reached 30
