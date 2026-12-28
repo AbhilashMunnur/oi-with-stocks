@@ -1228,3 +1228,4 @@ PIIND,Buy,23-Dec-26,1309.5,22.6,24-Dec-26,1289.86,,1,58928*3,-13259,stop_loss,"1
 LODHA,Buy,26-Oct-26,981.5,26.4,24-Dec-26,1191.7,45.3,43,122688*1,131375,smma_cross,"final lot booked — strong candle closed 1,187.00 below SMMA 21 ₹1,200.97"
 LICHSGFIN,Sell,23-Nov-26,616.95,72.0,24-Dec-26,572.4,69.4,23,123390*1,44550,smma_cross,final lot booked — strong candle closed 572.00 above SMMA 21 ₹567.06
 TATASTEEL,Buy,25-Nov-26,161.15,31.0,24-Dec-26,158.73,21.9,21,88632*3,-19942,stop_loss,1.5% stop ₹158.73
+OFSS,Buy,26-Nov-26,9411.0,33.6,28-Dec-26,9269.83,,22,94110*2,-14117,stop_loss,"1.5% stop ₹9,269.83 (tightened after lot 1 booked)"

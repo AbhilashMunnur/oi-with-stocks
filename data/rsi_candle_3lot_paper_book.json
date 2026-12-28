@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7478831.75,
-  "closed_count": 825,
-  "day_date": "2026-12-24",
-  "day_realised_pnl": 357.88,
-  "updated_at": "2026-12-24 17:30:40",
+  "realised_pnl": 7464715.25,
+  "closed_count": 826,
+  "day_date": "2026-12-28",
+  "day_realised_pnl": -14116.5,
+  "updated_at": "2026-12-28 09:36:36",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -129,7 +129,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-28"
   ],
   "closed_results": [
     {
@@ -251,6 +252,11 @@
       "symbol": "OFSS",
       "exit_date": "2026-11-18",
       "pnl": -44536.5
+    },
+    {
+      "symbol": "OFSS",
+      "exit_date": "2026-12-28",
+      "pnl": 9411.0
     },
     {
       "symbol": "PIDILITIND",
@@ -4303,45 +4309,44 @@
     "VBL": 2
   },
   "last_marks": {
-    "360ONE": 1244.9,
-    "ABCAPITAL": 401.35,
-    "ADANIENSOL": 1273.7,
-    "ADANIENT": 2314.6,
-    "ADANIPOWER": 193.68,
+    "360ONE": 1233.5,
+    "ABCAPITAL": 402.95,
+    "ADANIENSOL": 1257.8,
+    "ADANIENT": 2284.0,
+    "ADANIPOWER": 191.69,
     "AMBUJACEM": 332.05,
-    "APOLLOHOSP": 9551.0,
+    "APOLLOHOSP": 9530.0,
     "ATHERENERG": 2156.0,
-    "BDL": 1113.0,
-    "BIOCON": 426.1,
-    "CUB": 197.0,
-    "DATAPATTNS": 5272.2,
-    "DLF": 783.4,
-    "GLENMARK": 3320.0,
-    "HAL": 5711.0,
-    "HCLTECH": 1399.0,
-    "HEROMOTOCO": 5251.0,
-    "HYUNDAI": 1810.0,
-    "IDEA": 10.94,
-    "JIOFIN": 205.0,
-    "KARURVYSYA": 309.4,
-    "LUPIN": 2143.5,
-    "MAHABANK": 87.9,
-    "MARUTI": 13193.0,
-    "MFSL": 1428.4,
-    "NATIONALUM": 291.7,
-    "OFSS": 9375.0,
+    "BDL": 1114.2,
+    "BIOCON": 426.05,
+    "CUB": 199.1,
+    "DATAPATTNS": 5266.0,
+    "DLF": 783.65,
+    "GLENMARK": 3315.0,
+    "HAL": 5679.0,
+    "HCLTECH": 1395.0,
+    "HEROMOTOCO": 5234.0,
+    "HYUNDAI": 1827.0,
+    "IDEA": 11.01,
+    "JIOFIN": 203.52,
+    "KARURVYSYA": 313.0,
+    "LUPIN": 2144.2,
+    "MAHABANK": 87.0,
+    "MARUTI": 13186.0,
+    "MFSL": 1428.8,
+    "NATIONALUM": 289.3,
     "PETRONET": 342.6,
-    "POWERGRID": 265.5,
+    "POWERGRID": 265.15,
     "PRESTIGE": 1682.0,
-    "RELIANCE": 1242.4,
+    "RELIANCE": 1243.3,
     "SIEMENS": 3760.0,
-    "SUNPHARMA": 2154.9,
-    "SUZLON": 31.5,
-    "TIINDIA": 2010.0,
+    "SUNPHARMA": 2148.8,
+    "SUZLON": 31.6,
+    "TIINDIA": 2022.0,
     "TORNTPHARM": 5146.5,
-    "UJJIVANSFB": 54.09,
-    "UNITDSPR": 1340.0,
-    "UPL": 491.7
+    "UJJIVANSFB": 53.55,
+    "UNITDSPR": 1334.6,
+    "UPL": 492.25
   },
   "positions": [
     {
@@ -4555,31 +4560,6 @@
           "exit_time": "2026-11-27 09:31:19",
           "reason": "first_target",
           "pnl": 27271.88
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "OFSS",
-      "direction": "LONG",
-      "entry_price": 9411.0,
-      "entry_time": "2026-11-26 16:06:57",
-      "lot_size": 50,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 33.57478435595563,
-      "strike": 0.0,
-      "margin_blocked": 188220.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 9881.55,
-          "exit_time": "2026-12-08 11:00:26",
-          "reason": "first_target",
-          "pnl": 23527.5
         }
       ],
       "priced_on": "futures",
