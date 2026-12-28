@@ -969,3 +969,4 @@ HAVELLS,Buy,22-Dec-26,1052.0,33.7,24-Dec-26,1014.4,17.2,2,105200*3,-56400,stop_l
 MANAPPURAM,Buy,22-Dec-26,253.75,37.1,24-Dec-26,266.44,25.0,2,152250*1,38062,first_target,lot 1 booked — 5% target ₹266.44
 TIINDIA,Buy,22-Dec-26,2033.0,30.7,24-Dec-26,2010.0,20.8,2,81320*3,-13800,stop_loss,"candle stop — cash closed 1,985.70 below the entry-candle stop ₹1,986.90"
 BANKINDIA,Sell,10-Dec-26,182.1,78.6,28-Dec-26,160.25,,12,189384*1,113630,second_target,lot 2 booked — 12% target ₹160.25
+SUZLON,Buy,22-Dec-26,31.52,22.8,28-Dec-26,33.1,,4,80061*1,20015,first_target,lot 1 booked — 5% target ₹33.10

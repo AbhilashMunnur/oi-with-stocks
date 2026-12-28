@@ -1230,3 +1230,4 @@ LICHSGFIN,Sell,23-Nov-26,616.95,72.0,24-Dec-26,572.4,69.4,23,123390*1,44550,smma
 TATASTEEL,Buy,25-Nov-26,161.15,31.0,24-Dec-26,158.73,21.9,21,88632*3,-19942,stop_loss,1.5% stop ₹158.73
 OFSS,Buy,26-Nov-26,9411.0,33.6,28-Dec-26,9269.83,,22,94110*2,-14117,stop_loss,"1.5% stop ₹9,269.83 (tightened after lot 1 booked)"
 TIINDIA,Buy,22-Dec-26,2033.0,30.7,28-Dec-26,2002.5,,4,81320*3,-18297,stop_loss,"1.5% stop ₹2,002.50"
+SUZLON,Buy,22-Dec-26,31.52,22.8,28-Dec-26,33.1,,4,80061*1,20015,first_target,lot 1 booked — 5% target ₹33.10
