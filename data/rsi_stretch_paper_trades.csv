@@ -757,3 +757,4 @@ PATANJALI,Buy,22-Dec-26,304.0,25.1,24-Dec-26,299.44,,2,88160*3,-19836,stop_loss,
 LODHA,Buy,26-Oct-26,981.5,26.4,24-Dec-26,1191.7,45.3,43,122688*1,131375,smma_cross,"final lot booked — strong candle closed 1,187.00 below SMMA 21 ₹1,200.97"
 VOLTAS,Buy,26-Oct-26,961.8,24.0,24-Dec-26,1125.0,26.3,43,72135*1,61200,smma_cross,"final lot booked — strong candle closed 1,125.50 below SMMA 21 ₹1,171.39"
 ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,24-Dec-26,2475.5,27.7,27,132220*1,42225,rsi_target,final lot booked — RSI 27.7 reached 30
+AMBUJACEM,Buy,24-Dec-26,332.05,29.0,28-Dec-26,327.07,,2,89654*3,-20172,stop_loss,1.5% stop ₹327.07
