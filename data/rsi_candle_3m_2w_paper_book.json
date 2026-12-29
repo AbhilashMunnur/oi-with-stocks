@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 3180222.2,
-  "closed_count": 641,
+  "realised_pnl": 3033573.73,
+  "closed_count": 647,
   "day_date": "2026-12-29",
-  "day_realised_pnl": 464002.5,
-  "updated_at": "2026-12-29 15:00:06",
+  "day_realised_pnl": 317354.03,
+  "updated_at": "2026-12-29 17:49:54",
   "blocked_reentry": [],
   "session_dates": [
     "2026-08-04",
@@ -177,6 +177,11 @@
       "symbol": "IDEA",
       "exit_date": "2026-11-18",
       "pnl": 185907.5
+    },
+    {
+      "symbol": "IDEA",
+      "exit_date": "2026-12-29",
+      "pnl": -34680.0
     },
     {
       "symbol": "COLPAL",
@@ -584,6 +589,11 @@
       "pnl": -47317.5
     },
     {
+      "symbol": "PIIND",
+      "exit_date": "2026-12-29",
+      "pnl": -13297.5
+    },
+    {
       "symbol": "RECLTD",
       "exit_date": "2026-09-11",
       "pnl": -9607.5
@@ -672,6 +682,11 @@
       "symbol": "ASHOKLEY",
       "exit_date": "2026-11-23",
       "pnl": 205220.0
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "exit_date": "2026-12-29",
+      "pnl": -49350.0
     },
     {
       "symbol": "COFORGE",
@@ -1432,6 +1447,11 @@
       "symbol": "PAGEIND",
       "exit_date": "2026-12-17",
       "pnl": -18000.0
+    },
+    {
+      "symbol": "PAGEIND",
+      "exit_date": "2026-12-29",
+      "pnl": -62400.0
     },
     {
       "symbol": "JSWENERGY",
@@ -2934,6 +2954,11 @@
       "pnl": -116802.0
     },
     {
+      "symbol": "ADANIENT",
+      "exit_date": "2026-12-29",
+      "pnl": -20394.0
+    },
+    {
       "symbol": "UJJIVANSFB",
       "exit_date": "2026-12-16",
       "pnl": -39600.0
@@ -2954,6 +2979,11 @@
       "pnl": -26422.5
     },
     {
+      "symbol": "UPL",
+      "exit_date": "2026-12-29",
+      "pnl": -17073.0
+    },
+    {
       "symbol": "ABCAPITAL",
       "exit_date": "2026-12-29",
       "pnl": 324569.12
@@ -2962,74 +2992,69 @@
   "qualify_skips": {
     "ALKEM": 2,
     "NMDC": 2,
-    "RECLTD": 3
+    "RECLTD": 3,
+    "UPL": 3
   },
   "last_marks": {
-    "ADANIENSOL": 1261.3,
-    "ADANIENT": 2269.0,
-    "ADANIGREEN": 1070.1,
-    "ADANIPORTS": 1829.0,
-    "ADANIPOWER": 188.06,
-    "AMBUJACEM": 329.65,
-    "APOLLOHOSP": 9546.0,
-    "ASHOKLEY": 136.1,
-    "ASTRAL": 1141.7,
-    "ATHERENERG": 2160.0,
-    "BANKINDIA": 159.8,
-    "BIOCON": 435.1,
-    "BLUESTARCO": 1627.5,
-    "CDSL": 1335.0,
-    "CUB": 194.85,
-    "CUMMINSIND": 4289.5,
-    "DATAPATTNS": 5163.6,
-    "DLF": 782.5,
-    "GLENMARK": 3342.0,
-    "HAL": 5492.0,
-    "HAVELLS": 1030.1,
-    "HCLTECH": 1392.9,
-    "HEROMOTOCO": 5273.0,
-    "HYUNDAI": 1820.5,
-    "ICICILIFE": 447.0,
-    "IDEA": 10.69,
-    "INDHOTEL": 909.75,
-    "INDIANB": 847.7,
-    "IOC": 147.5,
-    "JIOFIN": 203.14,
-    "KARURVYSYA": 311.35,
-    "KEI": 3556.8,
-    "LUPIN": 2131.0,
-    "MAHABANK": 86.0,
-    "MANAPPURAM": 248.0,
-    "MFSL": 1415.6,
-    "NATIONALUM": 291.05,
-    "NAVINFLUOR": 11733.0,
-    "OBEROIRLTY": 1717.4,
-    "PAGEIND": 29125.0,
-    "PATANJALI": 294.4,
+    "ADANIENSOL": 1264.5,
+    "ADANIGREEN": 1076.5,
+    "ADANIPORTS": 1833.0,
+    "ADANIPOWER": 189.8,
+    "AMBUJACEM": 332.0,
+    "APOLLOHOSP": 9590.0,
+    "ASTRAL": 1147.6,
+    "ATHERENERG": 2158.0,
+    "BANKINDIA": 161.26,
+    "BIOCON": 437.0,
+    "BLUESTARCO": 1639.0,
+    "CDSL": 1350.8,
+    "CUB": 195.11,
+    "CUMMINSIND": 4325.0,
+    "DATAPATTNS": 5112.0,
+    "DLF": 784.7,
+    "GLENMARK": 3360.2,
+    "HAL": 5514.0,
+    "HAVELLS": 1037.0,
+    "HCLTECH": 1403.5,
+    "HEROMOTOCO": 5271.0,
+    "HYUNDAI": 1818.1,
+    "ICICILIFE": 447.6,
+    "INDHOTEL": 912.8,
+    "INDIANB": 856.0,
+    "IOC": 147.67,
+    "JIOFIN": 203.85,
+    "KARURVYSYA": 314.75,
+    "KEI": 3582.0,
+    "LUPIN": 2130.8,
+    "MAHABANK": 86.08,
+    "MANAPPURAM": 253.8,
+    "MFSL": 1416.5,
+    "NATIONALUM": 290.85,
+    "NAVINFLUOR": 11800.0,
+    "OBEROIRLTY": 1722.0,
+    "PATANJALI": 297.25,
     "PETRONET": 342.0,
-    "PHOENIXLTD": 2361.7,
-    "PIIND": 1289.5,
-    "PNB": 141.12,
-    "PREMIERENE": 698.8,
-    "PRESTIGE": 1665.0,
-    "RBLBANK": 416.1,
-    "RELIANCE": 1224.5,
+    "PHOENIXLTD": 2372.3,
+    "PNB": 142.2,
+    "PREMIERENE": 699.05,
+    "PRESTIGE": 1661.0,
+    "RBLBANK": 417.15,
+    "RELIANCE": 1227.0,
     "SAIL": 151.0,
-    "SBIN": 1087.1,
-    "SHREECEM": 22020.0,
-    "SIEMENS": 3813.3,
-    "SUNPHARMA": 2169.7,
-    "SUPREMEIND": 2922.9,
-    "SUZLON": 31.85,
-    "TATASTEEL": 158.1,
-    "TECHM": 903.0,
-    "TIINDIA": 2035.1,
-    "TORNTPHARM": 5151.0,
-    "UJJIVANSFB": 53.77,
-    "ULTRACEMCO": 11761.0,
-    "UNIONBANK": 194.86,
-    "UNITDSPR": 1326.1,
-    "UPL": 485.15
+    "SBIN": 1091.9,
+    "SHREECEM": 22165.0,
+    "SIEMENS": 3813.4,
+    "SUNPHARMA": 2177.0,
+    "SUPREMEIND": 2940.4,
+    "SUZLON": 32.33,
+    "TATASTEEL": 158.48,
+    "TECHM": 913.1,
+    "TIINDIA": 2035.2,
+    "TORNTPHARM": 5145.5,
+    "UJJIVANSFB": 54.03,
+    "ULTRACEMCO": 11735.0,
+    "UNIONBANK": 196.79,
+    "UNITDSPR": 1327.2
   },
   "positions": [
     {
@@ -3379,12 +3404,12 @@
       "entry_price": 12789.0,
       "entry_time": "2026-11-23 16:03:25",
       "lot_size": 50,
-      "lots_open": 2,
+      "lots_open": 1,
       "lots_total": 3,
       "expiry": "2027-01-25",
       "rsi_at_entry": 75.00246973731966,
       "strike": 0.0,
-      "margin_blocked": 255780.0,
+      "margin_blocked": 127890.0,
       "closed_legs": [
         {
           "lots": 1,
@@ -3392,6 +3417,13 @@
           "exit_time": "2026-12-04 12:30:02",
           "reason": "first_target",
           "pnl": 31972.5
+        },
+        {
+          "lots": 1,
+          "exit_price": 11778.08,
+          "exit_time": "2026-12-29 17:49:54",
+          "reason": "second_target",
+          "pnl": 50546.03
         }
       ],
       "priced_on": "futures",
@@ -3896,23 +3928,6 @@
       "stop_price": 12253.26
     },
     {
-      "symbol": "ADANIENT",
-      "direction": "LONG",
-      "entry_price": 2304.0,
-      "entry_time": "2026-12-21 17:42:46",
-      "lot_size": 309,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 22.272689335686408,
-      "strike": 0.0,
-      "margin_blocked": 427161.6,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 2257.92
-    },
-    {
       "symbol": "HAL",
       "direction": "SHORT",
       "entry_price": 5819.0,
@@ -4006,23 +4021,6 @@
       "stop_price": 1217.0
     },
     {
-      "symbol": "IDEA",
-      "direction": "LONG",
-      "entry_price": 11.04,
-      "entry_time": "2026-12-22 17:51:27",
-      "lot_size": 36125,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 32.77330499035514,
-      "strike": 0.0,
-      "margin_blocked": 239291.99999999997,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 10.61
-    },
-    {
       "symbol": "JIOFIN",
       "direction": "LONG",
       "entry_price": 203.75,
@@ -4063,23 +4061,6 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 236.5
-    },
-    {
-      "symbol": "PAGEIND",
-      "direction": "LONG",
-      "entry_price": 30160.0,
-      "entry_time": "2026-12-22 17:51:27",
-      "lot_size": 20,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 33.138148015536714,
-      "strike": 0.0,
-      "margin_blocked": 361920.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 29490.0
     },
     {
       "symbol": "PREMIERENE",
@@ -4226,23 +4207,6 @@
       "stop_price": 294.931
     },
     {
-      "symbol": "PIIND",
-      "direction": "LONG",
-      "entry_price": 1309.5,
-      "entry_time": "2026-12-23 17:41:39",
-      "lot_size": 225,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 22.555995994092598,
-      "strike": 0.0,
-      "margin_blocked": 176782.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 1270.0
-    },
-    {
       "symbol": "SHREECEM",
       "direction": "LONG",
       "entry_price": 22125.0,
@@ -4258,23 +4222,6 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 21682.5
-    },
-    {
-      "symbol": "UPL",
-      "direction": "LONG",
-      "entry_price": 491.0,
-      "entry_time": "2026-12-23 17:41:39",
-      "lot_size": 1355,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 26.217719881761496,
-      "strike": 0.0,
-      "margin_blocked": 399183.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 481.18
     },
     {
       "symbol": "DATAPATTNS",
@@ -4343,23 +4290,6 @@
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": 1263.1
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "direction": "LONG",
-      "entry_price": 140.04,
-      "entry_time": "2026-12-28 18:26:59",
-      "lot_size": 5000,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 31.195620919803147,
-      "strike": 0.0,
-      "margin_blocked": 420120.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": 137.23919999999998
     },
     {
       "symbol": "ASTRAL",

@@ -980,3 +980,10 @@ M&M,Buy,06-Oct-26,2893.0,23.0,29-Dec-26,3464.7,,60,115720*1,114340,expiry,contra
 ABCAPITAL,Buy,23-Oct-26,351.05,30.4,29-Dec-26,405.75,,47,217651*1,169570,expiry,contract expiry 2026-12-29
 360ONE,Buy,28-Oct-26,995.0,29.9,29-Dec-26,1267.9,,44,99500*1,136450,expiry,contract expiry 2026-12-29
 HAL,Sell,21-Dec-26,5819.0,77.4,29-Dec-26,5528.05,,6,174570*1,43642,first_target,"lot 1 booked — 5% target ₹5,528.05"
+ULTRACEMCO,Sell,23-Nov-26,12789.0,75.0,29-Dec-26,11778.08,53.9,26,127890*1,50546,second_target,"lot 2 booked — SMMA 50 ₹11,778.08"
+ADANIENT,Buy,21-Dec-26,2304.0,22.3,29-Dec-26,2282.0,18.6,6,142387*3,-20394,stop_loss,"candle stop — cash closed 2,256.00 below the entry-candle stop ₹2,257.92"
+IDEA,Buy,22-Dec-26,11.04,32.8,29-Dec-26,10.72,25.2,5,79764*3,-34680,stop_loss,candle stop — cash closed 10.54 below the entry-candle stop ₹10.61
+PAGEIND,Buy,22-Dec-26,30160.0,33.1,29-Dec-26,29120.0,15.3,5,120640*3,-62400,stop_loss,"candle stop — cash closed 29,185.00 below the entry-candle stop ₹29,490.00"
+PIIND,Buy,23-Dec-26,1309.5,22.6,29-Dec-26,1289.8,8.8,4,58928*3,-13298,stop_loss,"candle stop — cash closed 1,270.00 below the entry-candle stop ₹1,270.00"
+UPL,Buy,23-Dec-26,491.0,26.2,29-Dec-26,486.8,21.8,4,133061*3,-17073,stop_loss,candle stop — cash closed 477.70 below the entry-candle stop ₹481.18
+ASHOKLEY,Buy,28-Dec-26,140.04,31.2,29-Dec-26,136.75,21.1,1,140040*3,-49350,stop_loss,candle stop — cash closed 134.25 below the entry-candle stop ₹137.24

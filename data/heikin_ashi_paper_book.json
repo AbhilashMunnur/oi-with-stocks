@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4214933.14,
-  "closed_count": 647,
+  "realised_pnl": 4240135.64,
+  "closed_count": 648,
   "day_date": "2026-12-29",
-  "day_realised_pnl": 205239.57,
-  "updated_at": "2026-12-29 15:00:24",
+  "day_realised_pnl": 230442.07,
+  "updated_at": "2026-12-29 17:50:07",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -2538,6 +2538,11 @@
       "pnl": 9140.9
     },
     {
+      "symbol": "BDL",
+      "exit_date": "2026-12-29",
+      "pnl": 98832.48
+    },
+    {
       "symbol": "MARUTI",
       "exit_date": "2026-09-24",
       "pnl": -27726.75
@@ -3408,69 +3413,36 @@
     "NAUKRI": 1
   },
   "last_marks": {
-    "ADANIPORTS": 1829.5,
-    "APOLLOHOSP": 9546.0,
-    "BDL": 1078.5,
-    "BHARATFORG": 1857.4,
-    "BHARTIARTL": 1952.5,
+    "ADANIPORTS": 1833.0,
+    "APOLLOHOSP": 9590.0,
+    "BHARATFORG": 1869.3,
+    "BHARTIARTL": 1959.0,
     "BLUESTARCO": 1617.5,
-    "CUB": 194.99,
-    "CUMMINSIND": 4289.6,
-    "GMRAIRPORT": 93.32,
-    "HAL": 5492.0,
-    "HEROMOTOCO": 5273.0,
-    "INDUSINDBK": 996.4,
-    "KARURVYSYA": 311.35,
-    "KPITTECH": 545.5,
-    "LT": 4230.0,
-    "LUPIN": 2129.1,
-    "MCX": 3871.7,
-    "MFSL": 1416.9,
-    "NYKAA": 375.5,
-    "PFC": 307.5,
-    "POLICYBZR": 1244.8,
-    "RECLTD": 279.75,
-    "SBIN": 1087.6,
-    "SWIGGY": 210.51,
-    "TATACONSUM": 1093.4,
-    "TORNTPHARM": 5151.0,
-    "TVSMOTOR": 4306.0,
-    "UNOMINDA": 1425.7,
-    "ZYDUSLIFE": 1317.1
+    "CUB": 195.11,
+    "CUMMINSIND": 4325.0,
+    "GMRAIRPORT": 93.61,
+    "HAL": 5514.0,
+    "HEROMOTOCO": 5271.0,
+    "INDUSINDBK": 997.6,
+    "KARURVYSYA": 314.75,
+    "KPITTECH": 548.6,
+    "LT": 4250.0,
+    "LUPIN": 2130.8,
+    "MCX": 3907.6,
+    "MFSL": 1416.5,
+    "NYKAA": 379.3,
+    "PFC": 309.05,
+    "POLICYBZR": 1270.2,
+    "RECLTD": 280.55,
+    "SBIN": 1091.9,
+    "SWIGGY": 210.24,
+    "TATACONSUM": 1094.0,
+    "TORNTPHARM": 5145.5,
+    "TVSMOTOR": 4314.7,
+    "UNOMINDA": 1426.0,
+    "ZYDUSLIFE": 1325.0
   },
   "positions": [
-    {
-      "symbol": "BDL",
-      "direction": "LONG",
-      "entry_price": 1019.1,
-      "entry_time": "2026-11-03 16:58:13",
-      "lot_size": 425,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2027-01-25",
-      "rsi_at_entry": 23.52285574228351,
-      "strike": 0.0,
-      "margin_blocked": 86623.5,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1070.06,
-          "exit_time": "2026-11-04 15:01:16",
-          "reason": "first_target",
-          "pnl": 21655.88
-        },
-        {
-          "lots": 1,
-          "exit_price": 1141.39,
-          "exit_time": "2026-12-01 10:01:24",
-          "reason": "second_target",
-          "pnl": 51974.1
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
     {
       "symbol": "INDUSINDBK",
       "direction": "LONG",
