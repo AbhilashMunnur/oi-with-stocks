@@ -976,3 +976,7 @@ FORTIS,Sell,08-Dec-26,898.0,67.7,28-Dec-26,922.0,47.0,14,139190*3,-55800,stop_lo
 BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1108.61,29.8,12,97673*1,17207,first_target,"lot 1 booked — SMMA 21 ₹1,108.61"
 BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1144.39,29.8,12,97673*1,2001,second_target,"lot 2 booked — SMMA 50 ₹1,144.39"
 BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1102.2,29.8,12,97673*1,19932,rsi_target,final lot booked — RSI 29.8 reached 30
+M&M,Buy,06-Oct-26,2893.0,23.0,29-Dec-26,3464.7,,60,115720*1,114340,expiry,contract expiry 2026-12-29
+ABCAPITAL,Buy,23-Oct-26,351.05,30.4,29-Dec-26,405.75,,47,217651*1,169570,expiry,contract expiry 2026-12-29
+360ONE,Buy,28-Oct-26,995.0,29.9,29-Dec-26,1267.9,,44,99500*1,136450,expiry,contract expiry 2026-12-29
+HAL,Sell,21-Dec-26,5819.0,77.4,29-Dec-26,5528.05,,6,174570*1,43642,first_target,"lot 1 booked — 5% target ₹5,528.05"

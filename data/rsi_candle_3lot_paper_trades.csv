@@ -1235,3 +1235,7 @@ MARUTI,Buy,22-Oct-26,11253.0,35.0,28-Dec-26,13200.0,36.0,47,112530*1,97350,smma_
 BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1108.61,29.8,12,97673*1,17207,first_target,"lot 1 booked — SMMA 21 ₹1,108.61"
 BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1144.39,29.8,12,97673*1,2001,second_target,"lot 2 booked — SMMA 50 ₹1,144.39"
 BDL,Sell,10-Dec-26,1149.1,65.2,28-Dec-26,1102.2,29.8,12,97673*1,19932,rsi_target,final lot booked — RSI 29.8 reached 30
+ABCAPITAL,Buy,23-Oct-26,351.05,30.4,29-Dec-26,405.9,,47,217651*1,170035,expiry,contract expiry 2026-12-29
+360ONE,Buy,28-Oct-26,995.0,29.9,29-Dec-26,1272.0,,44,99500*1,138500,expiry,contract expiry 2026-12-29
+ATHERENERG,Sell,21-Dec-26,2174.0,73.6,29-Dec-26,2206.61,,6,163050*3,-36686,stop_loss,"1.5% stop ₹2,206.61"
+HAL,Sell,21-Dec-26,5819.0,77.4,29-Dec-26,5528.05,,6,174570*1,43642,first_target,"lot 1 booked — 5% target ₹5,528.05"

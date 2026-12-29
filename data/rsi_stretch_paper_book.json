@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 6769758.76,
-  "closed_count": 497,
-  "day_date": "2026-12-28",
-  "day_realised_pnl": -20172.04,
-  "updated_at": "2026-12-28 18:27:18",
+  "realised_pnl": 7201675.01,
+  "closed_count": 501,
+  "day_date": "2026-12-29",
+  "day_realised_pnl": 431916.25,
+  "updated_at": "2026-12-29 09:43:49",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -124,7 +124,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "closed_results": [
     {
@@ -441,6 +442,11 @@
       "symbol": "ATHERENERG",
       "exit_date": "2026-12-21",
       "pnl": -36569.81
+    },
+    {
+      "symbol": "ATHERENERG",
+      "exit_date": "2026-12-29",
+      "pnl": -36686.25
     },
     {
       "symbol": "JINDALSTEL",
@@ -983,6 +989,11 @@
       "pnl": -56553.3
     },
     {
+      "symbol": "ABCAPITAL",
+      "exit_date": "2026-12-29",
+      "pnl": 287606.27
+    },
+    {
       "symbol": "CHOLAFIN",
       "exit_date": "2026-08-03",
       "pnl": 23167.5
@@ -1211,6 +1222,11 @@
       "symbol": "M&M",
       "exit_date": "2026-10-08",
       "pnl": -25560.9
+    },
+    {
+      "symbol": "M&M",
+      "exit_date": "2026-12-29",
+      "pnl": 230360.8
     },
     {
       "symbol": "ZYDUSLIFE",
@@ -2611,6 +2627,11 @@
       "symbol": "ASIANPAINT",
       "exit_date": "2026-12-24",
       "pnl": 78855.73
+    },
+    {
+      "symbol": "360ONE",
+      "exit_date": "2026-12-29",
+      "pnl": 223075.0
     }
   ],
   "qualify_skips": {
@@ -2627,135 +2648,35 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "360ONE": 1275.0,
-    "ABCAPITAL": 403.0,
-    "ADANIENT": 2292.0,
-    "ADANIGREEN": 1076.5,
-    "ASTRAL": 1137.2,
-    "ATHERENERG": 2158.5,
-    "BANKINDIA": 161.0,
-    "CUB": 199.86,
-    "DATAPATTNS": 5229.4,
-    "DLF": 786.2,
-    "HAL": 5674.0,
-    "HAVELLS": 1033.0,
-    "HCLTECH": 1411.3,
-    "HYUNDAI": 1833.5,
-    "ICICILIFE": 450.75,
-    "IDEA": 10.88,
-    "JIOFIN": 206.13,
-    "M&M": 3447.7,
-    "MAHABANK": 87.34,
-    "MARUTI": 13250.0,
-    "MFSL": 1409.0,
+    "ADANIENT": 2302.6,
+    "ADANIGREEN": 1080.0,
+    "ASTRAL": 1142.7,
+    "BANKINDIA": 160.34,
+    "CUB": 198.99,
+    "DATAPATTNS": 5169.8,
+    "DLF": 787.85,
+    "HAL": 5523.0,
+    "HAVELLS": 1038.6,
+    "HCLTECH": 1410.0,
+    "HYUNDAI": 1830.1,
+    "ICICILIFE": 452.5,
+    "IDEA": 10.85,
+    "JIOFIN": 205.52,
+    "MAHABANK": 87.54,
+    "MARUTI": 13260.0,
+    "MFSL": 1435.9,
     "OBEROIRLTY": 1741.0,
     "PETRONET": 345.15,
-    "PIIND": 1303.1,
+    "PIIND": 1301.3,
     "PRESTIGE": 1677.0,
-    "SHREECEM": 22135.0,
-    "SIEMENS": 3810.0,
-    "SUNPHARMA": 2163.4,
-    "SUZLON": 32.52,
-    "TIINDIA": 2043.1,
-    "UPL": 494.75
+    "SHREECEM": 21955.0,
+    "SIEMENS": 3807.5,
+    "SUNPHARMA": 2177.1,
+    "SUZLON": 32.15,
+    "TIINDIA": 2030.4,
+    "UPL": 493.7
   },
   "positions": [
-    {
-      "symbol": "M&M",
-      "direction": "LONG",
-      "entry_price": 2781.2,
-      "entry_time": "2026-10-08 16:03:16",
-      "lot_size": 200,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 20.000950289579606,
-      "strike": 0.0,
-      "margin_blocked": 111248.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 2920.26,
-          "exit_time": "2026-10-16 10:31:18",
-          "reason": "first_target",
-          "pnl": 27812.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 3114.94,
-          "exit_time": "2026-11-05 13:01:09",
-          "reason": "second_target",
-          "pnl": 66748.8
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ABCAPITAL",
-      "direction": "LONG",
-      "entry_price": 357.2,
-      "entry_time": "2026-10-26 21:50:04",
-      "lot_size": 3100,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 29.02958270081197,
-      "strike": 0.0,
-      "margin_blocked": 221464.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 375.06,
-          "exit_time": "2026-10-30 14:31:19",
-          "reason": "first_target",
-          "pnl": 55366.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 383.52,
-          "exit_time": "2026-11-03 09:41:51",
-          "reason": "second_target",
-          "pnl": 81580.27
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "360ONE",
-      "direction": "LONG",
-      "entry_price": 995.0,
-      "entry_time": "2026-10-28 16:50:17",
-      "lot_size": 500,
-      "lots_open": 1,
-      "lots_total": 3,
-      "expiry": "2026-12-29",
-      "rsi_at_entry": 29.854957151358235,
-      "strike": 0.0,
-      "margin_blocked": 99500.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1044.75,
-          "exit_time": "2026-11-03 09:41:51",
-          "reason": "first_target",
-          "pnl": 24875.0
-        },
-        {
-          "lots": 1,
-          "exit_price": 1114.4,
-          "exit_time": "2026-11-05 09:32:47",
-          "reason": "second_target",
-          "pnl": 59700.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
     {
       "symbol": "MFSL",
       "direction": "LONG",
@@ -3100,35 +3021,26 @@
       "stop_price": null
     },
     {
-      "symbol": "ATHERENERG",
-      "direction": "SHORT",
-      "entry_price": 2174.0,
-      "entry_time": "2026-12-21 17:43:06",
-      "lot_size": 375,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 73.55830864990736,
-      "strike": 0.0,
-      "margin_blocked": 489150.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "HAL",
       "direction": "SHORT",
       "entry_price": 5819.0,
       "entry_time": "2026-12-21 17:43:06",
       "lot_size": 150,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 77.37005452961685,
       "strike": 0.0,
-      "margin_blocked": 523710.0,
-      "closed_legs": [],
+      "margin_blocked": 349140.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 5528.05,
+          "exit_time": "2026-12-29 09:43:49",
+          "reason": "first_target",
+          "pnl": 43642.5
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null

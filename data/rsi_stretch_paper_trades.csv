@@ -758,3 +758,8 @@ LODHA,Buy,26-Oct-26,981.5,26.4,24-Dec-26,1191.7,45.3,43,122688*1,131375,smma_cro
 VOLTAS,Buy,26-Oct-26,961.8,24.0,24-Dec-26,1125.0,26.3,43,72135*1,61200,smma_cross,"final lot booked — strong candle closed 1,125.50 below SMMA 21 ₹1,171.39"
 ASIANPAINT,Sell,17-Nov-26,2644.4,72.3,24-Dec-26,2475.5,27.7,27,132220*1,42225,rsi_target,final lot booked — RSI 27.7 reached 30
 AMBUJACEM,Buy,24-Dec-26,332.05,29.0,28-Dec-26,327.07,,2,89654*3,-20172,stop_loss,1.5% stop ₹327.07
+M&M,Buy,08-Oct-26,2781.2,20.0,29-Dec-26,3460.2,,58,111248*1,135800,expiry,contract expiry 2026-12-29
+ABCAPITAL,Buy,26-Oct-26,357.2,29.0,29-Dec-26,405.8,,46,221464*1,150660,expiry,contract expiry 2026-12-29
+360ONE,Buy,28-Oct-26,995.0,29.9,29-Dec-26,1272.0,,44,99500*1,138500,expiry,contract expiry 2026-12-29
+ATHERENERG,Sell,21-Dec-26,2174.0,73.6,29-Dec-26,2206.61,,6,163050*3,-36686,stop_loss,"1.5% stop ₹2,206.61"
+HAL,Sell,21-Dec-26,5819.0,77.4,29-Dec-26,5528.05,,6,174570*1,43642,first_target,"lot 1 booked — 5% target ₹5,528.05"
