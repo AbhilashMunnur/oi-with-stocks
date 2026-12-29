@@ -763,3 +763,4 @@ ABCAPITAL,Buy,26-Oct-26,357.2,29.0,29-Dec-26,405.8,,46,221464*1,150660,expiry,co
 360ONE,Buy,28-Oct-26,995.0,29.9,29-Dec-26,1272.0,,44,99500*1,138500,expiry,contract expiry 2026-12-29
 ATHERENERG,Sell,21-Dec-26,2174.0,73.6,29-Dec-26,2206.61,,6,163050*3,-36686,stop_loss,"1.5% stop ₹2,206.61"
 HAL,Sell,21-Dec-26,5819.0,77.4,29-Dec-26,5528.05,,6,174570*1,43642,first_target,"lot 1 booked — 5% target ₹5,528.05"
+BANKINDIA,Sell,10-Dec-26,182.1,78.6,29-Dec-26,160.25,,13,189384*1,113630,second_target,lot 2 booked — 12% target ₹160.25
