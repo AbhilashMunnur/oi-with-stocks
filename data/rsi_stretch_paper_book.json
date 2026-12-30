@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7181423.64,
-  "closed_count": 507,
+  "realised_pnl": 7141489.18,
+  "closed_count": 509,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -61236.1,
-  "updated_at": "2026-12-30 12:01:11",
+  "day_realised_pnl": -101170.56,
+  "updated_at": "2026-12-30 12:30:54",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1860,6 +1860,11 @@
       "pnl": 106455.48
     },
     {
+      "symbol": "JIOFIN",
+      "exit_date": "2026-12-30",
+      "pnl": -21546.56
+    },
+    {
       "symbol": "TRENT",
       "exit_date": "2026-09-15",
       "pnl": 164016.67
@@ -2113,6 +2118,11 @@
       "symbol": "TIINDIA",
       "exit_date": "2026-10-23",
       "pnl": -19141.2
+    },
+    {
+      "symbol": "TIINDIA",
+      "exit_date": "2026-12-30",
+      "pnl": -18387.9
     },
     {
       "symbol": "BIOCON",
@@ -2679,27 +2689,25 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "ADANIGREEN": 1062.9,
-    "ASTRAL": 1131.5,
+    "ADANIGREEN": 1060.6,
+    "ASTRAL": 1128.0,
     "BANKINDIA": 161.6,
-    "CUB": 192.2,
-    "DATAPATTNS": 5085.0,
-    "DLF": 785.1,
-    "HAL": 5482.0,
-    "HAVELLS": 1023.0,
-    "HCLTECH": 1409.3,
-    "ICICILIFE": 445.35,
-    "JIOFIN": 202.19,
-    "MAHABANK": 86.66,
-    "MARUTI": 13165.0,
-    "MFSL": 1441.8,
-    "OBEROIRLTY": 1732.9,
+    "CUB": 191.39,
+    "DATAPATTNS": 5030.7,
+    "DLF": 785.85,
+    "HAL": 5468.0,
+    "HAVELLS": 1018.8,
+    "HCLTECH": 1404.8,
+    "ICICILIFE": 445.0,
+    "MAHABANK": 86.5,
+    "MARUTI": 13117.0,
+    "MFSL": 1437.6,
+    "OBEROIRLTY": 1740.1,
     "PETRONET": 342.4,
     "PRESTIGE": 1689.3,
-    "SHREECEM": 22270.0,
-    "SIEMENS": 3770.0,
-    "SUNPHARMA": 2162.5,
-    "TIINDIA": 2019.1
+    "SHREECEM": 22100.0,
+    "SIEMENS": 3760.0,
+    "SUNPHARMA": 2155.0
   },
   "positions": [
     {
@@ -3078,23 +3086,6 @@
       "stop_price": null
     },
     {
-      "symbol": "JIOFIN",
-      "direction": "LONG",
-      "entry_price": 203.75,
-      "entry_time": "2026-12-22 17:51:45",
-      "lot_size": 2350,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 29.614278180628347,
-      "strike": 0.0,
-      "margin_blocked": 287287.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "ADANIGREEN",
       "direction": "LONG",
       "entry_price": 1063.8,
@@ -3174,23 +3165,6 @@
       "rsi_at_entry": 27.538828940874694,
       "strike": 0.0,
       "margin_blocked": 309900.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "TIINDIA",
-      "direction": "LONG",
-      "entry_price": 2043.1,
-      "entry_time": "2026-12-28 18:27:18",
-      "lot_size": 200,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 27.29552769474401,
-      "strike": 0.0,
-      "margin_blocked": 245172.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",

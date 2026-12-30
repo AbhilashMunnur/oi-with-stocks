@@ -981,3 +981,4 @@ AMBUJACEM,Buy,28-Dec-26,335.2,16.9,29-Dec-26,330.17,,1,90504*3,-20363,stop_loss,
 BDL,Buy,03-Nov-26,1019.1,23.5,29-Dec-26,1078.4,28.7,40,86624*1,25203,smma_cross,"final lot booked — strong candle closed 1,073.80 below SMMA 21 ₹1,107.26"
 BHARATFORG,Sell,17-Dec-26,1952.6,74.6,30-Dec-26,1854.97,,9,195260*1,48815,first_target,"lot 1 booked — 5% target ₹1,854.97"
 RECLTD,Buy,23-Dec-26,282.75,28.7,30-Dec-26,278.51,,5,94721*3,-21312,stop_loss,1.5% stop ₹278.51
+MCX,Sell,22-Dec-26,4041.0,77.1,30-Dec-26,3838.95,,6,181845*1,45461,first_target,"lot 1 booked — 5% target ₹3,838.95"
