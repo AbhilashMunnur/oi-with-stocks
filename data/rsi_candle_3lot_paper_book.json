@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7628413.78,
-  "closed_count": 842,
+  "realised_pnl": 7577653.89,
+  "closed_count": 844,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -157668.03,
-  "updated_at": "2026-12-30 11:30:09",
+  "day_realised_pnl": -208427.92,
+  "updated_at": "2026-12-30 12:01:00",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -2296,6 +2296,11 @@
       "pnl": -30692.81
     },
     {
+      "symbol": "KEI",
+      "exit_date": "2026-12-30",
+      "pnl": -27562.5
+    },
+    {
       "symbol": "HINDALCO",
       "exit_date": "2026-08-12",
       "pnl": -33046.65
@@ -4366,6 +4371,11 @@
       "pnl": -23569.87
     },
     {
+      "symbol": "SUPREMEIND",
+      "exit_date": "2026-12-30",
+      "pnl": -23197.39
+    },
+    {
       "symbol": "ADANIPOWER",
       "exit_date": "2026-12-30",
       "pnl": -30480.3
@@ -4391,38 +4401,36 @@
     "VBL": 2
   },
   "last_marks": {
-    "ADANIENSOL": 1247.2,
-    "AMBUJACEM": 330.25,
-    "APOLLOHOSP": 9600.0,
-    "ASTRAL": 1135.7,
-    "CUB": 191.7,
-    "DATAPATTNS": 5080.8,
-    "DLF": 788.1,
-    "GLENMARK": 3347.6,
-    "HAL": 5454.0,
-    "HAVELLS": 1025.5,
-    "HCLTECH": 1413.1,
-    "HEROMOTOCO": 5305.5,
-    "JIOFIN": 202.6,
-    "KARURVYSYA": 305.5,
-    "KEI": 3476.9,
-    "LUPIN": 2127.0,
-    "MAHABANK": 86.89,
-    "MFSL": 1447.6,
-    "NAVINFLUOR": 11630.0,
-    "PAGEIND": 29100.0,
-    "PETRONET": 344.2,
-    "POWERGRID": 268.95,
-    "PREMIERENE": 699.0,
-    "PRESTIGE": 1700.0,
+    "ADANIENSOL": 1249.5,
+    "AMBUJACEM": 325.95,
+    "APOLLOHOSP": 9568.0,
+    "ASTRAL": 1131.5,
+    "CUB": 192.2,
+    "DATAPATTNS": 5085.0,
+    "DLF": 785.1,
+    "GLENMARK": 3321.0,
+    "HAL": 5482.0,
+    "HAVELLS": 1023.0,
+    "HCLTECH": 1409.3,
+    "HEROMOTOCO": 5317.0,
+    "JIOFIN": 202.19,
+    "KARURVYSYA": 306.7,
+    "LUPIN": 2122.0,
+    "MAHABANK": 86.66,
+    "MFSL": 1441.8,
+    "NAVINFLUOR": 11631.0,
+    "PAGEIND": 29060.0,
+    "PETRONET": 342.4,
+    "POWERGRID": 269.0,
+    "PREMIERENE": 693.65,
+    "PRESTIGE": 1689.3,
     "SIEMENS": 3770.0,
-    "SUNPHARMA": 2162.7,
-    "SUPREMEIND": 2903.2,
-    "SUZLON": 31.33,
+    "SUNPHARMA": 2162.5,
+    "SUZLON": 31.2,
     "TIINDIA": 2019.1,
     "TORNTPHARM": 5140.0,
-    "UJJIVANSFB": 53.56,
-    "UNITDSPR": 1341.0
+    "UJJIVANSFB": 53.0,
+    "UNITDSPR": 1341.2
   },
   "positions": [
     {
@@ -4991,23 +4999,6 @@
       "stop_price": null
     },
     {
-      "symbol": "KEI",
-      "direction": "LONG",
-      "entry_price": 3500.0,
-      "entry_time": "2026-12-28 18:27:09",
-      "lot_size": 175,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 31.905944777649978,
-      "strike": 0.0,
-      "margin_blocked": 367500.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "NAVINFLUOR",
       "direction": "SHORT",
       "entry_price": 11923.0,
@@ -5053,23 +5044,6 @@
       "rsi_at_entry": 26.46968370451488,
       "strike": 0.0,
       "margin_blocked": 273975.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "SUPREMEIND",
-      "direction": "LONG",
-      "entry_price": 2945.7,
-      "entry_time": "2026-12-28 18:27:09",
-      "lot_size": 175,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 37.06769326493299,
-      "strike": 0.0,
-      "margin_blocked": 309298.49999999994,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
