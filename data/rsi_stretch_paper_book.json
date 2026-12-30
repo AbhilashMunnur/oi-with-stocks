@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7151197.93,
-  "closed_count": 510,
+  "realised_pnl": 7129448.98,
+  "closed_count": 511,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -91461.81,
-  "updated_at": "2026-12-30 13:01:32",
+  "day_realised_pnl": -113210.76,
+  "updated_at": "2026-12-30 13:31:17",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -398,6 +398,11 @@
       "symbol": "ASTRAL",
       "exit_date": "2026-09-29",
       "pnl": -26753.96
+    },
+    {
+      "symbol": "ASTRAL",
+      "exit_date": "2026-12-30",
+      "pnl": -21748.95
     },
     {
       "symbol": "ATHERENERG",
@@ -2694,24 +2699,23 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "ADANIGREEN": 1057.5,
-    "ASTRAL": 1122.1,
-    "BANKINDIA": 161.02,
-    "CUB": 191.05,
-    "DATAPATTNS": 4975.0,
-    "DLF": 785.25,
-    "HAL": 5458.5,
-    "HCLTECH": 1409.0,
-    "ICICILIFE": 444.05,
-    "MAHABANK": 86.86,
-    "MARUTI": 13113.0,
-    "MFSL": 1438.5,
-    "OBEROIRLTY": 1735.0,
-    "PETRONET": 342.1,
-    "PRESTIGE": 1689.3,
+    "ADANIGREEN": 1051.6,
+    "BANKINDIA": 160.32,
+    "CUB": 190.16,
+    "DATAPATTNS": 4942.0,
+    "DLF": 781.15,
+    "HAL": 5430.0,
+    "HCLTECH": 1409.9,
+    "ICICILIFE": 441.15,
+    "MAHABANK": 86.48,
+    "MARUTI": 13066.0,
+    "MFSL": 1435.6,
+    "OBEROIRLTY": 1731.4,
+    "PETRONET": 341.4,
+    "PRESTIGE": 1670.0,
     "SHREECEM": 21980.0,
-    "SIEMENS": 3756.8,
-    "SUNPHARMA": 2154.0
+    "SIEMENS": 3742.0,
+    "SUNPHARMA": 2150.0
   },
   "positions": [
     {
@@ -3144,23 +3148,6 @@
           "pnl": 32951.25
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ASTRAL",
-      "direction": "LONG",
-      "entry_price": 1137.2,
-      "entry_time": "2026-12-28 18:27:18",
-      "lot_size": 425,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 24.813227579780758,
-      "strike": 0.0,
-      "margin_blocked": 289986.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
