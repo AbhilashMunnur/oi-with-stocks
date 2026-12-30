@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7517171.3,
-  "closed_count": 847,
+  "realised_pnl": 7488500.93,
+  "closed_count": 850,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -268910.51,
-  "updated_at": "2026-12-30 12:30:23",
+  "day_realised_pnl": -297580.88,
+  "updated_at": "2026-12-30 13:01:13",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -2381,6 +2381,11 @@
       "pnl": -27144.0
     },
     {
+      "symbol": "PAGEIND",
+      "exit_date": "2026-12-30",
+      "pnl": -26370.0
+    },
+    {
       "symbol": "POWERGRID",
       "exit_date": "2026-08-13",
       "pnl": -23221.8
@@ -2589,6 +2594,11 @@
       "symbol": "SUZLON",
       "exit_date": "2026-12-21",
       "pnl": -19356.7
+    },
+    {
+      "symbol": "SUZLON",
+      "exit_date": "2026-12-30",
+      "pnl": 8006.08
     },
     {
       "symbol": "LICHSGFIN",
@@ -3054,6 +3064,11 @@
       "symbol": "HAVELLS",
       "exit_date": "2026-12-24",
       "pnl": -23386.5
+    },
+    {
+      "symbol": "HAVELLS",
+      "exit_date": "2026-12-30",
+      "pnl": -23242.5
     },
     {
       "symbol": "IDEA",
@@ -4400,6 +4415,7 @@
     "BANKINDIA": 2,
     "BSE": 2,
     "DRREDDY": 2,
+    "HAVELLS": 3,
     "HINDALCO": 1,
     "ICICIGI": 1,
     "IEX": 3,
@@ -4407,6 +4423,7 @@
     "M&M": 2,
     "MOTILALOFS": 2,
     "NMDC": 1,
+    "PAGEIND": 3,
     "PATANJALI": 2,
     "PIIND": 1,
     "SHREECEM": 1,
@@ -4416,33 +4433,30 @@
     "VBL": 2
   },
   "last_marks": {
-    "ADANIENSOL": 1239.6,
-    "AMBUJACEM": 324.25,
-    "APOLLOHOSP": 9551.0,
-    "ASTRAL": 1128.0,
-    "CUB": 191.39,
-    "DATAPATTNS": 5030.7,
-    "DLF": 785.05,
-    "GLENMARK": 3339.0,
-    "HAL": 5468.0,
-    "HAVELLS": 1018.8,
-    "HCLTECH": 1404.8,
-    "HEROMOTOCO": 5305.5,
-    "KARURVYSYA": 305.5,
+    "ADANIENSOL": 1240.3,
+    "AMBUJACEM": 322.1,
+    "APOLLOHOSP": 9556.5,
+    "ASTRAL": 1122.1,
+    "CUB": 191.05,
+    "DATAPATTNS": 4975.0,
+    "DLF": 785.25,
+    "GLENMARK": 3350.2,
+    "HAL": 5458.5,
+    "HCLTECH": 1409.0,
+    "HEROMOTOCO": 5300.5,
+    "KARURVYSYA": 303.95,
     "LUPIN": 2122.0,
-    "MAHABANK": 86.5,
-    "MFSL": 1436.2,
-    "NAVINFLUOR": 11696.0,
-    "PAGEIND": 28905.0,
-    "PETRONET": 342.4,
-    "POWERGRID": 267.4,
+    "MAHABANK": 86.86,
+    "MFSL": 1438.9,
+    "NAVINFLUOR": 11726.0,
+    "PETRONET": 342.1,
+    "POWERGRID": 266.6,
     "PRESTIGE": 1689.3,
-    "SIEMENS": 3760.0,
-    "SUNPHARMA": 2155.0,
-    "SUZLON": 31.12,
-    "TORNTPHARM": 5140.0,
-    "UJJIVANSFB": 52.5,
-    "UNITDSPR": 1335.5
+    "SIEMENS": 3756.8,
+    "SUNPHARMA": 2154.0,
+    "TORNTPHARM": 5129.5,
+    "UJJIVANSFB": 52.19,
+    "UNITDSPR": 1334.0
   },
   "positions": [
     {
@@ -4825,31 +4839,6 @@
       "stop_price": null
     },
     {
-      "symbol": "SUZLON",
-      "direction": "LONG",
-      "entry_price": 31.52,
-      "entry_time": "2026-12-22 17:51:35",
-      "lot_size": 12700,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 22.784078623052196,
-      "strike": 0.0,
-      "margin_blocked": 160121.59999999998,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 33.1,
-          "exit_time": "2026-12-28 11:01:01",
-          "reason": "first_target",
-          "pnl": 20015.2
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "ADANIENSOL",
       "direction": "LONG",
       "entry_price": 1242.8,
@@ -4914,13 +4903,21 @@
       "entry_price": 5272.2,
       "entry_time": "2026-12-24 17:30:40",
       "lot_size": 125,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 72.46139134916106,
       "strike": 0.0,
-      "margin_blocked": 395415.0,
-      "closed_legs": [],
+      "margin_blocked": 263610.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 5008.59,
+          "exit_time": "2026-12-30 13:01:13",
+          "reason": "first_target",
+          "pnl": 32951.25
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
@@ -4977,23 +4974,6 @@
       "stop_price": null
     },
     {
-      "symbol": "HAVELLS",
-      "direction": "LONG",
-      "entry_price": 1033.0,
-      "entry_time": "2026-12-28 18:27:09",
-      "lot_size": 500,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 27.538828940874694,
-      "strike": 0.0,
-      "margin_blocked": 309900.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "NAVINFLUOR",
       "direction": "SHORT",
       "entry_price": 11923.0,
@@ -5005,23 +4985,6 @@
       "rsi_at_entry": 70.40379104483954,
       "strike": 0.0,
       "margin_blocked": 536535.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "PAGEIND",
-      "direction": "LONG",
-      "entry_price": 29300.0,
-      "entry_time": "2026-12-28 18:27:09",
-      "lot_size": 20,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 28.7857559976475,
-      "strike": 0.0,
-      "margin_blocked": 351600.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",

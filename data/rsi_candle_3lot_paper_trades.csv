@@ -1254,3 +1254,7 @@ SUPREMEIND,Buy,28-Dec-26,2945.7,37.1,30-Dec-26,2901.51,,2,103099*3,-23197,stop_l
 JIOFIN,Buy,22-Dec-26,203.75,29.6,30-Dec-26,200.69,,6,95762*3,-21547,stop_loss,1.5% stop ₹200.69
 PREMIERENE,Buy,28-Dec-26,702.5,26.5,30-Dec-26,691.96,,2,91325*3,-20548,stop_loss,1.5% stop ₹691.96
 TIINDIA,Buy,28-Dec-26,2043.1,27.3,30-Dec-26,2012.45,,2,81724*3,-18388,stop_loss,"1.5% stop ₹2,012.45"
+SUZLON,Buy,22-Dec-26,31.52,22.8,30-Dec-26,31.05,,6,80061*2,-12009,stop_loss,1.5% stop ₹31.05 (tightened after lot 1 booked)
+DATAPATTNS,Sell,24-Dec-26,5272.2,72.5,30-Dec-26,5008.59,,4,131805*1,32951,first_target,"lot 1 booked — 5% target ₹5,008.59"
+HAVELLS,Buy,28-Dec-26,1033.0,27.5,30-Dec-26,1017.5,,2,103300*3,-23243,stop_loss,"1.5% stop ₹1,017.50"
+PAGEIND,Buy,28-Dec-26,29300.0,28.8,30-Dec-26,28860.5,,2,117200*3,-26370,stop_loss,"1.5% stop ₹28,860.50"

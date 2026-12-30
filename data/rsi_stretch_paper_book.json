@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7141489.18,
-  "closed_count": 509,
+  "realised_pnl": 7151197.93,
+  "closed_count": 510,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -101170.56,
-  "updated_at": "2026-12-30 12:30:54",
+  "day_realised_pnl": -91461.81,
+  "updated_at": "2026-12-30 13:01:32",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1690,6 +1690,11 @@
       "pnl": -23517.0
     },
     {
+      "symbol": "HAVELLS",
+      "exit_date": "2026-12-30",
+      "pnl": -23242.5
+    },
+    {
       "symbol": "IDEA",
       "exit_date": "2026-09-07",
       "pnl": 21528.28
@@ -2689,25 +2694,24 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "ADANIGREEN": 1060.6,
-    "ASTRAL": 1128.0,
-    "BANKINDIA": 161.6,
-    "CUB": 191.39,
-    "DATAPATTNS": 5030.7,
-    "DLF": 785.85,
-    "HAL": 5468.0,
-    "HAVELLS": 1018.8,
-    "HCLTECH": 1404.8,
-    "ICICILIFE": 445.0,
-    "MAHABANK": 86.5,
-    "MARUTI": 13117.0,
-    "MFSL": 1437.6,
-    "OBEROIRLTY": 1740.1,
-    "PETRONET": 342.4,
+    "ADANIGREEN": 1057.5,
+    "ASTRAL": 1122.1,
+    "BANKINDIA": 161.02,
+    "CUB": 191.05,
+    "DATAPATTNS": 4975.0,
+    "DLF": 785.25,
+    "HAL": 5458.5,
+    "HCLTECH": 1409.0,
+    "ICICILIFE": 444.05,
+    "MAHABANK": 86.86,
+    "MARUTI": 13113.0,
+    "MFSL": 1438.5,
+    "OBEROIRLTY": 1735.0,
+    "PETRONET": 342.1,
     "PRESTIGE": 1689.3,
-    "SHREECEM": 22100.0,
-    "SIEMENS": 3760.0,
-    "SUNPHARMA": 2155.0
+    "SHREECEM": 21980.0,
+    "SIEMENS": 3756.8,
+    "SUNPHARMA": 2154.0
   },
   "positions": [
     {
@@ -3125,13 +3129,21 @@
       "entry_price": 5272.2,
       "entry_time": "2026-12-24 17:30:50",
       "lot_size": 125,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 72.46139134916106,
       "strike": 0.0,
-      "margin_blocked": 395415.0,
-      "closed_legs": [],
+      "margin_blocked": 263610.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 5008.59,
+          "exit_time": "2026-12-30 13:01:32",
+          "reason": "first_target",
+          "pnl": 32951.25
+        }
+      ],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null
@@ -3148,23 +3160,6 @@
       "rsi_at_entry": 24.813227579780758,
       "strike": 0.0,
       "margin_blocked": 289986.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "HAVELLS",
-      "direction": "LONG",
-      "entry_price": 1033.0,
-      "entry_time": "2026-12-28 18:27:18",
-      "lot_size": 500,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 27.538828940874694,
-      "strike": 0.0,
-      "margin_blocked": 309900.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
