@@ -984,3 +984,8 @@ RECLTD,Buy,23-Dec-26,282.75,28.7,30-Dec-26,278.51,,5,94721*3,-21312,stop_loss,1.
 MCX,Sell,22-Dec-26,4041.0,77.1,30-Dec-26,3838.95,,6,181845*1,45461,first_target,"lot 1 booked — 5% target ₹3,838.95"
 PFC,Buy,28-Dec-26,310.55,25.8,30-Dec-26,305.89,,2,94718*3,-21311,stop_loss,1.5% stop ₹305.89
 GMRAIRPORT,Buy,24-Dec-26,93.8,26.7,30-Dec-26,92.39,,4,130851*3,-29441,stop_loss,1.5% stop ₹92.39
+BHARATFORG,Sell,17-Dec-26,1952.6,74.6,30-Dec-26,1871.03,23.0,9,195260*1,40787,second_target,"lot 2 booked — SMMA 50 ₹1,871.03"
+BHARATFORG,Sell,17-Dec-26,1952.6,74.6,30-Dec-26,1808.8,23.0,9,195260*1,71900,rsi_target,final lot booked — RSI 23.0 reached 30
+KPITTECH,Sell,23-Dec-26,560.55,71.1,30-Dec-26,542.94,29.7,5,109307*1,17168,first_target,lot 1 booked — SMMA 21 ₹542.94
+KPITTECH,Sell,23-Dec-26,560.55,71.1,30-Dec-26,537.95,29.7,5,109307*2,44070,rsi_target,final lot booked — RSI 29.7 reached 30
+HAL,Sell,28-Dec-26,5674.0,80.0,30-Dec-26,5390.3,75.5,2,170220*1,42555,first_target,"lot 1 booked — 5% target ₹5,390.30"

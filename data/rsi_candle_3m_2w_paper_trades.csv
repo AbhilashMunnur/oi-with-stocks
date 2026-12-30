@@ -988,3 +988,16 @@ PIIND,Buy,23-Dec-26,1309.5,22.6,29-Dec-26,1289.8,8.8,4,58928*3,-13298,stop_loss,
 UPL,Buy,23-Dec-26,491.0,26.2,29-Dec-26,486.8,21.8,4,133061*3,-17073,stop_loss,candle stop — cash closed 477.70 below the entry-candle stop ₹481.18
 ASHOKLEY,Buy,28-Dec-26,140.04,31.2,29-Dec-26,136.75,21.1,1,140040*3,-49350,stop_loss,candle stop — cash closed 134.25 below the entry-candle stop ₹137.24
 DATAPATTNS,Sell,24-Dec-26,5272.2,72.5,30-Dec-26,5008.59,,4,131805*1,32951,first_target,"lot 1 booked — 5% target ₹5,008.59"
+ULTRACEMCO,Sell,23-Nov-26,12789.0,75.0,30-Dec-26,11707.0,49.8,27,127890*1,54100,smma_cross,"final lot booked — strong candle closed 11,995.00 above SMMA 21 ₹11,970.27"
+NATIONALUM,Buy,25-Nov-26,290.9,32.7,30-Dec-26,277.8,27.9,25,109088*2,-49125,stop_loss,candle stop — cash closed 271.45 below the entry-candle stop ₹285.08
+TATASTEEL,Buy,25-Nov-26,161.15,31.0,30-Dec-26,156.6,20.7,25,88632*3,-37538,stop_loss,candle stop — cash closed 155.07 below the entry-candle stop ₹156.70
+ADANIENSOL,Buy,22-Dec-26,1274.7,36.1,30-Dec-26,1241.0,21.8,6,172084*3,-68243,stop_loss,"candle stop — cash closed 1,204.00 below the entry-candle stop ₹1,217.00"
+JIOFIN,Buy,22-Dec-26,203.75,29.6,30-Dec-26,198.07,20.1,6,95762*3,-40044,stop_loss,candle stop — cash closed 197.36 below the entry-candle stop ₹199.67
+MANAPPURAM,Buy,22-Dec-26,253.75,37.1,30-Dec-26,238.3,21.1,6,152250*2,-92700,stop_loss,candle stop — cash closed 235.10 below the entry-candle stop ₹236.50
+SUZLON,Buy,22-Dec-26,31.52,22.8,30-Dec-26,30.83,12.3,6,80061*2,-17526,stop_loss,candle stop — cash closed 30.48 below the entry-candle stop ₹30.89
+ADANIGREEN,Buy,23-Dec-26,1063.8,20.7,30-Dec-26,1056.5,25.2,5,127656*3,-13140,stop_loss,"candle stop — cash closed 1,036.00 below the entry-candle stop ₹1,042.52"
+BIOCON,Sell,23-Dec-26,433.0,79.2,30-Dec-26,443.55,62.5,5,216500*3,-79125,stop_loss,candle stop — cash closed 448.40 above the entry-candle stop ₹441.66
+PATANJALI,Buy,23-Dec-26,300.95,24.1,30-Dec-26,229.05,9.9,5,87276*3,-312765,stop_loss,candle stop — cash closed 228.45 below the entry-candle stop ₹294.93
+GLENMARK,Sell,24-Dec-26,3320.0,75.9,30-Dec-26,3451.2,90.1,4,249000*3,-147600,stop_loss,"candle stop — cash closed 3,412.50 above the entry-candle stop ₹3,386.40"
+TIINDIA,Buy,24-Dec-26,2010.0,29.4,30-Dec-26,1972.7,20.3,4,80400*3,-22380,stop_loss,"candle stop — cash closed 1,961.00 below the entry-candle stop ₹1,969.80"
+SAIL,Buy,28-Dec-26,152.12,33.8,30-Dec-26,143.0,29.8,2,142993*3,-128592,stop_loss,candle stop — cash closed 140.50 below the entry-candle stop ₹148.00

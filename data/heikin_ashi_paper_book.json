@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4262346.65,
-  "closed_count": 651,
+  "realised_pnl": 4478827.01,
+  "closed_count": 653,
   "day_date": "2026-12-30",
-  "day_realised_pnl": 22211.01,
-  "updated_at": "2026-12-30 15:01:36",
+  "day_realised_pnl": 238691.37,
+  "updated_at": "2026-12-30 17:50:13",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -752,6 +752,11 @@
       "symbol": "KPITTECH",
       "exit_date": "2026-10-19",
       "pnl": 107484.75
+    },
+    {
+      "symbol": "KPITTECH",
+      "exit_date": "2026-12-30",
+      "pnl": 61238.29
     },
     {
       "symbol": "TATAELXSI",
@@ -3404,6 +3409,11 @@
       "pnl": -43238.25
     },
     {
+      "symbol": "BHARATFORG",
+      "exit_date": "2026-12-30",
+      "pnl": 161502.07
+    },
+    {
       "symbol": "OIL",
       "exit_date": "2026-12-16",
       "pnl": 7275.02
@@ -3429,31 +3439,31 @@
     "NAUKRI": 1
   },
   "last_marks": {
-    "ADANIPORTS": 1831.0,
-    "APOLLOHOSP": 9628.5,
-    "BHARATFORG": 1798.0,
-    "BHARTIARTL": 1951.7,
-    "BLUESTARCO": 1600.5,
-    "CUB": 189.52,
-    "CUMMINSIND": 4163.2,
-    "HAL": 5450.0,
-    "HEROMOTOCO": 5283.5,
-    "INDUSINDBK": 992.0,
-    "KARURVYSYA": 303.2,
-    "KPITTECH": 540.15,
-    "LT": 4224.0,
-    "LUPIN": 2121.2,
-    "MCX": 3864.6,
-    "MFSL": 1431.3,
-    "NYKAA": 386.2,
-    "POLICYBZR": 1265.6,
-    "SBIN": 1080.2,
-    "SWIGGY": 202.74,
-    "TATACONSUM": 1080.2,
-    "TORNTPHARM": 5165.5,
-    "TVSMOTOR": 4360.7,
-    "UNOMINDA": 1436.3,
-    "ZYDUSLIFE": 1314.3
+    "ACUTAAS": 4260.0,
+    "ADANIPORTS": 1833.0,
+    "APOLLOHOSP": 9541.5,
+    "BHARTIARTL": 1955.7,
+    "BLUESTARCO": 1600.1,
+    "CUB": 191.09,
+    "CUMMINSIND": 4180.0,
+    "HAL": 5378.5,
+    "HEROMOTOCO": 5260.0,
+    "INDUSINDBK": 1005.1,
+    "KARURVYSYA": 299.9,
+    "LT": 4229.4,
+    "LUPIN": 2146.7,
+    "MCX": 3859.7,
+    "MFSL": 1400.0,
+    "NYKAA": 383.25,
+    "POLICYBZR": 1269.0,
+    "SBIN": 1080.6,
+    "SWIGGY": 203.85,
+    "TATACONSUM": 1067.0,
+    "TATAPOWER": 322.8,
+    "TORNTPHARM": 5193.5,
+    "TVSMOTOR": 4330.0,
+    "UNOMINDA": 1417.9,
+    "ZYDUSLIFE": 1313.9
   },
   "positions": [
     {
@@ -3877,31 +3887,6 @@
       "stop_price": null
     },
     {
-      "symbol": "BHARATFORG",
-      "direction": "SHORT",
-      "entry_price": 1952.6,
-      "entry_time": "2026-12-17 17:39:27",
-      "lot_size": 500,
-      "lots_open": 2,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 74.57679689514498,
-      "strike": 0.0,
-      "margin_blocked": 390520.0,
-      "closed_legs": [
-        {
-          "lots": 1,
-          "exit_price": 1854.97,
-          "exit_time": "2026-12-30 11:00:14",
-          "reason": "first_target",
-          "pnl": 48815.0
-        }
-      ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "UNOMINDA",
       "direction": "SHORT",
       "entry_price": 1425.0,
@@ -4037,23 +4022,6 @@
       "stop_price": null
     },
     {
-      "symbol": "KPITTECH",
-      "direction": "SHORT",
-      "entry_price": 560.55,
-      "entry_time": "2026-12-23 17:41:53",
-      "lot_size": 975,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 71.11125087236479,
-      "strike": 0.0,
-      "margin_blocked": 327921.75,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "ZYDUSLIFE",
       "direction": "SHORT",
       "entry_price": 1335.0,
@@ -4076,12 +4044,54 @@
       "entry_price": 5674.0,
       "entry_time": "2026-12-28 18:27:13",
       "lot_size": 150,
-      "lots_open": 3,
+      "lots_open": 2,
       "lots_total": 3,
       "expiry": "2027-02-23",
       "rsi_at_entry": 79.98274105808652,
       "strike": 0.0,
-      "margin_blocked": 510660.0,
+      "margin_blocked": 340440.0,
+      "closed_legs": [
+        {
+          "lots": 1,
+          "exit_price": 5390.3,
+          "exit_time": "2026-12-30 17:50:13",
+          "reason": "first_target",
+          "pnl": 42555.0
+        }
+      ],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "ACUTAAS",
+      "direction": "SHORT",
+      "entry_price": 4260.0,
+      "entry_time": "2026-12-30 17:50:13",
+      "lot_size": 150,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 76.91973578577753,
+      "strike": 0.0,
+      "margin_blocked": 383400.0,
+      "closed_legs": [],
+      "priced_on": "futures",
+      "s2_invalid_pending": "",
+      "stop_price": null
+    },
+    {
+      "symbol": "TATAPOWER",
+      "direction": "LONG",
+      "entry_price": 322.8,
+      "entry_time": "2026-12-30 17:50:13",
+      "lot_size": 1450,
+      "lots_open": 3,
+      "lots_total": 3,
+      "expiry": "2027-02-23",
+      "rsi_at_entry": 25.725712184731066,
+      "strike": 0.0,
+      "margin_blocked": 280836.0,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
