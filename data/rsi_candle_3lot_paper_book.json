@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7466751.98,
-  "closed_count": 851,
+  "realised_pnl": 7410726.98,
+  "closed_count": 852,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -319329.83,
-  "updated_at": "2026-12-30 13:31:07",
+  "day_realised_pnl": -375354.83,
+  "updated_at": "2026-12-30 14:01:13",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -2886,6 +2886,11 @@
       "pnl": -44818.31
     },
     {
+      "symbol": "GLENMARK",
+      "exit_date": "2026-12-30",
+      "pnl": -56025.0
+    },
+    {
       "symbol": "MCX",
       "exit_date": "2026-08-28",
       "pnl": -33139.12
@@ -4438,29 +4443,28 @@
     "VBL": 2
   },
   "last_marks": {
-    "ADANIENSOL": 1231.2,
-    "AMBUJACEM": 320.4,
+    "ADANIENSOL": 1230.0,
+    "AMBUJACEM": 319.8,
     "APOLLOHOSP": 9545.0,
-    "CUB": 190.16,
+    "CUB": 190.03,
     "DATAPATTNS": 4942.0,
-    "DLF": 781.15,
-    "GLENMARK": 3350.2,
-    "HAL": 5430.0,
-    "HCLTECH": 1409.9,
-    "HEROMOTOCO": 5284.0,
+    "DLF": 777.35,
+    "HAL": 5445.0,
+    "HCLTECH": 1417.2,
+    "HEROMOTOCO": 5293.0,
     "KARURVYSYA": 304.45,
-    "LUPIN": 2113.8,
-    "MAHABANK": 86.48,
-    "MFSL": 1435.6,
+    "LUPIN": 2115.3,
+    "MAHABANK": 86.84,
+    "MFSL": 1441.6,
     "NAVINFLUOR": 11699.0,
-    "PETRONET": 341.4,
-    "POWERGRID": 265.75,
+    "PETRONET": 343.6,
+    "POWERGRID": 265.95,
     "PRESTIGE": 1670.0,
     "SIEMENS": 3742.0,
-    "SUNPHARMA": 2150.0,
+    "SUNPHARMA": 2149.2,
     "TORNTPHARM": 5129.5,
-    "UJJIVANSFB": 52.19,
-    "UNITDSPR": 1332.8
+    "UJJIVANSFB": 52.06,
+    "UNITDSPR": 1333.7
   },
   "positions": [
     {
@@ -4922,23 +4926,6 @@
           "pnl": 32951.25
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "GLENMARK",
-      "direction": "SHORT",
-      "entry_price": 3320.0,
-      "entry_time": "2026-12-24 17:30:40",
-      "lot_size": 375,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 75.92231298012756,
-      "strike": 0.0,
-      "margin_blocked": 747000.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null

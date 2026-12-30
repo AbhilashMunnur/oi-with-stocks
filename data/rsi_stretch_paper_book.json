@@ -4,7 +4,7 @@
   "closed_count": 511,
   "day_date": "2026-12-30",
   "day_realised_pnl": -113210.76,
-  "updated_at": "2026-12-30 13:31:17",
+  "updated_at": "2026-12-30 14:01:24",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -2699,23 +2699,23 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "ADANIGREEN": 1051.6,
-    "BANKINDIA": 160.32,
-    "CUB": 190.16,
+    "ADANIGREEN": 1053.5,
+    "BANKINDIA": 160.28,
+    "CUB": 190.03,
     "DATAPATTNS": 4942.0,
-    "DLF": 781.15,
-    "HAL": 5430.0,
-    "HCLTECH": 1409.9,
-    "ICICILIFE": 441.15,
-    "MAHABANK": 86.48,
-    "MARUTI": 13066.0,
-    "MFSL": 1435.6,
-    "OBEROIRLTY": 1731.4,
-    "PETRONET": 341.4,
+    "DLF": 778.0,
+    "HAL": 5445.0,
+    "HCLTECH": 1417.2,
+    "ICICILIFE": 440.1,
+    "MAHABANK": 86.84,
+    "MARUTI": 13059.0,
+    "MFSL": 1442.7,
+    "OBEROIRLTY": 1735.0,
+    "PETRONET": 343.6,
     "PRESTIGE": 1670.0,
-    "SHREECEM": 21980.0,
+    "SHREECEM": 22000.0,
     "SIEMENS": 3742.0,
-    "SUNPHARMA": 2150.0
+    "SUNPHARMA": 2149.2
   },
   "positions": [
     {
