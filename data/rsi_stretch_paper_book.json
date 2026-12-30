@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7199603.06,
-  "closed_count": 506,
+  "realised_pnl": 7181423.64,
+  "closed_count": 507,
   "day_date": "2026-12-30",
-  "day_realised_pnl": -43056.68,
-  "updated_at": "2026-12-30 11:00:20",
+  "day_realised_pnl": -61236.1,
+  "updated_at": "2026-12-30 11:30:20",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -1490,6 +1490,11 @@
       "pnl": -22557.11
     },
     {
+      "symbol": "SUZLON",
+      "exit_date": "2026-12-30",
+      "pnl": -18179.42
+    },
+    {
       "symbol": "COLPAL",
       "exit_date": "2026-08-24",
       "pnl": -23636.25
@@ -2674,28 +2679,27 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "ADANIGREEN": 1087.3,
-    "ASTRAL": 1135.5,
+    "ADANIGREEN": 1070.2,
+    "ASTRAL": 1135.7,
     "BANKINDIA": 162.04,
-    "CUB": 191.61,
-    "DATAPATTNS": 5123.0,
-    "DLF": 791.8,
-    "HAL": 5482.0,
-    "HAVELLS": 1029.9,
-    "HCLTECH": 1423.8,
-    "ICICILIFE": 448.7,
-    "JIOFIN": 203.59,
-    "MAHABANK": 87.18,
-    "MARUTI": 13150.0,
-    "MFSL": 1447.8,
+    "CUB": 191.7,
+    "DATAPATTNS": 5080.8,
+    "DLF": 788.0,
+    "HAL": 5454.0,
+    "HAVELLS": 1025.5,
+    "HCLTECH": 1413.1,
+    "ICICILIFE": 447.6,
+    "JIOFIN": 202.6,
+    "MAHABANK": 86.89,
+    "MARUTI": 13140.0,
+    "MFSL": 1447.6,
     "OBEROIRLTY": 1732.9,
     "PETRONET": 344.2,
-    "PRESTIGE": 1697.9,
+    "PRESTIGE": 1700.0,
     "SHREECEM": 22270.0,
-    "SIEMENS": 3805.2,
+    "SIEMENS": 3770.0,
     "SUNPHARMA": 2162.7,
-    "SUZLON": 31.43,
-    "TIINDIA": 2020.5
+    "TIINDIA": 2019.1
   },
   "positions": [
     {
@@ -3119,23 +3123,6 @@
       "rsi_at_entry": 27.521163608192936,
       "strike": 0.0,
       "margin_blocked": 331875.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "SUZLON",
-      "direction": "LONG",
-      "entry_price": 31.81,
-      "entry_time": "2026-12-23 17:41:58",
-      "lot_size": 12700,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 19.647149132906335,
-      "strike": 0.0,
-      "margin_blocked": 242392.2,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
