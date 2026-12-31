@@ -1265,3 +1265,4 @@ ASTRAL,Buy,30-Dec-26,1131.7,24.6,31-Dec-26,1114.72,,1,96194*3,-21644,stop_loss,"
 IDEA,Buy,30-Dec-26,10.27,24.7,31-Dec-26,10.12,,1,74201*3,-16695,stop_loss,1.5% stop ₹10.12
 POLYCAB,Buy,30-Dec-26,6959.0,29.8,31-Dec-26,7306.95,,1,104385*1,26096,first_target,"lot 1 booked — 5% target ₹7,306.95"
 YESBANK,Sell,30-Dec-26,21.6,78.9,31-Dec-26,20.52,,1,134352*1,33588,first_target,lot 1 booked — 5% target ₹20.52
+ADANIENSOL,Buy,23-Dec-26,1242.8,31.4,31-Dec-26,1224.16,,6,167778*3,-37750,stop_loss,"1.5% stop ₹1,224.16"
