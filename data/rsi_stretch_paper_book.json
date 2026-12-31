@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 7129448.98,
-  "closed_count": 511,
-  "day_date": "2026-12-30",
-  "day_realised_pnl": -113210.76,
-  "updated_at": "2026-12-30 17:50:18",
+  "realised_pnl": 7091110.05,
+  "closed_count": 513,
+  "day_date": "2026-12-31",
+  "day_realised_pnl": -38338.93,
+  "updated_at": "2026-12-31 09:42:52",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-02",
@@ -126,7 +126,8 @@
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "closed_results": [
     {
@@ -403,6 +404,11 @@
       "symbol": "ASTRAL",
       "exit_date": "2026-12-30",
       "pnl": -21748.95
+    },
+    {
+      "symbol": "ASTRAL",
+      "exit_date": "2026-12-31",
+      "pnl": -21643.76
     },
     {
       "symbol": "ATHERENERG",
@@ -1720,6 +1726,11 @@
       "pnl": -17881.88
     },
     {
+      "symbol": "IDEA",
+      "exit_date": "2026-12-31",
+      "pnl": -16695.17
+    },
+    {
       "symbol": "MARUTI",
       "exit_date": "2026-09-08",
       "pnl": -28928.25
@@ -2699,28 +2710,26 @@
     "WIPRO": 3
   },
   "last_marks": {
-    "ADANIGREEN": 1056.5,
-    "ASHOKLEY": 133.7,
-    "ASTRAL": 1131.7,
-    "BANKINDIA": 159.92,
-    "CUB": 191.09,
-    "DATAPATTNS": 5000.0,
-    "DLF": 779.05,
-    "HAL": 5378.5,
-    "HCLTECH": 1414.3,
-    "ICICILIFE": 437.9,
-    "IDEA": 10.27,
-    "MAHABANK": 87.26,
-    "MARUTI": 12970.0,
-    "MFSL": 1400.0,
-    "OBEROIRLTY": 1713.5,
-    "PETRONET": 338.6,
-    "PRESTIGE": 1659.0,
-    "SAGILITY": 40.22,
-    "SHREECEM": 22100.0,
-    "SIEMENS": 3728.6,
-    "SUNPHARMA": 2165.5,
-    "YESBANK": 21.6
+    "ADANIGREEN": 1058.1,
+    "ASHOKLEY": 133.51,
+    "BANKINDIA": 159.11,
+    "CUB": 191.37,
+    "DATAPATTNS": 4953.0,
+    "DLF": 775.45,
+    "HAL": 5395.0,
+    "HCLTECH": 1418.0,
+    "ICICILIFE": 433.8,
+    "MAHABANK": 85.71,
+    "MARUTI": 12810.0,
+    "MFSL": 1418.3,
+    "OBEROIRLTY": 1723.0,
+    "PETRONET": 335.95,
+    "PRESTIGE": 1661.2,
+    "SAGILITY": 40.07,
+    "SHREECEM": 22075.0,
+    "SIEMENS": 3737.2,
+    "SUNPHARMA": 2150.0,
+    "YESBANK": 20.65
   },
   "positions": [
     {
@@ -3169,40 +3178,6 @@
       "rsi_at_entry": 25.412053841420303,
       "strike": 0.0,
       "margin_blocked": 401100.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ASTRAL",
-      "direction": "LONG",
-      "entry_price": 1131.7,
-      "entry_time": "2026-12-30 17:50:18",
-      "lot_size": 425,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 24.559178105761376,
-      "strike": 0.0,
-      "margin_blocked": 288583.5,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "IDEA",
-      "direction": "LONG",
-      "entry_price": 10.27,
-      "entry_time": "2026-12-30 17:50:18",
-      "lot_size": 36125,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 24.693004632443333,
-      "strike": 0.0,
-      "margin_blocked": 222602.25,
       "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",

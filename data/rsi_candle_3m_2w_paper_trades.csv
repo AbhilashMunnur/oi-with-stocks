@@ -1001,3 +1001,7 @@ PATANJALI,Buy,23-Dec-26,300.95,24.1,30-Dec-26,229.05,9.9,5,87276*3,-312765,stop_
 GLENMARK,Sell,24-Dec-26,3320.0,75.9,30-Dec-26,3451.2,90.1,4,249000*3,-147600,stop_loss,"candle stop — cash closed 3,412.50 above the entry-candle stop ₹3,386.40"
 TIINDIA,Buy,24-Dec-26,2010.0,29.4,30-Dec-26,1972.7,20.3,4,80400*3,-22380,stop_loss,"candle stop — cash closed 1,961.00 below the entry-candle stop ₹1,969.80"
 SAIL,Buy,28-Dec-26,152.12,33.8,30-Dec-26,143.0,29.8,2,142993*3,-128592,stop_loss,candle stop — cash closed 140.50 below the entry-candle stop ₹148.00
+ATHERENERG,Sell,18-Dec-26,2167.1,72.3,31-Dec-26,2058.74,,9,162532*1,40633,first_target,"lot 1 booked — 5% target ₹2,058.74"
+NAVINFLUOR,Sell,18-Dec-26,12013.0,77.8,31-Dec-26,11412.35,,9,180195*1,45049,first_target,"lot 1 booked — 5% target ₹11,412.35"
+KEI,Buy,28-Dec-26,3500.0,31.9,31-Dec-26,3675.0,,3,122500*1,30625,first_target,"lot 1 booked — 5% target ₹3,675.00"
+POLYCAB,Buy,30-Dec-26,6959.0,29.8,31-Dec-26,7306.95,,1,104385*1,26096,first_target,"lot 1 booked — 5% target ₹7,306.95"
