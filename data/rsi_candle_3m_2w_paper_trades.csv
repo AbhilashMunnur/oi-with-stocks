@@ -1005,3 +1005,5 @@ ATHERENERG,Sell,18-Dec-26,2167.1,72.3,31-Dec-26,2058.74,,9,162532*1,40633,first_
 NAVINFLUOR,Sell,18-Dec-26,12013.0,77.8,31-Dec-26,11412.35,,9,180195*1,45049,first_target,"lot 1 booked — 5% target ₹11,412.35"
 KEI,Buy,28-Dec-26,3500.0,31.9,31-Dec-26,3675.0,,3,122500*1,30625,first_target,"lot 1 booked — 5% target ₹3,675.00"
 POLYCAB,Buy,30-Dec-26,6959.0,29.8,31-Dec-26,7306.95,,1,104385*1,26096,first_target,"lot 1 booked — 5% target ₹7,306.95"
+BANKINDIA,Sell,10-Dec-26,182.1,78.6,31-Dec-26,161.99,75.1,15,189384*1,104572,smma_cross,final lot booked — strong candle closed 160.20 above SMMA 21 ₹159.70
+ASTRAL,Buy,28-Dec-26,1137.2,24.8,31-Dec-26,1111.6,16.6,3,96662*3,-32640,stop_loss,"candle stop — cash closed 1,105.00 below the entry-candle stop ₹1,114.46"
