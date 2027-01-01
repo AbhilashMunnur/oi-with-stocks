@@ -779,3 +779,4 @@ ASTRAL,Buy,30-Dec-26,1131.7,24.6,31-Dec-26,1114.72,,1,96194*3,-21644,stop_loss,"
 IDEA,Buy,30-Dec-26,10.27,24.7,31-Dec-26,10.12,,1,74201*3,-16695,stop_loss,1.5% stop ₹10.12
 MARUTI,Sell,23-Nov-26,14231.0,76.1,31-Dec-26,12950.0,29.6,28,142310*1,64050,rsi_target,final lot booked — RSI 29.6 reached 30
 BANKINDIA,Sell,10-Dec-26,182.1,78.6,31-Dec-26,161.99,75.1,15,189384*1,104572,smma_cross,final lot booked — strong candle closed 160.20 above SMMA 21 ₹159.70
+IDEA,Buy,31-Dec-26,10.33,18.7,01-Jan-27,10.18,,1,74634*3,-16793,stop_loss,1.5% stop ₹10.18
