@@ -991,3 +991,4 @@ KPITTECH,Sell,23-Dec-26,560.55,71.1,30-Dec-26,537.95,29.7,5,109307*2,44070,rsi_t
 HAL,Sell,28-Dec-26,5674.0,80.0,30-Dec-26,5390.3,75.5,2,170220*1,42555,first_target,"lot 1 booked — 5% target ₹5,390.30"
 NYKAA,Sell,22-Dec-26,382.8,71.4,01-Jan-27,388.54,,8,120582*3,-27131,stop_loss,1.5% stop ₹388.54
 ACUTAAS,Sell,30-Dec-26,4260.0,76.9,01-Jan-27,4323.9,,2,127800*3,-28755,stop_loss,"1.5% stop ₹4,323.90"
+MCX,Sell,22-Dec-26,4041.0,77.1,01-Jan-27,4101.61,,8,181845*2,-27277,stop_loss,"1.5% stop ₹4,101.61 (tightened after lot 1 booked)"
