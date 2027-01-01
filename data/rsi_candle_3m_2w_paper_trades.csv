@@ -1008,3 +1008,4 @@ POLYCAB,Buy,30-Dec-26,6959.0,29.8,31-Dec-26,7306.95,,1,104385*1,26096,first_targ
 BANKINDIA,Sell,10-Dec-26,182.1,78.6,31-Dec-26,161.99,75.1,15,189384*1,104572,smma_cross,final lot booked — strong candle closed 160.20 above SMMA 21 ₹159.70
 ASTRAL,Buy,28-Dec-26,1137.2,24.8,31-Dec-26,1111.6,16.6,3,96662*3,-32640,stop_loss,"candle stop — cash closed 1,105.00 below the entry-candle stop ₹1,114.46"
 PETRONET,Sell,10-Dec-26,349.0,68.2,01-Jan-27,331.55,,16,132620*1,33155,first_target,lot 1 booked — 5% target ₹331.55
+PATANJALI,Buy,31-Dec-26,255.1,14.4,01-Jan-27,267.86,,1,73979*1,18495,first_target,lot 1 booked — 5% target ₹267.86
