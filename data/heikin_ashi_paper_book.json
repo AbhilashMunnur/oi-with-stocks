@@ -1,10 +1,10 @@
 {
   "capital": 40000000,
-  "realised_pnl": 4478827.01,
-  "closed_count": 653,
+  "realised_pnl": 4422941.06,
+  "closed_count": 655,
   "day_date": "2027-01-01",
-  "day_realised_pnl": 0.0,
-  "updated_at": "2027-01-01 09:33:39",
+  "day_realised_pnl": -55885.95,
+  "updated_at": "2027-01-01 10:01:37",
   "blocked_reentry": [],
   "session_dates": [
     "2026-07-03",
@@ -1269,6 +1269,11 @@
       "symbol": "NYKAA",
       "exit_date": "2026-08-26",
       "pnl": -46680.47
+    },
+    {
+      "symbol": "NYKAA",
+      "exit_date": "2027-01-01",
+      "pnl": -27130.95
     },
     {
       "symbol": "NAUKRI",
@@ -3376,6 +3381,11 @@
       "pnl": -26572.72
     },
     {
+      "symbol": "ACUTAAS",
+      "exit_date": "2027-01-01",
+      "pnl": -28755.0
+    },
+    {
       "symbol": "VMM",
       "exit_date": "2026-12-07",
       "pnl": 8594.2
@@ -3441,38 +3451,36 @@
     "NAUKRI": 1
   },
   "last_marks": {
-    "ACUTAAS": 4308.6,
-    "ADANIPORTS": 1834.4,
-    "APOLLOHOSP": 9600.0,
-    "BHARTIARTL": 1960.8,
-    "BLUESTARCO": 1551.0,
-    "CUB": 191.4,
-    "CUMMINSIND": 4215.1,
-    "FORTIS": 913.7,
-    "HAL": 5406.0,
-    "HAVELLS": 1029.4,
-    "HEROMOTOCO": 5355.0,
-    "INDUSINDBK": 1004.9,
-    "KARURVYSYA": 304.8,
-    "KEI": 3725.8,
-    "LT": 4215.0,
-    "LUPIN": 2122.0,
-    "MCX": 4046.7,
-    "MFSL": 1408.5,
-    "NYKAA": 385.4,
-    "POLICYBZR": 1263.0,
-    "POLYCAB": 7315.0,
-    "RELIANCE": 1233.0,
-    "SBIN": 1082.1,
-    "SUNPHARMA": 2140.0,
-    "SWIGGY": 201.7,
-    "TATACONSUM": 1089.0,
-    "TATAPOWER": 324.4,
+    "ADANIPORTS": 1838.1,
+    "APOLLOHOSP": 9583.5,
+    "BHARTIARTL": 1980.4,
+    "BLUESTARCO": 1549.7,
+    "CUB": 191.14,
+    "CUMMINSIND": 4213.7,
+    "FORTIS": 914.65,
+    "HAL": 5427.5,
+    "HAVELLS": 1027.2,
+    "HEROMOTOCO": 5375.0,
+    "INDUSINDBK": 1006.6,
+    "KARURVYSYA": 304.4,
+    "KEI": 3725.0,
+    "LT": 4224.9,
+    "LUPIN": 2118.5,
+    "MCX": 4101.2,
+    "MFSL": 1410.4,
+    "POLICYBZR": 1272.0,
+    "POLYCAB": 7259.0,
+    "RELIANCE": 1239.3,
+    "SBIN": 1078.5,
+    "SUNPHARMA": 2143.0,
+    "SWIGGY": 203.03,
+    "TATACONSUM": 1087.7,
+    "TATAPOWER": 326.2,
     "TORNTPHARM": 5195.5,
-    "TVSMOTOR": 4354.9,
+    "TVSMOTOR": 4388.0,
     "UNITDSPR": 1351.3,
     "UNOMINDA": 1435.3,
-    "ZYDUSLIFE": 1302.5
+    "ZYDUSLIFE": 1298.0
   },
   "positions": [
     {
@@ -3980,23 +3988,6 @@
       "stop_price": null
     },
     {
-      "symbol": "NYKAA",
-      "direction": "SHORT",
-      "entry_price": 382.8,
-      "entry_time": "2026-12-22 17:51:40",
-      "lot_size": 1575,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 71.3787476875174,
-      "strike": 0.0,
-      "margin_blocked": 361746.0,
-      "closed_legs": [],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
       "symbol": "TORNTPHARM",
       "direction": "SHORT",
       "entry_price": 5149.5,
@@ -4068,23 +4059,6 @@
           "pnl": 42555.0
         }
       ],
-      "priced_on": "futures",
-      "s2_invalid_pending": "",
-      "stop_price": null
-    },
-    {
-      "symbol": "ACUTAAS",
-      "direction": "SHORT",
-      "entry_price": 4260.0,
-      "entry_time": "2026-12-30 17:50:13",
-      "lot_size": 150,
-      "lots_open": 3,
-      "lots_total": 3,
-      "expiry": "2027-02-23",
-      "rsi_at_entry": 76.91973578577753,
-      "strike": 0.0,
-      "margin_blocked": 383400.0,
-      "closed_legs": [],
       "priced_on": "futures",
       "s2_invalid_pending": "",
       "stop_price": null

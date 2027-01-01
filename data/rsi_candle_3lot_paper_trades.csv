@@ -1268,3 +1268,4 @@ YESBANK,Sell,30-Dec-26,21.6,78.9,31-Dec-26,20.52,,1,134352*1,33588,first_target,
 ADANIENSOL,Buy,23-Dec-26,1242.8,31.4,31-Dec-26,1224.16,,6,167778*3,-37750,stop_loss,"1.5% stop ₹1,224.16"
 FORCEMOT,Sell,30-Dec-26,26785.0,82.0,31-Dec-26,27186.77,,1,160710*3,-36160,stop_loss,"1.5% stop ₹27,186.77"
 YESBANK,Sell,30-Dec-26,21.6,78.9,31-Dec-26,21.29,27.8,1,134352*2,19282,rsi_target,final lot booked — RSI 27.8 reached 30
+PETRONET,Sell,10-Dec-26,349.0,68.2,01-Jan-27,331.55,,16,132620*1,33155,first_target,lot 1 booked — 5% target ₹331.55

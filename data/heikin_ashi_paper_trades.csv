@@ -989,3 +989,5 @@ BHARATFORG,Sell,17-Dec-26,1952.6,74.6,30-Dec-26,1808.8,23.0,9,195260*1,71900,rsi
 KPITTECH,Sell,23-Dec-26,560.55,71.1,30-Dec-26,542.94,29.7,5,109307*1,17168,first_target,lot 1 booked — SMMA 21 ₹542.94
 KPITTECH,Sell,23-Dec-26,560.55,71.1,30-Dec-26,537.95,29.7,5,109307*2,44070,rsi_target,final lot booked — RSI 29.7 reached 30
 HAL,Sell,28-Dec-26,5674.0,80.0,30-Dec-26,5390.3,75.5,2,170220*1,42555,first_target,"lot 1 booked — 5% target ₹5,390.30"
+NYKAA,Sell,22-Dec-26,382.8,71.4,01-Jan-27,388.54,,8,120582*3,-27131,stop_loss,1.5% stop ₹388.54
+ACUTAAS,Sell,30-Dec-26,4260.0,76.9,01-Jan-27,4323.9,,2,127800*3,-28755,stop_loss,"1.5% stop ₹4,323.90"
